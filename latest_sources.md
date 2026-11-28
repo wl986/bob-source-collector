@@ -669,3 +669,677 @@
 | 6 | Engadget | 二级 | 消费与数码 | RSS自动 | 20条 | 2026-11-28 14:56 |
 | 7 | BBC | 二级 | 民生与社会 | RSS自动 | 20条 | 2026-11-28 14:56 |
 | 8 | Google News | 二级 | 政策与监管 | RSS自动 | 20条 | 2026-11-28 14:56 |
+
+---
+
+# 信源缓存（云端自动采集 · 2026-11-29 03:34）
+
+> 采集方式：GitHub Actions云端自动执行（电脑无需开机）
+> 采集时段：evening
+> 有效期：7天
+> 总条目：140条
+
+
+## 科技与AI（20条）
+
+### 1. Birdbuddy’s latest smart feeders are still at their low Black Friday prices
+- 摘要：If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is di
+- 信源：The Verge（二级）
+- 日期：2026-11-28T14:15:00-05:00
+- URL：https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale
+
+### 2. Almost every great Black Friday deal is still happening this weekend
+- 摘要：Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some 
+- 信源：The Verge（二级）
+- 日期：2026-11-28T14:02:00-05:00
+- URL：https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas
+
+### 3. Samsung is testing a feature that changes the angle of photos you’ve already taken
+- 摘要：Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after y
+- 信源：The Verge（二级）
+- 日期：2026-11-28T13:54:58-05:00
+- URL：https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera
+
+### 4. You can save $20 on Nimble’s splittable 10,000mAh power bank right now
+- 摘要：Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $
+- 信源：The Verge（二级）
+- 日期：2026-11-28T13:15:00-05:00
+- URL：https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale
+
+### 5. You can get a Pixel 11 Pro for what flagship phones used to cost
+- 摘要：Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or mor
+- 信源：The Verge（二级）
+- 日期：2026-11-28T12:15:00-05:00
+- URL：https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale
+
+### 6. Here’s what other Verge readers bought during Black Friday
+- 摘要：We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major
+- 信源：The Verge（二级）
+- 日期：2026-11-28T11:17:05-05:00
+- URL：https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday
+
+### 7. Police reportedly turn water cannons on protesters outside Meta offices in India
+- 摘要：Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reute
+- 信源：The Verge（二级）
+- 日期：2026-11-28T11:04:47-05:00
+- URL：https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices
+
+### 8. Kodak’s adorable Charmera keychain camera is on sale for just $30
+- 摘要：We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his r
+- 信源：The Verge（二级）
+- 日期：2026-11-28T10:13:51-05:00
+- URL：https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026
+
+### 9. Here are the best Black Friday deals you can still grab for $30 or less
+- 摘要：What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, e
+- 信源：The Verge（二级）
+- 日期：2026-11-28T09:03:00-05:00
+- URL：https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026
+
+### 10. The Alexa Photo Frame is the Echo Show without the bits you hate
+- 摘要：I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years 
+- 信源：The Verge（二级）
+- 日期：2026-11-28T09:00:00-05:00
+- URL：https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review
+
+### 11. The Download: Innovators Under 35 nominations are open, and a bionic window into the mind
+- 摘要：This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. 
+- 信源：MIT Tech Review（二级）
+- 日期：Fri, 27 Nov 2026 13:00:00 +0000
+- URL：https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/
+
+### 12. Our 2027 Innovators Under 35 competition is now open
+- 摘要：Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest cl
+- 信源：MIT Tech Review（二级）
+- 日期：Fri, 27 Nov 2026 10:48:47 +0000
+- URL：https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/
+
+### 13. How cutting-edge prosthetics can help probe the human mind
+- 摘要：Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury
+- 信源：MIT Tech Review（二级）
+- 日期：Fri, 27 Nov 2026 10:00:00 +0000
+- URL：https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/
+
+### 14. The Download: Better bionic hands and AI’s natural-gas boom
+- 摘要：This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. 
+- 信源：MIT Tech Review（二级）
+- 日期：Thu, 26 Nov 2026 13:10:00 +0000
+- URL：https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/
+
+### 15. The next generation of bionic hands is here—and they can feel
+- 摘要：Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves 
+- 信源：MIT Tech Review（二级）
+- 日期：Thu, 26 Nov 2026 09:59:00 +0000
+- URL：https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/
+
+
+## 金融市场（20条）
+
+### 1. The Iran war could shatter rising expectations of surplus oil supply in coming months
+- 摘要：Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.
+- 信源：CNBC（二级）
+- 日期：Sat, 28 Nov 2026 14:34:51 GMT
+- URL：https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html
+
+### 2. Inflation has shoppers hunting for value. That bodes well for Black Friday
+- 摘要：Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.
+- 信源：CNBC（二级）
+- 日期：Fri, 27 Nov 2026 22:00:57 GMT
+- URL：https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html
+
+### 3. AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth
+- 摘要：AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers.
+- 信源：CNBC（二级）
+- 日期：Fri, 27 Nov 2026 16:43:14 GMT
+- URL：https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html
+
+### 4. AI data center boom strains construction labor across the U.S.
+- 摘要：CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.
+- 信源：CNBC（二级）
+- 日期：Sat, 28 Nov 2026 14:00:01 GMT
+- URL：https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html
+
+### 5. Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims
+- 摘要：Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 
+- 信源：CNBC（二级）
+- 日期：Sat, 28 Nov 2026 13:46:46 GMT
+- URL：https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html
+
+### 6. The S&P 500 is in a correction. Bear markets and recessions don't always follow
+- 摘要：The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a rece
+- 信源：CNBC（二级）
+- 日期：Fri, 27 Nov 2026 13:21:56 GMT
+- URL：https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html
+
+### 7. Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher
+- 摘要：President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be "immediately investigated."
+- 信源：CNBC（二级）
+- 日期：Fri, 27 Nov 2026 15:52:00 GMT
+- URL：https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html
+
+### 8. Saudi Arabia shifts Vision 2030 spending amid economic and security pressure
+- 摘要：The Kingdom is moving from "spending and delivery at any cost" to "spending and delivery at the right cost," Economic Minister Faisal Alibrahim told C
+- 信源：CNBC（二级）
+- 日期：Sat, 28 Nov 2026 06:00:01 GMT
+- URL：https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html
+
+### 9. The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment
+- 摘要：Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual 
+- 信源：CNBC（二级）
+- 日期：Sat, 28 Nov 2026 13:00:02 GMT
+- URL：https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html
+
+### 10. New car prices are at a record high. Here's where to look for deals
+- 摘要：While the average price of a new car hit $51,109 in October, according to Kelley Blue Book, many buyers are spending far less on their purchase. Here'
+- 信源：CNBC（二级）
+- 日期：Fri, 27 Nov 2026 13:15:01 GMT
+- URL：https://www.cnbc.com/2026/11/27/new-car-buying-deals-buying-tips.html
+
+### 11. He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn
+- 摘要：After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.
+- 信源：CNBC（二级）
+- 日期：Sat, 28 Nov 2026 14:34:57 GMT
+- URL：https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html
+
+### 12. Africa’s richest man is taking his mega-refinery public in a blockbuster IPO
+- 摘要：Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.
+- 信源：CNBC（二级）
+- 日期：Sat, 28 Nov 2026 06:00:01 GMT
+- URL：https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html
+
+### 13. Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike
+- 摘要：Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do
+- 信源：CNBC（二级）
+- 日期：Wed, 25 Nov 2026 21:56:43 GMT
+- URL：https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html
+
+### 14. Jensen Huang's return did little to ease AI jitters. We used the weakness to buy
+- 摘要：Jensen Huang's return sparked a fleeting AI rally, but persistent market volatility gave us another opportunity to put cash to work.
+- 信源：CNBC（二级）
+- 日期：Fri, 27 Nov 2026 18:46:20 GMT
+- URL：https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html
+
+### 15. Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding
+- 摘要：Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operatio
+- 信源：CNBC（二级）
+- 日期：Fri, 27 Nov 2026 18:20:32 GMT
+- URL：https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html
+
+
+## 中国出海（20条）
+
+### 1. I left New York after getting laid off from my tech job and moved to China at 29. I no longer want my old life back. - Business Insider
+- 摘要：I left New York after getting laid off from my tech job and moved to China at 29. I no longer want my old life back.&nbsp;&nbsp;Business Insider
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 14:07:01 GMT
+- URL：https://news.google.com/rss/articles/CBMid0FVX3lxTFB2eF9lclpfYTZsRjhESUtyei1mS19GaG1iLTdMbjA1Y1RUZzlFX0F4eE5WdzZTU1BTam1Wbkp6QmJETVk5R2RudUhvZ2dsS3pRWW44dkpUdWYwS0lxS3RiRWZmZlNzZFBLMWhNMHo3eHppMVlBbC1F?oc=5
+
+### 2. China’s Didi Posts 57% Jump in Revenue from Overseas Business - Bloomberg.com
+- 摘要：China’s Didi Posts 57% Jump in Revenue from Overseas Business&nbsp;&nbsp;Bloomberg.com
+- 信源：Google News（二级）
+- 日期：Fri, 27 Nov 2026 09:55:15 GMT
+- URL：https://news.google.com/rss/articles/CBMisAFBVV95cUxNNHdzQVdwdVBDaVBSZElhaVN6a281RG5xTHlBV2x6d0ZwSUZMdGNkbmplRmxWeUFWT2xGY0JQcG1QU3VwdmdwZEQ3akhTaV9paUh2X2JLNUt6YmRMZ2tOc3NDX2xqMm1LY20yS3I1cDNQbTJnbWZIWEltNnBhaEpDejk1dzU3UXEwbXkzLTZiR2l6bnRpeVJkc0s2TUk0ejl5ODVNWkxSTmJZR1BlSkJvag?oc=5
+
+### 3. China's New Regulation: An Outbound Deal Readiness Plan - Global Advisory Experts
+- 摘要：China's New Regulation: An Outbound Deal Readiness Plan&nbsp;&nbsp;Global Advisory Experts
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 01:59:08 GMT
+- URL：https://news.google.com/rss/articles/CBMioAFBVV95cUxNcXhnV29yUUNVWGRjR0hyTXpRSEdjLWRaVFdPYVU3T2ZUWlhvcUVRX2NLN3VBWVdqb1RIZjVqeENjNG5vNXBXcWxyd0FaRlQ5cW8xV0J1b3FwNUg5OVJsbTZBWklYN2ItZ1QzbkpkZk41Q3FGVE5VaEJ1YlRZcXA2dV9vdnM0MjJ1NEdwY2hBRFZtRllsZjBxYWRNSG00OGhw?oc=5
+
+### 4. FAWCAR begins overseas deliveries of JOYEE N01 - China Daily
+- 摘要：FAWCAR begins overseas deliveries of JOYEE N01&nbsp;&nbsp;China Daily
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 04:50:03 GMT
+- URL：https://news.google.com/rss/articles/CBMifkFVX3lxTE1GQU4teTNpMzNtZExfbUIxaUhiYlJRT1d6a0J4T1FRRG40bGExRjBtZkc2T1otODVXa1RxeHlvUHg4d0piaS1ENWZPeWlQbWVLSmhQMV9kdWY0a1EwZHN1cTJ1WEtaTDZ5dUwxb0MyZmVseWFfX2ZrSkJLYVNMUQ?oc=5
+
+### 5. Profit Repatriation from China: Why Your Exit Route for Cash Should Be Designed at Entry - China Briefing
+- 摘要：Profit Repatriation from China: Why Your Exit Route for Cash Should Be Designed at Entry&nbsp;&nbsp;China Briefing
+- 信源：Google News（二级）
+- 日期：Fri, 27 Nov 2026 11:37:20 GMT
+- URL：https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVZTeTVYcHh5Q3BvcGtmVXY3Q1FXWHY4dy1vTlFiVDh4b0FvSzlBazZOTE53MTdHRkFMYUhzQjFjQ3hGeFQtdnVYaTg5YWJ3UnBhSVNzWndRTF9CdTZLa0dsdDlsWGhCUzlJdkFjeVFPV0kxWEdUMXkzdXBWWjZJVTZxS05SYWFJcXRvTWhXZFpYamJV?oc=5
+
+### 6. A Game-Changing Move Just Gave America the Edge Over China in AI - WSJ
+- 摘要：A Game-Changing Move Just Gave America the Edge Over China in AI&nbsp;&nbsp;WSJ
+- 信源：Google News（二级）
+- 日期：Thu, 26 Nov 2026 12:42:00 GMT
+- URL：https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1dvWjR3SFB3M2hyVEtON1huQkRwWGJsX3g3aWZZS3ZpYVpsRjgtR3VfWjQyNGRhSWpRbENpTWVzNGNoNEhZbzBxaU51aE5lb3otbDF4d0JtRm0yak1lX1dtV1k2My1TZlBKbVA5OU9sRjhxZlk1NGVrX1FGcVFoZHdOcVNhMERSZkhaSHlPN2FKcHFVbTZUbm5FUmdtbmc?oc=5
+
+### 7. EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say - Reuters
+- 摘要：EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say&nbsp;&nbsp;Reuters
+- 信源：Google News（二级）
+- 日期：Thu, 26 Nov 2026 07:30:27 GMT
+- URL：https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5
+
+### 8. China's Sany pushes AI into heavy machinery as overseas sales grow - Nikkei Asia
+- 摘要：China's Sany pushes AI into heavy machinery as overseas sales grow&nbsp;&nbsp;Nikkei Asia
+- 信源：Google News（二级）
+- 日期：Fri, 27 Nov 2026 06:42:00 GMT
+- URL：https://news.google.com/rss/articles/CBMirwFBVV95cUxNc0Yyc29DdWZ1UndvZVNCTDZCVDV4Z2pZXzlxbUtiS3pVUFRIMDJ6OWFic255RzVjMndZLVY2VWVHbkt4SFJCN3I1Uy0tSlo1ZDh1ZzNKdXNSeEhEcHdCV0tCUTNVZFViX2dXRmNjbzVXN1R3N2d1NVFRa3JXSEpIdWxaZU5Lbnl0SU85d0xJeDV2ZFdLUnNhenQ4NzJ5MW5pc3ctcnI2VG40bXdqME9B?oc=5
+
+### 9. China’s wind turbine makers look abroad as pressures grow at home - Financial Times
+- 摘要：China’s wind turbine makers look abroad as pressures grow at home&nbsp;&nbsp;Financial Times
+- 信源：Google News（二级）
+- 日期：Fri, 27 Nov 2026 05:01:35 GMT
+- URL：https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ09TY3VlcnkzOGNWZ0p5WV9vZmQyZVNsQ3hYTk9lT1VPRVpDdE9NUHBTOWdNZHBRY3lxZU02dHFFNnQtaTg1anBuYkgtcktBQU9YdlBoVHFmOHlMOHB4YVExYTN2NUNNcFBieTBuTlNqNTdwd1NabTFzMEVGWFJHa2JWZ0o?oc=5
+
+### 10. Tapestry Eyes Further Growth in China & Europe With Coach - TradingView
+- 摘要：Tapestry Eyes Further Growth in China & Europe With Coach&nbsp;&nbsp;TradingView
+- 信源：Google News（二级）
+- 日期：Fri, 27 Nov 2026 12:09:00 GMT
+- URL：https://news.google.com/rss/articles/CBMisAFBVV95cUxOeWxzc0txMW9JaFlfLXFmc3F4VmFlaUw0SDZvOENOdkc2b3ZFSF9YWXQ0NGJZY1BUUTZhb1h3NjFWd3BSQ21LeldaYnQzR3JzenVRT29PcEhRSkZSY0wwUmVqV1Y1VXYycGhhNEYtd3RtZV9wNXhhZlJUUW5yNDdxLWl0cG9aMFE2eGNhT2VWSWh0Z3lNYzJpOEgxeGJSc0JpWktkN0FQczQ3QVlQNENiNA?oc=5
+
+### 11. FinVolution Q3 2026 slides: China reset drags profit as overseas surges - Investing.com
+- 摘要：FinVolution Q3 2026 slides: China reset drags profit as overseas surges&nbsp;&nbsp;Investing.com
+- 信源：Google News（二级）
+- 日期：Thu, 26 Nov 2026 01:51:55 GMT
+- URL：https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0UtbkF6NGFQbV95MHBCUVh1QnJZMFR2aU5abzBrYkE1Mlg4bWNMVFY2dzNUanNjRGJxYnh2ZzlBSHBhRzRTLWxXUl9RNk42Sk9FLUNoamJRVXQ4UlF3TTNsbVhRVmhDeW9haGZWY05vVTFvRWpUeWtJemI1TC0teDhFazNTVEJ1RTR4Vk8wY2hXV2gwaF9oaExoMGE4VzhHZkFqOHkyNE14UWI0MjJfenFnai1USVdDdjJaZHFvWHFJb3pzaXc?oc=5
+
+### 12. Stepping up the game - chinadailyhk
+- 摘要：Stepping up the game&nbsp;&nbsp;chinadailyhk
+- 信源：Google News（二级）
+- 日期：Fri, 27 Nov 2026 06:47:02 GMT
+- URL：https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HRDVIbWgxVUFNblMtVFhxMEFTTzU1cWR0V2NkamQwdUc0ZXdQQS1rdzFlMTZvZzRyS3dxaHRqa1dnTnRDT3YtSHk4Rlg3cmNwWkhmdUlvNzY?oc=5
+
+### 13. Interpoma China 2027 to bring together global apple industry - FreshPlaza
+- 摘要：Interpoma China 2027 to bring together global apple industry&nbsp;&nbsp;FreshPlaza
+- 信源：Google News（二级）
+- 日期：Fri, 27 Nov 2026 13:12:21 GMT
+- URL：https://news.google.com/rss/articles/CBMiugFBVV95cUxQazdEUWJfelVFTXQzT05MR25ja0lKZjVvVTBSM0VFQ0thYlJuXzRHNHdYZGhFTkpRay14RWhlZGVDNndvUXloTWc4dVBiNkhkV2pvWjc2WU1WVURjN3hrVkpYNEZzVldxRlFMNTY2TmtGWTBkVkZfOFlydjEzSHRpdWo3U1diaTlyMHJvVDA1eUxwSmV6Z3ZlOTFFMWxDd1BPLU5sUUsxQ0ZUWnJGNlNJMUNja2FtTVhyV3c?oc=5
+
+### 14. Chinese carmakers out to strengthen electric mobility lead at Guangzhou car show - South China Morning Post
+- 摘要：Chinese carmakers out to strengthen electric mobility lead at Guangzhou car show&nbsp;&nbsp;South China Morning Post
+- 信源：Google News（二级）
+- 日期：Thu, 26 Nov 2026 08:00:06 GMT
+- URL：https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSW9kZjdwTTlNUjJGZFdZZG1SOERPRXZ0OFdOVFF0VWNYWnY1Zmp3S0ZJVFdrc0JYSG1oRXc4Ylc2MTlHa1FZSlhTRUNrX3hvOEwwMDR0N0MtVnNLekU2cmpQWU1QaW5MSTd1WG5CcWdpMUlISmNnZ2w1SXZ5Y1pPaG9tX05OOEpBOERSOVkwWG1sMm41cURQbXF1ZXNWZkdhUlQwTVBacmEwWi1pY0owOGNMM1dwRUhIc1hwV3hBX2x6Q3JtLS1ZV2FCSFhxSTBKYnc?oc=5
+
+### 15. Interpoma returns to China in 2027 - Fruitnet
+- 摘要：Interpoma returns to China in 2027&nbsp;&nbsp;Fruitnet
+- 信源：Google News（二级）
+- 日期：Fri, 27 Nov 2026 04:41:40 GMT
+- URL：https://news.google.com/rss/articles/CBMijAFBVV95cUxORXhxY21GanJWeGxpVE9TY1BDcGp1UnZMNEpsTG9sdlZXOHhHZlB5dWxWcXUySVM3TmZURUhvS29CRjYzT2lXUHBwQnpvRHo0SlNzdHUzSGlVa256M2J0YkRualY3ZFB0elE4SFlER25UcFVDMm95dW9odUV1dFk1YU5mZ2cwZ1Q2SlR5dw?oc=5
+
+
+## 地缘政治（20条）
+
+### 1. Former minister arrested in Paraguay’s latest Ueno Bank failure fallout
+- 摘要：A former economy minister has been detained, accused of financial crimes linked to Paraguay&#039;s collapsed Ueno Bank.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 19:17:10 +0000
+- URL：https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss
+
+### 2. Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot
+- 摘要：Prime Ministerial hopeful Eisenkot offers talks with Netanyahu to test whether Likud is &#039;ready for genuine unity&#039;.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 18:48:52 +0000
+- URL：https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss
+
+### 3. US civil rights group challenges ICE subpoenas as attack on speech
+- 摘要：The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 18:27:22 +0000
+- URL：https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss
+
+### 4. Russia and Ukraine strike energy infrastructure, as attacks kill 10
+- 摘要：Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 18:06:10 +0000
+- URL：https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss
+
+### 5. Dozens reported killed in series of Myanmar air attacks
+- 摘要：A wedding party, school, monastery, market and camp for displaced people were bombed.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 17:29:28 +0000
+- URL：https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss
+
+### 6. Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time
+- 摘要：Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 17:07:44 +0000
+- URL：https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss
+
+### 7. Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed
+- 摘要：Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 17:05:47 +0000
+- URL：https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss
+
+### 8. Brentford thrash Manchester United 4-0 as Pochettino has horror home debut
+- 摘要：Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 17:00:58 +0000
+- URL：https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss
+
+### 9. Advertisement urging end of US military aid to Israel dropped by NBC: Reports
+- 摘要：The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 16:43:01 +0000
+- URL：https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss
+
+### 10. Video shows aftermath of deadly air strike at Myanmar wedding venue
+- 摘要：A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 15:59:08 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss
+
+### 11. Mo Salah’s red bus blunder leaves players amused
+- 摘要：After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 15:47:31 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss
+
+### 12. Arsenal vs Manchester City: Premier League – teams, prediction, lineups
+- 摘要：Al Jazeera takes a closer look at the early season title showdown as EPL holders and leaders Arsenal host Man City.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 15:37:38 +0000
+- URL：https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss
+
+### 13. US environmental agency says no rise in contamination after Iowa detonation
+- 摘要：US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 15:22:35 +0000
+- URL：https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss
+
+### 14. Violence erupts at anti-government protests in Albania
+- 摘要：Violence erupts at anti-government protests in Albania
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 14:57:51 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss
+
+### 15. Albania police, protesters clash as thousands rally against the government
+- 摘要：Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.
+- 信源：Al Jazeera（二级）
+- 日期：Sat, 28 Nov 2026 14:50:01 +0000
+- URL：https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss
+
+
+## 消费与数码（20条）
+
+### 1. These Galaxy Z Fold 8 Tweaks Will Help You Take Full Advantage of Its 2 Screens
+- 摘要：Samsung’s Galaxy Z Fold 8 has a refreshing new design for a foldable phone, but you need to change these settings to make the most of it.
+- 信源：CNET（二级）
+- 日期：2026-11-28T13:00:00Z
+- URL：https://www.cnet.com/tech/mobile/these-galaxy-z-fold-8-tweaks-will-help-you-take-full-advantage-of-its-two-screens/
+
+### 2. Tired of Sudden Outages? Your Go-To Prep Guide for Everyday Disruptions
+- 摘要：Don’t let AI failures or cyberattacks disrupt the services you rely on.
+- 信源：CNET（二级）
+- 日期：2026-11-28T13:00:00Z
+- URL：https://www.cnet.com/tech/services-and-software/outage-prep-guide-for-emergencies/
+
+### 3. Apple Stays Winning as Smartphone Sales Continue to Slump
+- 摘要：Memory prices continue to be a problem, especially for cheaper phone sales.
+- 信源：CNET（二级）
+- 日期：2026-11-27T23:07:02Z
+- URL：https://www.cnet.com/tech/mobile/apple-wins-smartphone-sales-slump/
+
+### 4. This Portable Spot Cleaner From Bissell Is an Affordable Alternative to the Shark StainForce on Black Friday
+- 摘要：You don’t need to buy a full-sized carpet cleaner for your pet’s messes.
+- 信源：CNET（二级）
+- 日期：2026-11-27T16:25:15Z
+- URL：https://www.cnet.com/home/kitchen-and-household/shark-stainforce-bissell-little-green-black-friday-deals/
+
+### 5. Apple Brings Its iPhone Broadcasting to Formula 1 at the Las Vegas Grand Prix
+- 摘要：Apple, the F1 broadcast provider in the US, is supplementing coverage with its own iPhone cameras.
+- 信源：CNET（二级）
+- 日期：2026-11-27T16:00:00Z
+- URL：https://www.cnet.com/tech/apple-iphone-broadcasting-f1-las-vegas/
+
+### 6. After 24 Hours With Kodak’s SlideTag, Buying One for the Whole Family Is My Big Black Friday Splurge
+- 摘要：This clever little keychain just became my go-to holiday gift, and it’s not even on sale.
+- 信源：CNET（二级）
+- 日期：2026-11-25T16:01:22Z
+- URL：https://www.cnet.com/tech/kodak-slidetag-is-my-black-friday-splurge/
+
+### 7. Best Black Friday E-Bike and Electric Scooter Deals: Save Up to $1,100
+- 摘要：From everyday commuter e-bikes to high-performance scooters and beginner-friendly electric unicycles, here are some of the best Black Friday deals on 
+- 信源：CNET（二级）
+- 日期：2026-11-27T15:00:00Z
+- URL：https://www.cnet.com/tech/best-black-friday-e-bike-and-electric-scooter-deals-save-up-to-1100/
+
+### 8. Black Friday Porch Pirates Don’t Care About Your Doorbell Camera. Follow This Expert Plan Now
+- 摘要：Soda was stolen moments after delivery. One expert says it’s a common tactic.
+- 信源：CNET（二级）
+- 日期：2026-11-25T19:00:00Z
+- URL：https://www.cnet.com/home/security/package-theft-advice/
+
+### 9. Fast Fashion Fiasco: Shein to Pay $100 Million in FTC Complaint
+- 摘要：The company agrees to the fine after the FTC alleged it deceived US customers.
+- 信源：CNET（二级）
+- 日期：2026-11-26T01:23:54Z
+- URL：https://www.cnet.com/tech/shein-fast-fashion-lawsuit/
+
+### 10. We Shot a Ship Into an Asteroid to See if It Would Move. See the First Images of the Impact
+- 摘要：It turns out that DART did vastly more damage than anyone had anticipated.
+- 信源：CNET（二级）
+- 日期：2026-11-26T00:18:52Z
+- URL：https://www.cnet.com/science/space/esa-hera-dimorphos-first-images/
+
+### 11. New To-Do List Item: Find Replacement for Microsoft To Do
+- 摘要：If you use the free app, set your task list for To Do’s retirement next year.
+- 信源：CNET（二级）
+- 日期：2026-11-25T21:30:20Z
+- URL：https://www.cnet.com/tech/services-and-software/microsoft-retiring-to-do-planner-app/
+
+### 12. The FCC Approved a Million SpaceX Satellites for Data Centers in Space
+- 摘要：“I think this is a mistake,” one astrophysicist tells CNET.
+- 信源：CNET（二级）
+- 日期：2026-11-25T20:44:27Z
+- URL：https://www.cnet.com/science/space/the-fcc-approved-a-million-spacex-satellites-for-data-centers-in-space/
+
+### 13. Lenovo Is Taking $758 Off the Legion Go S SteamOS Handheld for Black Friday
+- 摘要：You can get the Legion Go S with 1TB of storage for your Steam games at Lenovo, where the handheld is down to $850, from $1,608.
+- 信源：CNET（二级）
+- 日期：2026-11-25T18:42:22Z
+- URL：https://www.cnet.com/tech/gaming/lenovo-legion-go-s-steamos-handheld-black-friday/
+
+### 14. HBO Max’s Black Friday Deal Gets You a Year of DC, ‘Harry Potter,’ ‘The Pitt’ and More for Half Off
+- 摘要：HBO Max’s Basic with Ads plan is now $5.50 a month for Black Friday.
+- 信源：CNET（二级）
+- 日期：2026-11-25T18:22:34Z
+- URL：https://www.cnet.com/tech/services-and-software/hbo-max-black-friday-deal/
+
+### 15. I Tried Using Meta Muse and ChatGPT Dots to Save on Groceries. They’re Not Quite There Yet
+- 摘要：I tried using AI agents to build me the cheapest grocery order possible. They exhibited a startling lack of curiosity and autonomous thinking.
+- 信源：CNET（二级）
+- 日期：2026-11-25T18:14:33Z
+- URL：https://www.cnet.com/tech/services-and-software/meta-muse-and-chatgpt-dots-ai-agents-save-groceries/
+
+
+## 民生与社会（20条）
+
+### 1. Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind
+- 摘要：What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscapeAs a stu
+- 信源：Guardian（二级）
+- 日期：Fri, 27 Nov 2026 06:00:56 GMT
+- URL：https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind
+
+### 2. ‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record
+- 摘要：The US and Russia’s candidate for secretary general is on a charm offensive. Can she overcome London’s resistance to her bid?Lana Nusseibeh is in Brit
+- 信源：Guardian（二级）
+- 日期：Thu, 26 Nov 2026 12:37:42 GMT
+- URL：https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general
+
+### 3. At least 31 killed as fuel tanker crash ignites large fire on Cairo highway
+- 摘要：Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charredA crash involving a fuel tanker igni
+- 信源：Guardian（二级）
+- 日期：Thu, 26 Nov 2026 00:39:10 GMT
+- URL：https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway
+
+### 4. Swiss tourist killed and British and Americans injured by elephants in Cameroon
+- 摘要：Alain Throo, insurance executive based in London, reportedly gored and later died on hike near Mount Cameroon national parkA Swiss tourist has been ki
+- 信源：Guardian（二级）
+- 日期：Wed, 25 Nov 2026 14:03:18 GMT
+- URL：https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon
+
+### 5. Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini
+- 摘要：Kishanth Peramalya was denied entry due to sexual assault convictions and sent to Africa where he had no connectionsThe UK sent a Sri Lankan asylum se
+- 信源：Guardian（二级）
+- 日期：Wed, 25 Nov 2026 11:28:05 GMT
+- URL：https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini
+
+### 6. Costa Rica bars UN rapporteur on Palestinian territories from entering the country
+- 摘要：Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’Costa Rica has barred entry to the UN
+- 信源：Guardian（二级）
+- 日期：Sat, 28 Nov 2026 18:44:41 GMT
+- URL：https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories
+
+### 7. Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis
+- 摘要：As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of optionsThe small p
+- 信源：Guardian（二级）
+- 日期：Sat, 28 Nov 2026 16:00:44 GMT
+- URL：https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown
+
+### 8. Argentina fails to block oil drilling off Falkland Islands
+- 摘要：UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s rulingThe UK has called on Argentina to stop 
+- 信源：Guardian（二级）
+- 日期：Sat, 28 Nov 2026 13:22:10 GMT
+- URL：https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal
+
+### 9. ‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament
+- 摘要：Hundreds of thousands of Canadians call for Pete Hoekstra to be declared ‘persona non grata’A petition signed by nearly 290,000 Canadians calling on M
+- 信源：Guardian（二级）
+- 日期：Fri, 27 Nov 2026 21:24:10 GMT
+- URL：https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition
+
+### 10. Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols
+- 摘要：Closely watched decision exposes tensions between minority rights and the power of government to override those rightsCanada’s top court has largely u
+- 信源：Guardian（二级）
+- 日期：Fri, 27 Nov 2026 16:13:07 GMT
+- URL：https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols
+
+### 11. ‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade
+- 摘要：DPP nearly doubles number of constituencies it controls, with outcome expected to anger BeijingTaiwan’s ruling party secured its best result in a deca
+- 信源：Guardian（二级）
+- 日期：Sat, 28 Nov 2026 17:39:53 GMT
+- URL：https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china
+
+### 12. New Zealand election: final results show ruling coalition needs minor party to govern
+- 摘要：Incumbent prime minister Christopher Luxon loses majority and needs support of Opportunity party to remain in power, or country faces another election
+- 信源：Guardian（二级）
+- 日期：Fri, 27 Nov 2026 02:38:15 GMT
+- URL：https://www.theguardian.com/world/2026/nov/27/new-zealand-nz-election-2026-final-results
+
+### 13. Threat from China looms large over Taiwan’s local elections
+- 摘要：Taiwanese officials raise alarm over interference by China in elections that will shape fortunes of ruling partyTaiwanese voters go to the polls on Sa
+- 信源：Guardian（二级）
+- 日期：Fri, 27 Nov 2026 01:00:49 GMT
+- URL：https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections
+
+### 14. China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals
+- 摘要：Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’Trump proposing new tariffs on 14 part
+- 信源：Guardian（二级）
+- 日期：Thu, 26 Nov 2026 12:00:22 GMT
+- URL：https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat
+
+### 15. ‘Trapped in grief’: wife of Japanese journalist detained by Russia pleads for his release
+- 摘要：Yuki Imai being held in Moscow on allegations he conducted ‘espionage’ while working for a newspaper in Sakhalin island in Russia’s far eastThe wife o
+- 信源：Guardian（二级）
+- 日期：Thu, 26 Nov 2026 05:16:17 GMT
+- URL：https://www.theguardian.com/world/2026/nov/26/japanese-journalist-yuki-imai-detained-in-russia-wife-pleads-his-release
+
+
+## 政策与监管（20条）
+
+### 1. Republicans consider changing tariff stance - The Arkansas Democrat-Gazette
+- 摘要：Republicans consider changing tariff stance&nbsp;&nbsp;The Arkansas Democrat-Gazette
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 09:44:00 GMT
+- URL：https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGJXenVadVdmYmthLWN0ZzZ5QnA5d3NyYVNtaW5zWGJaTl8xQm5xdUJ5NjV4S2VUaWNabW5kSFZtaldueFFYUW50b1dYek1CZ0wxTjQ0d3ZjTmxENjBHRzZnSnVUUzYzTnFYY21mMU0zOXItcmRNM1ZNaWc2TXpXWDRXdXl0bVZmY01FLTh5THIwTzFkTWdJ?oc=5
+
+### 2. A minimal two-state allosteric dimer model for SARM1 regulation and paradoxical activation by orthosteric inhibitors - Nature
+- 摘要：A minimal two-state allosteric dimer model for SARM1 regulation and paradoxical activation by orthosteric inhibitors&nbsp;&nbsp;Nature
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 13:06:13 GMT
+- URL：https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BN1lEaUE3UEhCcTVlVFdXUllaQVJaQUJReUdMVVRBbEdsX3VJQVlDZVFiMzdDbXlfb0Q5b1lndUZNNkVXTW5Bb3QzRHZTeE1CVEVJRlRUdEFjUHE5c0NV?oc=5
+
+### 3. China and Brazil Lead Pushback Against Trump’s ‘Unacceptable’ Tariff Threats - Time Magazine
+- 摘要：China and Brazil Lead Pushback Against Trump’s ‘Unacceptable’ Tariff Threats&nbsp;&nbsp;Time Magazine
+- 信源：Google News（二级）
+- 日期：Thu, 26 Nov 2026 18:42:35 GMT
+- URL：https://news.google.com/rss/articles/CBMijAFBVV95cUxPd0o3Tl9wSlp6TkNJeGc2VW5oT1hPeHR2dGZpcnIzSkF2N3R2REt1WTZxZXNoeGVOZjZUZWo5dVNzQ0RFUVVLOXM3cmVRX0tIY3ZfU09KSXBhY3NqNzlHaHJzUUk5MmdsbEE4cW5SN3k3Nk0yRUt1bUJLV1UwXzhodkNYTXFUZDZmc0x4bg?oc=5
+
+### 4. Dow Jones Forecast: Trump Tariff Risks Cloud the Rally Above 50,000 - FXEmpire
+- 摘要：Dow Jones Forecast: Trump Tariff Risks Cloud the Rally Above 50,000&nbsp;&nbsp;FXEmpire
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 17:38:41 GMT
+- URL：https://news.google.com/rss/articles/CBMitwFBVV95cUxPSzZNS2RSM0JrSWVpaXZTYV9OQm5yeGx3OHROeVg3Nk5HaXJnQmVIRnBkMmNpXzViWEp6d3JsYmNKdUZ2SDlIUk51cGVNdVU4LUhLbmRmVnhmdWM1elN6aVJVa09ZdVZ3VnI4MHY3Q3BnaE5kTDROT01DX2RQS1BSUFRwLU02ZEFiVG5iNnRhRnU3UTQ3N2pwTlhHVThUcFpWMVRvMGE3b1dlcnhPbWF3dnQ1RDRVSUE?oc=5
+
+### 5. Askarov, Sharks get first home regulation win against Golden Knights - NHL.com
+- 摘要：Askarov, Sharks get first home regulation win against Golden Knights&nbsp;&nbsp;NHL.com
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 04:06:26 GMT
+- URL：https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTVFeDR1eExPaVdwaEZZYmxHcVoxOVZaQTZGcHRnbncxeG1Kb0IzSWRrNXktY2s2SW9jNFMwNHd4MjNEQ1FDQXF4cVhKV0hKT2pkWlM5YzFOSmxKdVM1NmVHcWdaYW9iTFotejdERkt5b2hfM1RnOEl2VDFUajU1TEh2R1VTcUhTVmpKU25yZEdSOEU?oc=5
+
+### 6. 3 U.S. Steel Stocks With Tariff Support Investors Should Watch - Yahoo Finance
+- 摘要：3 U.S. Steel Stocks With Tariff Support Investors Should Watch&nbsp;&nbsp;Yahoo Finance
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 10:08:34 GMT
+- URL：https://news.google.com/rss/articles/CBMikgFBVV95cUxOZFNNRDhYdnpIcUtGdWNQa0NWUEVrdllDdklqRFVVWHM3dDFPRURLUGNaNWlpczdlOWtXM3BoenhUZ2xvUmJEZzZFYWxBdHR0WmxnTlhMWTRvY3dvRlBpT24wdXBiNWtDRndOZ2RocjdxN3RJR0dRVGxBcV9HRzJ3ckhUZjJ3S0hRclB0VG1mVHlrUQ?oc=5
+
+### 7. Trump’s tariffs have become America’s new normal - Al Jazeera
+- 摘要：Trump’s tariffs have become America’s new normal&nbsp;&nbsp;Al Jazeera
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 06:58:56 GMT
+- URL：https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkRXTlVRWkRPclk0V1VrRkJ5eVIwUlh3YzdSVVQxb3FaLW9seFBGZEVGTVY4TzZMTFl4QU0zOURPSGdEQTBXdnUxaVNnOWdUNm03dk9CdTA5SUIxaGd1Q3BkS0t0d1ptdVlDeWV6WUtsdTZ2X0p6VUVBa1EtQ0NTVmU4RnpsVUg4UWZVTkk3TGVuN25ZWXdV0gGcAUFVX3lxTE1CbzQ4NGhaaDhwODNKdjZmT2JVaTRmTTVpQUZjVTBaYTNaVGJIbWdZVE04LUVQUkxwWlduN1VJc3dkNzRfcUIzU29FSmd4N084N1B5OUNrMzNkZlJ6LTYzMnlnRDVpRmN6S2ttdFpGRVp0Wm5OOU9sYkw2Mmpkc2dyeUpLSVhpLVpNMEc5WFJZOUc1bnhnUWZhNkJRaA?oc=5
+
+### 8. U.S. tariff-hike threats pile pressure on partners to sign trade deals - CNBC
+- 摘要：U.S. tariff-hike threats pile pressure on partners to sign trade deals&nbsp;&nbsp;CNBC
+- 信源：Google News（二级）
+- 日期：Thu, 26 Nov 2026 07:58:19 GMT
+- URL：https://news.google.com/rss/articles/CBMid0FVX3lxTFBNbWY3Z2hNLWJsb3dsYmdKakJjZEVaU21VaTV3WEFZV196bldhMGJEeUlFMHJlSjV2UHU5eFhrTS1BQldGTTdKemhscThySFJfLW55ZE1PUGpFeHN0bUtjaDR5MzNHZ3RVODBhU0IxTnBuNmdySG400gF8QVVfeXFMTkRUVDZGZkdHZ1VDMWpGcWtvc01hVlJwd0lwdDJUYU9OZXV2NjdYRFNTUmprbFRuWEkxd1lrOFJfR1NVbXE3S0dMMXBLNk9qTGlsSFBDVEtqYWxuOXc4WTMzUHFZTENRQlFLeDM3cldOTHpxVlYzR2NNRC1BcQ?oc=5
+
+### 9. HM POWER: China Leading F-Gas Regulation Compliant Switchgear Manufacturer Expanding European Market Presence - The Courier-Journal
+- 摘要：HM POWER: China Leading F-Gas Regulation Compliant Switchgear Manufacturer Expanding European Market Presence&nbsp;&nbsp;The Courier-Journal
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 17:52:05 GMT
+- URL：https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTnBmUS1qM0hXS0pYZkRQaGlYbkJRUW10OElSM3g1aGp2Sk9ESjhPd19fbENiNDJvNVZra012dzdhR083TUtUWHhlcWtRTFd5NUd6MzB2T2t4S2xxN3lNT3IzTEZhMWZOMno2MzU4X0ZONlNXbzRYckV5eVUtamstTHBsY3RFWGRDc1dnT0xCbUkxdmtPdWNmUmtlTWx0UFF1ZTNaY3hnb0s3Umltb3BjeHJEMzUxWVN1YTdILUUxU3V2Y0h3OHdJWjlYc1F2S09mUkcweFhQNEdOOXZSWVJ4ajcyVmYtY2FQYjdoSWZNSmpQbWtLYm42SHNKVi0?oc=5
+
+### 10. What are tariffs, how do they work and why is Trump using them? - BBC
+- 摘要：What are tariffs, how do they work and why is Trump using them?&nbsp;&nbsp;BBC
+- 信源：Google News（二级）
+- 日期：Thu, 26 Nov 2026 18:54:51 GMT
+- URL：https://news.google.com/rss/articles/CBMiWkFVX3lxTFBweHdveUp5S2F0aGJwSEs2U2lOMkF6NzRNZTd3bEJUdTQwVjhRX0pjZmFzZ25hRzk4MHE0WW9KVkEtUjIxRUNWbXRzX3pmd1A5UWhyaE5Ja1ZWdw?oc=5
+
+### 11. New US tariff proposal puts the fragile Washington-Beijing trade truce under pressure before January 10 - Latin Times
+- 摘要：New US tariff proposal puts the fragile Washington-Beijing trade truce under pressure before January 10&nbsp;&nbsp;Latin Times
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 05:35:20 GMT
+- URL：https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHVBUWJQM0NOV3lmZ3N2cjZhRXRXdWpBUmJkdFFrTXZUeDJNc2tPOVdodldXbGxGTk9HQXIyREV1VGV2SXFrRl81YU5wTkFzSkhfLTBXNG9aYXdMb3RrYkhFVGdIaFo3dVJqYWVNbDI0RlAzbHRfcUVsS1plSjdvZGFwbEhYWENN?oc=5
+
+### 12. Trump Administration Tariff Tracker - Wiley Rein
+- 摘要：Trump Administration Tariff Tracker&nbsp;&nbsp;Wiley Rein
+- 信源：Google News（二级）
+- 日期：Wed, 25 Nov 2026 20:45:00 GMT
+- URL：https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmOHhPR2NIU2JYTmJnT251UXkyUlNwTFNqWlJtZjFadl84QWdGazFTOExtMk1GQzV4dzVMbTFJbWlzalZUZW9ZT0V5VGZ2YXBib1pJcEpIak9fd1dIaFp1WDNtWTJ6NnNx?oc=5
+
+### 13. In 20th try, Sharks hand Knights first regulation loss in San Jose - Raleigh News & Observer
+- 摘要：In 20th try, Sharks hand Knights first regulation loss in San Jose&nbsp;&nbsp;Raleigh News & Observer
+- 信源：Google News（二级）
+- 日期：Sat, 28 Nov 2026 10:24:07 GMT
+- URL：https://news.google.com/rss/articles/CBMibkFVX3lxTFB2UzBPRmFMRVo1bC1lMmJOLUdlV1poazhxZUVzcnJqbHJ6emNPaGdPWUtQaDdheEtwejRDWGZMc240a1Vlc0JUalQ5TXp1R3NaUTZjdC1nSjFnWDNxZ21VN1ByY01IcU8tWmhkeVNB?oc=5
+
+### 14. China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals - The Guardian
+- 摘要：China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals&nbsp;&nbsp;The Guardian
+- 信源：Google News（二级）
+- 日期：Thu, 26 Nov 2026 12:00:00 GMT
+- URL：https://news.google.com/rss/articles/CBMimgFBVV95cUxNYUJrQ3VzcUs4NmJmXzMtVmx0dUYzaUZ0ZGw0MUM2X29UdG83c2Z1d2ZRR1JIQVYzbC1BQlA5NzgwUnFJUERLTG81aHd1WmptOU43UjFaekpVWGFFeDJtQUtybnpoNUVsUTdYbDV3MF9MME1hN2hvWl9BQ1U4NUd4NmZwR1FlTXBhckdUQTE1c21JMFR5ZHlOQWtR?oc=5
+
+### 15. Chile's antitrust authority seeks $80 million Apple fine over iOS - Reuters
+- 摘要：Chile's antitrust authority seeks $80 million Apple fine over iOS&nbsp;&nbsp;Reuters
+- 信源：Google News（二级）
+- 日期：Fri, 27 Nov 2026 14:33:48 GMT
+- URL：https://news.google.com/rss/articles/CBMitwFBVV95cUxQdkFMQmZOY0xINFg4c2ZMVEFDaG9VT0NvVjlKNXJYTWpmRDFYaTlESE50aEd5Q2RaRkg0OEZjdGlMYkpPQTFGRXcxYkZUVnFZS0IwaWV3eS02Z2lBWk96b0tvUlh3aGFlYTRrNW1iSV9XQjdFMi1FaUZ4M2ctUXNuMWN3ZTN4NDhYb1kzMmJSaU1rZUxxbUI1Q1MtazhFU1RnV0FQRTR5U2ZNQWJLTjFuUmgwVlFfc00?oc=5
+
+
+## 信源采集日志
+
+| # | 信源 | 级别 | 方向 | fetch方式 | 抓取条目 | 采集时间 |
+|---|------|------|------|----------|----------|----------|
+| 1 | The Verge | 二级 | 科技与AI | RSS自动 | 10条 | 2026-11-29 03:34 |
+| 2 | MIT Tech Review | 二级 | 科技与AI | RSS自动 | 10条 | 2026-11-29 03:34 |
+| 3 | CNBC | 二级 | 金融市场 | RSS自动 | 20条 | 2026-11-29 03:34 |
+| 4 | Google News | 二级 | 中国出海 | RSS自动 | 20条 | 2026-11-29 03:34 |
+| 5 | Al Jazeera | 二级 | 地缘政治 | RSS自动 | 20条 | 2026-11-29 03:34 |
+| 6 | CNET | 二级 | 消费与数码 | RSS自动 | 20条 | 2026-11-29 03:34 |
+| 7 | Guardian | 二级 | 民生与社会 | RSS自动 | 20条 | 2026-11-29 03:34 |
+| 8 | Google News | 二级 | 政策与监管 | RSS自动 | 20条 | 2026-11-29 03:34 |

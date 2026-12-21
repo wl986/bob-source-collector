@@ -1,4 +1,4 @@
-# 信源缓存（云端自动采集 · 2026-12-20 12:10）
+# 信源缓存（云端自动采集 · 2026-12-21 12:41）
 
 > 采集方式：GitHub Actions云端自动执行（电脑无需开机）
 > 采集时段：morning
@@ -8,919 +8,245 @@
 
 ## 科技与AI（40条）
 
-### 1. Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban
+### 1. In India, astrology apps have overtaken dating apps, with a boost from AI
+- 摘要：Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.
+- 信源：TechCrunch（二级）
+- 日期：Mon, 21 Dec 2026 01:00:00 +0000
+- URL：https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/
+
+### 2. ‘Dune’ director says ‘there’s no AI in the film’
+- 摘要："If it replaces human creativity, then there's a problem."
+- 信源：TechCrunch（二级）
+- 日期：Sun, 20 Dec 2026 21:48:42 +0000
+- URL：https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/
+
+### 3. US Senate passes new chip export controls
+- 摘要：The House could take up the bill on Monday.
+- 信源：TechCrunch（二级）
+- 日期：Sun, 20 Dec 2026 21:05:06 +0000
+- URL：https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+
+### 4. The underrated pleasures of an internet radio
+- 摘要：For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide
+- 信源：TechCrunch（二级）
+- 日期：Sun, 20 Dec 2026 18:34:00 +0000
+- URL：https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/
+
+### 5. Timothée Chalamet closes SNL with a plea for AI guardrails
+- 摘要：Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
+- 信源：TechCrunch（二级）
+- 日期：Sun, 20 Dec 2026 17:26:34 +0000
+- URL：https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/
+
+### 6. TechCrunch Mobility: From a beer run to a driverless truck business
+- 摘要：Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+- 信源：TechCrunch（二级）
+- 日期：Sun, 20 Dec 2026 17:05:00 +0000
+- URL：https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/
+
+### 7. a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld
+- 摘要：Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and lett
+- 信源：TechCrunch（二级）
+- 日期：Sun, 20 Dec 2026 16:10:00 +0000
+- URL：https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/
+
+### 8. Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban
 - 摘要：NYC passed a separate ban on December 12.
 - 信源：TechCrunch（二级）
 - 日期：Sat, 19 Dec 2026 21:26:42 +0000
 - URL：https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/
 
-### 2. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
+### 9. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
 - 摘要：An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his col
 - 信源：TechCrunch（二级）
 - 日期：Sat, 19 Dec 2026 20:43:28 +0000
 - URL：https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
 
-### 3. Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+### 10. Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
 - 摘要：Anthropic said, "We expect this approach to be unpopular."
 - 信源：TechCrunch（二级）
 - 日期：Sat, 19 Dec 2026 20:05:57 +0000
 - URL：https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
 
-### 4. The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free
+### 11. The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free
 - 摘要：For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.
 - 信源：TechCrunch（二级）
 - 日期：Sat, 19 Dec 2026 18:00:00 +0000
 - URL：https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/
 
-### 5. The best gadgets to make traveling easier this holiday season
+### 12. The best gadgets to make traveling easier this holiday season
 - 摘要：Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journe
 - 信源：TechCrunch（二级）
 - 日期：Sat, 19 Dec 2026 17:23:18 +0000
 - URL：https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/
 
-### 6. Cybersecurity leaders are not alright
+### 13. Cybersecurity leaders are not alright
 - 摘要：A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and gover
 - 信源：TechCrunch（二级）
 - 日期：Sat, 19 Dec 2026 02:45:00 +0000
 - URL：https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
 
-### 7. What Colossal didn’t say about its dire wolves
+### 14. What Colossal didn’t say about its dire wolves
 - 摘要：The dire wolf story is coming apart.
 - 信源：TechCrunch（二级）
 - 日期：Sat, 19 Dec 2026 01:10:18 +0000
 - URL：https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/
 
-### 8. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
+### 15. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
 - 摘要：Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scar
 - 信源：TechCrunch（二级）
 - 日期：Fri, 18 Dec 2026 23:43:27 +0000
 - URL：https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
 
-### 9. Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates
-- 摘要：In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.
-- 信源：TechCrunch（二级）
-- 日期：Fri, 18 Dec 2026 22:30:13 +0000
-- URL：https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/
-
-### 10. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension
-- 摘要：The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
-- 信源：TechCrunch（二级）
-- 日期：Fri, 18 Dec 2026 22:19:44 +0000
-- URL：https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
-
-### 11. Anthropic wants to pace AI development. Wall Street is betting on acceleration.
-- 摘要：Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pa
-- 信源：TechCrunch（二级）
-- 日期：Fri, 18 Dec 2026 20:48:26 +0000
-- URL：https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
-
-### 12. TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt
-- 摘要：In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.
-- 信源：TechCrunch（二级）
-- 日期：Fri, 18 Dec 2026 19:29:10 +0000
-- URL：https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/
-
-### 13. AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’
-- 摘要：The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.
-- 信源：TechCrunch（二级）
-- 日期：Fri, 18 Dec 2026 17:04:15 +0000
-- URL：https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/
-
-### 14. OpenAI adds live video chat to ChatGPT
-- 摘要：This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
-- 信源：TechCrunch（二级）
-- 日期：Fri, 18 Dec 2026 16:00:00 +0000
-- URL：https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
-
-### 15. Thinking Machines launches its real-time AI model in limited preview
-- 摘要：After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.
-- 信源：TechCrunch（二级）
-- 日期：Fri, 18 Dec 2026 01:32:25 +0000
-- URL：https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
-
 
 ## 金融市场（20条）
 
-### 1. Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet
-- 摘要：After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?
+### 1. Senate approves AI chip export control bills amid Nvidia scandal, sends to House
+- 摘要：The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act
 - 信源：CNBC（二级）
-- 日期：Fri, 18 Dec 2026 21:26:06 GMT
-- URL：https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html
+- 日期：Sun, 20 Dec 2026 20:06:14 GMT
+- URL：https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
 
-### 2. Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table
-- 摘要：Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others
+### 2. OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding
+- 摘要：OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.
 - 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 14:30:01 GMT
-- URL：https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html
+- 日期：Mon, 21 Dec 2026 01:35:58 GMT
+- URL：https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html
 
-### 3. Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds
-- 摘要：A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.
+### 3. Nvidia customer Megaspeed could face further action in Singapore
+- 摘要：Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.
 - 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 13:00:01 GMT
-- URL：https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html
+- 日期：Mon, 21 Dec 2026 03:38:01 GMT
+- URL：https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html
 
-### 4. 'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus
-- 摘要：Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the
+### 4. Anthropic to block Claude from being used to pretrain new AI models
+- 摘要：Anthropic has also been closely associated with the AI safety movement since its founding.
 - 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 12:00:01 GMT
-- URL：https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html
+- 日期：Sun, 20 Dec 2026 19:30:58 GMT
+- URL：https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
 
-### 5. Anthropic soars 12% to close above $2 trillion market cap for the first time
-- 摘要：Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.
+### 5. SpaceX aborts Starship test flight due to fuel leak
+- 摘要：SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.
 - 信源：CNBC（二级）
-- 日期：Fri, 18 Dec 2026 22:13:40 GMT
-- URL：https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
+- 日期：Sun, 20 Dec 2026 22:39:30 GMT
+- URL：https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html
 
-### 6. Countries are racing to build small nuclear reactors. They disagree on who should pay
-- 摘要：Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.
+### 6. 'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations
+- 摘要：Disney and Marvel's "Avengers: Doomsday" and Warner Bros.' "Dune: Part Three" boosted the weekend box office to an estimated record of $460.2 million.
 - 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 06:00:01 GMT
-- URL：https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html
+- 日期：Sun, 20 Dec 2026 18:18:29 GMT
+- URL：https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html
 
-### 7. U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid
-- 摘要：Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.
-- 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 04:28:46 GMT
-- URL：https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html
-
-### 8. How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI
-- 摘要：Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platfor
-- 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 14:59:19 GMT
-- URL：https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html
-
-### 9. Airlines bet on the rich like never before to fuel profits for years to come
-- 摘要：Airlines including United and Delta say premium travel is the key to steady profits in the future.
-- 信源：CNBC（二级）
-- 日期：Fri, 18 Dec 2026 15:21:21 GMT
-- URL：https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html
-
-### 10. An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry
-- 摘要：
-- 信源：CNBC（二级）
-- 日期：Fri, 18 Dec 2026 15:15:23 GMT
-- URL：https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html
-
-### 11. Gen Zers nearing 30 feel ready to grow up. Will the world let them?
-- 摘要：CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.
-- 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 13:10:02 GMT
-- URL：https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html
-
-### 12. From market rout to rally: How we navigated Wall Street's wild week in stocks
-- 摘要：Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.
-- 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 18:19:58 GMT
-- URL：https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html
-
-### 13. Jim Cramer’s guide to investing: two lessons every investor should learn
-- 摘要：CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.
-- 信源：CNBC（二级）
-- 日期：Fri, 18 Dec 2026 23:14:06 GMT
-- URL：https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html
-
-### 14. You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it
-- 摘要：Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.
-- 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 15:30:01 GMT
-- URL：https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html
-
-### 15. The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'
-- 摘要：Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.
-- 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 13:00:01 GMT
-- URL：https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html
-
-
-## 中国出海（20条）
-
-### 1. How China Obtained Export-Controlled AI Chips—and How to Stop It - Council on Foreign Relations
-- 摘要：How China Obtained Export-Controlled AI Chips—and How to Stop It&nbsp;&nbsp;Council on Foreign Relations
-- 信源：Google News（二级）
-- 日期：Thu, 17 Dec 2026 22:58:06 GMT
-- URL：https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGl1X1dybFVOSTBQQ21SY0NQbXp3MjhYY0JVcmpuRTlQUkkyY2doQ2FuOUdMOXA5elNrelNGOURNYnNGQVhjbmY0VTBBNl9ERV9VZE01SGtaeTNQcTlUWngyVDZrZnp2LWxNajhmek8tV0FsQkkxMFRjNFg4VTc1b1JhcEwyNjA2emdGeHU2bkZiWllobnJtMDhaVGRPcHJka01zWVNzX3ZoM0Y4RGhZa2p2Nkx1Zm8?oc=5
-
-### 2. Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters
-- 摘要：Chinese companies hunt for access to AI chips in cat-and-mouse game with US&nbsp;&nbsp;Reuters
-- 信源：Google News（二级）
-- 日期：Thu, 17 Dec 2026 15:41:47 GMT
-- URL：https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5
-
-### 3. China’s Rising Fashion Stars: From Domestic Champions to Global Challengers - McKinsey & Company
-- 摘要：China’s Rising Fashion Stars: From Domestic Champions to Global Challengers&nbsp;&nbsp;McKinsey & Company
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 00:00:00 GMT
-- URL：https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEotb0JQSndLY21VOUQtTVpoeW05Y28tbkpDMzNxck5kT3hyQUVXQXFwZVc2ZnhDLVMyX1ZYeXl5X212Tk82ZURQMDBSWmVVWVRWb0hLem5VQkRBb2E1dXYwRUFDdUVldG9wMnN0M1YyT1dQc01tc3V1NHVQeW1pUVdHTHBXaWJqQ0xmUWdhZVNJVFdhUnpidzNMb1huTjNEX1FLTVhmSWZDbm1FdWJudXVXTmM2a25pNGpaWGdadGlWMVUyMHc?oc=5
-
-### 4. China Elevates Trade-Investment Integration to National Strategy as 2027 Foreign Trade Shifts Toward Balanced Import-Export Layout - BigGo Finance
-- 摘要：China Elevates Trade-Investment Integration to National Strategy as 2027 Foreign Trade Shifts Toward Balanced Import-Export Layout&nbsp;&nbsp;BigGo Fi
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 09:05:00 GMT
-- URL：https://news.google.com/rss/articles/CBMidkFVX3lxTE40dnFRNXhvUi1UZDhXWHBJWGVPTXFheFNhYVhBSkZzMkFKclN5dFg1QmJ6TVhEc21ZcDdCYkJQMEhjd3lVbTQ1R18xV2lsRlFJdjZXdlBNNkpmOWlsdnJmT1FYN1dqMV9LeUJuMDJyaTlCMXNhSnc?oc=5
-
-### 5. Exclusive | Beijing seeking exclusions from EU rules targeting foreign subsidies: source - South China Morning Post
-- 摘要：Exclusive | Beijing seeking exclusions from EU rules targeting foreign subsidies: source&nbsp;&nbsp;South China Morning Post
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 10:00:15 GMT
-- URL：https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdlFCa1djb1BQeDktZWdiTzBoR1dXRGxFRmU2U0ZIMm9ONkZsU012UkUzRG5QMnU0cXBTNkgxLXBrRWNuazg1R2dHa0x1N2sxZzY5TmZnMkM2bmFmTE5QdnRVQkt5aVlOd1hBX1JqakFTTlJ2Um1WQzdUaVlxVGh6MXNCLXhha1NhSkhZeWx0R21WdmUxNFY3akJYWjhFYVBaN2dBMy1aVWwyYi10XzYtN2pxYVZOdE5XTUpGS2VDVEdDUDBpQ3FoVVhhWTFZTmtZM09BRE1ybk_SAdgBQVVfeXFMUGpFZWtrMGNVYXBtNXRMa1M1VkVkWGRaSnlEWm5SeVAwV2h6SmpCeEd6UnkyTVFnRGI2amFiR0VhNTRwTGdZQWtMbmRjcXF0bDNhX3Rma3hiMzFCTEhaRFU2WFpyR1lPWkl5cWRob2VOMUtBT2ZHclpVeFRjSnl5ZlhjaXl4M0RFNHBRZHQtc3c2MGx3QllaSHprNmV3Q0VVQzdiT3g1a2pUQWE2WkNONkFMTXhiYmpiLS1MZDZLY24zeURiTlNYaFVMTVhjRkpwNHNaXzVEZzhZ?oc=5
-
-### 6. Jiangxi firms urged to look beyond exports in global expansion - China Daily
-- 摘要：Jiangxi firms urged to look beyond exports in global expansion&nbsp;&nbsp;China Daily
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 09:10:07 GMT
-- URL：https://news.google.com/rss/articles/CBMifkFVX3lxTE5QYWZxN2MxcTR1ekdlcVVFZ0tWSnRHa2U3NmJ0a1BiME1xbGxjS2d4c0d5QWdBWHAycHFfdmNWTWlFQXFCOUZYNks2X3oyeV95TmpaOTVkUkJuYjlxZUNvWGJ0VW5xODdlVVlJb0l2SEhHZE1rejNxVnFnZ1JTUQ?oc=5
-
-### 7. Chinese electric trucks gain global traction as tech innovation, supply chain edge fuel overseas expansion - Global Times
-- 摘要：Chinese electric trucks gain global traction as tech innovation, supply chain edge fuel overseas expansion&nbsp;&nbsp;Global Times
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 14:17:00 GMT
-- URL：https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qanZ0Z0dVNjljQ0hqLVFLb3pSem9NdUVSN0NlV3pBa082TFVIS19kYVNyWURqZ2RBeThYUXRUTVhkV1hLODM5MW1aVnNKZEFEV1VPSDJrcEVRWm05akdKYXN3?oc=5
-
-### 8. China State Construction's Overseas Orders Grow 61% as Domestic Demand Slips - Yicai Global
-- 摘要：China State Construction's Overseas Orders Grow 61% as Domestic Demand Slips&nbsp;&nbsp;Yicai Global
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 08:16:47 GMT
-- URL：https://news.google.com/rss/articles/CBMiowFBVV95cUxQTmoxZGRFMmRKS3dUNmI3VmZyX2EwNktDOUtTOGwyN2ZLT2hLMkhtU2xxZU4yLVRIUnpTdm9ROFo3N2RlRTJEV2FaLWlCVkRiOWc4d21Kc1pZOVJheV95UkZnWVgxOE05dnh1Q2IyM2VUUjB6aHlJcHRHOENTLUJNb0JpLTN5SEVDMHBYRFhNaUNaX19TVW92X1NxeWl1T2N1Nzh3?oc=5
-
-### 9. New Zeekr 009 Grand Launches in China, Poised to Spark Another Wave of Premium Offers from Overseas Buyers - Business Insider
-- 摘要：New Zeekr 009 Grand Launches in China, Poised to Spark Another Wave of Premium Offers from Overseas Buyers&nbsp;&nbsp;Business Insider
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 09:18:00 GMT
-- URL：https://news.google.com/rss/articles/CBMikwJBVV95cUxNNDVyLVFRRENkSmVjTEJpVDR2N2dzTUlwMjc4SjdXRlZTZ0M4SGpJVWtSVUhZOFhDLVhQbVVxZmxNNVVrY0lJQ2NfczRmc3h6MmFoOVlnbHBxcncxR3J2VTVVeDJFT0REdGNOQW5CLXE3bmZxcXNqZDNmcUNIbEhIT2FDYk5HUzdkZ0toVGswLTRYbGtsUUJ2RGtuSFFwTzhmWXZQdWczajkzV3o4ZUMzM3dwSXZ5MzVKdTRiWlJjVERpRVRkcU5WZzBrWmpUS1h3S2tQZnZjNWlnNTI3UlRGcWFtdkdZNzg1M3pONjVsUDlHYWhzMWNZaGZJV3pFaVBRS0x5aV9TdndwcW80OUQxRmxLWQ?oc=5
-
-### 10. China Enterprise Globalization Weekly: Tencent Cloud Partners with 4 Middle East Firms, Demeng Robotics Bags Hundreds of Millions Yuan Strategic Financing - 36Kr
-- 摘要：China Enterprise Globalization Weekly: Tencent Cloud Partners with 4 Middle East Firms, Demeng Robotics Bags Hundreds of Millions Yuan Strategic Finan
-- 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 02:21:46 GMT
-- URL：https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDODFoVE1Nb1k4Q3NVSUxHZm9zVmZVVk9HZEpsU1Q0bDRBdUp1MFRkRnFVSXJReHlGX25aQVhnTnpHczFrZFdPTzEtRWZWT2ZENGFv?oc=5
-
-### 11. How Maersk is Following Chinese Manufacturers Overseas - Supply Chain Digital
-- 摘要：How Maersk is Following Chinese Manufacturers Overseas&nbsp;&nbsp;Supply Chain Digital
-- 信源：Google News（二级）
-- 日期：Thu, 17 Dec 2026 13:17:47 GMT
-- URL：https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2RHVmFIanBVa2xFVTNMTHJhTGdCZWtuZm00WUZZNmZGcko1alRVeE9seFFXSEdzQUo5VGF3M2pRZUotdDMwRXp1QlZablloRHhkOHBSS192WTdhcENZV1FPUWRTd2lhbEhRY18wMC12QVlsYmhHVUVFZEFWOVlqQ0hZX3JsNERwTEI3eVpxUVlvd25aT1c3MENZMDRvMFEzazRNMlhhVUZ1Q0ljbGpHVGNtMVpRQQ?oc=5
-
-### 12. Making China easier to explore and experience - chinadailyhk
-- 摘要：Making China easier to explore and experience&nbsp;&nbsp;chinadailyhk
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 03:55:42 GMT
-- URL：https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xU3lJbnZMbUd3WUwwbFpFUVdWdm8yQ1dXUkw0ZnhqME9tRWRnbEctd1hVNlVrSzBOMUVDVlhEZWg1Y0FOZ1dELUxzM0M5V1I1ZVZYNC1ocVI?oc=5
-
-### 13. US lawmakers vote to ban Chinese vehicle sales until 2042 - BBC
-- 摘要：US lawmakers vote to ban Chinese vehicle sales until 2042&nbsp;&nbsp;BBC
-- 信源：Google News（二级）
-- 日期：Thu, 17 Dec 2026 16:30:26 GMT
-- URL：https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCSDVBZUVzaVE0VFM3R1AxNHFoRXNQcmQ2WTJpazRkVmVnN3hySVp5anpRVlBDSjc1V3VsbnBSNGxkQ2pwMm9TLTh1bnpfMDBmMktGZVR0OWxiZ0E?oc=5
-
-### 14. Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters
-- 摘要：Behind China's renewed push to turn geopolitical turmoil into yuan gains&nbsp;&nbsp;Reuters
-- 信源：Google News（二级）
-- 日期：Thu, 17 Dec 2026 23:05:00 GMT
-- URL：https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5
-
-### 15. World's largest FTP further fueling China's opening-up drive - Global Times
-- 摘要：World's largest FTP further fueling China's opening-up drive&nbsp;&nbsp;Global Times
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 00:55:00 GMT
-- URL：https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ITXYtNGQ5RUx6UGdFTWJEaVY5M3pQY1NqVzl2bkh3Rlc5VUIyNzJuM19CME12cy1pQzVWYTlVeDM3bkowaklJT1RsR0Q2Wk5uVjR1YUdWY2tEcGhDblk1UGRR?oc=5
-
-
-## 地缘政治（20条）
-
-### 1. Kazakhstani Officials on G20 Summit & Eurasian Geopolitics - C-SPAN
-- 摘要：Kazakhstani Officials on G20 Summit & Eurasian Geopolitics&nbsp;&nbsp;C-SPAN
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 16:34:22 GMT
-- URL：https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTRDYWdzMWRsNzQwcjUxY2RwckNYeDlnTXprRVlDdloyUVRYZUZuaGtzSVI5UWtfOHY5ZkJmTnhYUXBicG5oMExXSEtfNnNrMlVIVXZqNUUwMXA0WTIyZWVDeXNHX0l4VF93bkQyNXRTMThaMVdSUV9fWXFsc1BGd1Z3QXdHcGpPQ19UcUZxdWY1YldUUzk1aU5YZnpuenluYzEyWjlCU0tpMXBTS0dXTE94bw?oc=5
-
-### 2. US-China Auto Trade War: How Washington's Chinese Car Ban Could Reshape Global Markets - Modern Diplomacy
-- 摘要：US-China Auto Trade War: How Washington's Chinese Car Ban Could Reshape Global Markets&nbsp;&nbsp;Modern Diplomacy
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 23:00:39 GMT
-- URL：https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTVcyMTMyQUpBYWlOVm9TNmFHQTlTUUMxQ3d5cFBsN1JXLUR2NFdjTWdqendoUFBjSERlRVJGWG1xSjRKVHFpZE5DVkFvRnBmYjNwcE1Na1NrSG5ZQUdyd29oZDVLWFc4X2FOU2pLdTJVTGgzNzJmOHdzUkY0LXFSOWNQRHNCZURzR2pxN0I1a3JKSzM2OVAwMXhlTWcya2R5ME1JQVg0UldCU0xnOEpGN3JwdUNMTS1OVWs3Z2xwZmU?oc=5
-
-### 3. Geopolitics fuels global commodity shocks - Arab News
-- 摘要：Geopolitics fuels global commodity shocks&nbsp;&nbsp;Arab News
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 17:56:14 GMT
-- URL：https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2JBbU9wb3lCOU1uNWx3by1UamNMZlFtZXVNOG1QdEdTTk5KWXZhc1E1cTItV2o4VFhxZzJ1eE1XMEFwdmZFRnZNREZGYUZqUlZiNkNlTmVpUzZObkl3YXFjQU1VNFU4U3ZQZUJ6dHhIMGR0M3IzWDZhZjFLR3hPcl9PNDJMX2JMQVE?oc=5
-
-### 4. Uzbekistan’s Nuclear Gamble: Money, Water, and Geopolitics - The Diplomat – Asia-Pacific Current Affairs Magazine
-- 摘要：Uzbekistan’s Nuclear Gamble: Money, Water, and Geopolitics&nbsp;&nbsp;The Diplomat – Asia-Pacific Current Affairs Magazine
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 20:13:05 GMT
-- URL：https://news.google.com/rss/articles/CBMikAFBVV95cUxQUnkybEI0S1BhaFB1cFYtanlIc3hLMzh5VjhWSDluTk96U3pkdkY1b0YtRUN6d2tQTGc4SktMd3pkeHBUeV9EZjFrOFdIZ2lYRGFzcEFpSlFfT2V2ODRBLUw2T3hkRXhBTWV0WWs2eFFFaEdBM2tDUzJUQjBiLWZmYzdzMkxTZFBOV19LZVBIVlk?oc=5
-
-### 5. The next Asian great games: geopolitics, climate, humanity’s fate - Asia Times
-- 摘要：The next Asian great games: geopolitics, climate, humanity’s fate&nbsp;&nbsp;Asia Times
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 22:42:00 GMT
-- URL：https://news.google.com/rss/articles/CBMilwFBVV95cUxQUkRlUVRXTjRnUmNDTVZkWkdqYm93dUJsd1lVOGFiZzgwWG5Wc0pUWkZkX0k3ZmhJX3hhY2RVaUFlNkFIbzh3cnQzQXN4eXFGakFtSEcwano4V1FnSEJfYURwWUtwSnc0Zl9RbUl4NVd3LThncmVNMjNrOGZsQkZpaG5GY1FJNGNlc3dpTzdabjVIMWo1RVRN?oc=5
-
-### 6. Towards a theory of geopolitics that begins with production, property, imperialism, class struggle - Counterview
-- 摘要：Towards a theory of geopolitics that begins with production, property, imperialism, class struggle&nbsp;&nbsp;Counterview
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 22:50:00 GMT
-- URL：https://news.google.com/rss/articles/CBMigAFBVV95cUxOUWZ3WUZfdUF1Y1NCMjBhU0RZY2twM25SOVdSM1BFV042WWh0ZUNZWm45QWZqWDdvMmJPVnQ3OVpkd0Nmd0tqaVZvOEc5ZjVrUEcyYkI4U09raFVhQ2h6UmFlaEp4UGFvbGN0STJ5eG9UQTFvV3pjS2dMVy1ZV3g5OA?oc=5
-
-### 7. Canadian Town Reverses American Flag Ban Amid Trump Trade War - Newsweek
-- 摘要：Canadian Town Reverses American Flag Ban Amid Trump Trade War&nbsp;&nbsp;Newsweek
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 16:08:00 GMT
-- URL：https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTFGVk1ncldsQy1WYXdhMXBpRkpaNHJrcHBteGdKZ3MxTlhWMmFMenhnOGdNWjdRcGlRUDRmVURDZXFnRDhuQkNqQ205MHRUbktlYXpIRlRwR09hSm1CcDdaZGRCaXlXWDlmNkJOQ2Y4alF3X1ZUa0x5ajFhQVI4ckNrM2Nfd2R2YVZTV2czVUtMdw?oc=5
-
-### 8. US government to extend Trump tariff refunds to small importers - Al Jazeera
-- 摘要：US government to extend Trump tariff refunds to small importers&nbsp;&nbsp;Al Jazeera
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 22:31:09 GMT
-- URL：https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5
-
-### 9. Japan Geopolitics and Increase in Military Spending: China and Russia - Modern Tokyo Times
-- 摘要：Japan Geopolitics and Increase in Military Spending: China and Russia&nbsp;&nbsp;Modern Tokyo Times
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 11:10:44 GMT
-- URL：https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1VmZmJyMERRTVJNN3lNSVlKN0oyOGJaQWcxRFNVc0VjR0RuaHdJWnJGNlRYT25QQzRrZm14ekZtcHhWOEx4SFZRemNPel9ucFZURXJOZkZDWGNlaGV0S2hxbVN4b3NOUUNwWFh6VWpRYXFQTllTQzRWaWhnWUVPdkwyQ1lxV1NDaW5FbXk4MUVoMnVMY3h6bVpoajY0Wnc?oc=5
-
-### 10. Guangzhou's Lithium Futures and the New Geopolitics of Price Discovery - IndraStra Global
-- 摘要：Guangzhou's Lithium Futures and the New Geopolitics of Price Discovery&nbsp;&nbsp;IndraStra Global
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 16:52:00 GMT
-- URL：https://news.google.com/rss/articles/CBMifkFVX3lxTFBjcE9BMWU4OU1ZMUFlS0NTLWxoczZvd05WT2lfMmhlSTc0amtFUU94OGNvSjJvQVNkazlxbkRlZHBVU3pNb21mdE5TcDI2YVJ1alhFQnQ0Uk1zZWNFc1llb3g1RnZIZnJrem1ocVU5NkhkenpSc0RPX08yY3Z1Zw?oc=5
-
-### 11. Kristian (21) Wants to Make Arctic Geopolitics Understandable for Young People - High North News
-- 摘要：Kristian (21) Wants to Make Arctic Geopolitics Understandable for Young People&nbsp;&nbsp;High North News
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 11:26:42 GMT
-- URL：https://news.google.com/rss/articles/CBMixgFBVV95cUxQM3lBRmJDZ01La01aVy1jdkdaRVNPUWlFVER5TGZXaVliMjRrZkpiWk9pektpRkdzLUpmYW90bFhPWkw2bGZEbHJfRU9MU19BT05JRldtUkNKYi1kUjBQSjkxZkVENFhQdXMtTmY2WXZPZlcxZHVZMWd3ZTBIMlJoeGFYdWRUTEtUUmpnTmI5WUFTcDM2OE5jNjNrQ1pFbzVGeEFicjF5RjRSZGJ2TGp3N0R1LXUxZGFwWjdVTGpFY1BaSjg5VkE?oc=5
-
-### 12. Tariffs high on the priority list for Congressional Democrats in January - Marketplace.org
-- 摘要：Tariffs high on the priority list for Congressional Democrats in January&nbsp;&nbsp;Marketplace.org
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 15:07:00 GMT
-- URL：https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0k3OWlHYzVGOThQdmJBbDluRzNNMFJRX2ZSOG1tZ0M0MTBsVmJIVHBkT1hsQ0IwZ2FjQzAxNFQtQmlmMS1aQmZKaUlVdVFjYWRFbWZESGRBUlBpMzFYbTlVcy1EdE9rRE1XYVJaT21kZUJRWlljbmFTWm5qM0VBSGRSRHNudlpjLVNzc2k4ZWxrODA2LXY5VWs4NA?oc=5
-
-### 13. From Washington to Miami: The geopolitics of Azerbaijan-US rapprochement - Latest news from Azerbaijan
-- 摘要：From Washington to Miami: The geopolitics of Azerbaijan-US rapprochement&nbsp;&nbsp;Latest news from Azerbaijan
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 05:52:19 GMT
-- URL：https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGR5c2xQekVHd1VKeG1pN2ZkZ09tYTNSaS1Gejh3U0Z4WUtzeVJrdTFVLWZ4ZlA5TVdmSHp4LUVycWFDLWdROXRGWDBNQ1BvZ2FqcFdpdUdSbkVmWmNYakVBbThKbFp4TFdaTVpUVThpMWQ4cjRBMEJndlowcnZRaHRSNkxGVU11OXh0VFV1QlhMancwc3Vz?oc=5
-
-### 14. Geopolitics begins before we open the newspaper - The Times of India
-- 摘要：Geopolitics begins before we open the newspaper&nbsp;&nbsp;The Times of India
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 13:23:00 GMT
-- URL：https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0RjWmYtWTVHZ05oUzZLa1lyNjFaMkZpeVo4SXJPNzhkM1BpVXQwVmFtelQyNEVUTHZ4UlpabmlRNmY0UDJJajlScEdPcVVXb2lIX25qMzc0M0kzWDdWTlJrTy1yOFNIZzB2ZW5rbzVib2VmMDZuMTZyRUswTVpSeEhzYWtpV2FiSzRGcy1oSmtqckYxNnNnZzdTaDBEWEN6c0dNcDB0emdMNjBnQjJuLUtGbjZVNzlqZU9McFV1ZUN3bVRlOWdMMThodUFod9IB0wFBVV95cUxOZXZsV1ItRlBsbkJ1bk1zNVkwaXdqbkU5V1ktMFVWZmRtNzA4SFl6US1LVDhhLWtST3Jtem1YWG5lVVFIRFNWcUtQc1g3ekdRVE9iZW5VWDd3eEJnNU1rSkNLZUJ2Q1FDZzVKOUtWTlprbWFNcDVld1RlX2xEWjh1UG4xWVBjNENuMmhQWVk2eUxXTGxjMkdWTk1lT1dpM2g3VjVEYVlhWDFyVmdGZldXdVI4NUJjYnF2czRLM2RJbm9RQ3R5ckxuLTVrN2YtNWFtUG0w?oc=5
-
-### 15. The New Rules of Energy Power - NatStrat
-- 摘要：The New Rules of Energy Power&nbsp;&nbsp;NatStrat
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 13:27:16 GMT
-- URL：https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ19QeElWc0E0ZEVpRmlaQ01HQ1oyMWNzWDZwQjFjam4tWlZ4d1M1Nms4d0VRWlBGemhzLTNsMGQyOEJWbTEwcllXdllVQnpiTVJwdjdtRHltS0VreFJxM3p6QXRRbGdLd2gzZjJXZ3FsbFRLZXYxUGRYUGNOZm40WmdXZW9oZ0FrS1NoT2p2X1M0R2RB?oc=5
-
-
-## 消费与数码（20条）
-
-### 1. What do the different lines mean on Google Maps?
-- 摘要：Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?
-- 信源：Engadget（二级）
-- 日期：Sun, 20 Dec 2026 01:30:00 +0000
-- URL：https://www.engadget.com/2345348/google-maps-different-lines-meaning/
-
-### 2. What does it mean when your Roku player has a red light?
-- 摘要：Figure out how to get your streamer running like new.
-- 信源：Engadget（二级）
-- 日期：Sun, 20 Dec 2026 01:00:00 +0000
-- URL：https://www.engadget.com/2345343/red-light-on-roku-player-meaning/
-
-### 3. These Chromebooks will stop getting updates in 2027
-- 摘要：You can keep using your Chromebook, but there are some things to consider as updates end.
-- 信源：Engadget（二级）
-- 日期：Sun, 20 Dec 2026 00:30:00 +0000
-- URL：https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/
-
-### 4. 9 things you should never do with lithium-ion batteries
-- 摘要：Batteries can create major dangers if something goes wrong, so you should know how to treat them properly.
-- 信源：Engadget（二级）
-- 日期：Sun, 20 Dec 2026 00:15:00 +0000
-- URL：https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/
-
-### 5. You can turn your old DVD player into a media center using Raspberry Pi
-- 摘要：Who&#39;s up for a good DIY project?
-- 信源：Engadget（二级）
-- 日期：Sun, 20 Dec 2026 00:00:00 +0000
-- URL：https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/
-
-### 6. How big is Tesla's Supercharger network (and can any EV use it)?
-- 摘要：Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.
-- 信源：Engadget（二级）
-- 日期：Sat, 19 Dec 2026 23:30:00 +0000
-- URL：https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/
-
-### 7. The keyboard settings you should be using on your Apple TV 4K for faster typing
-- 摘要：Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.
-- 信源：Engadget（二级）
-- 日期：Sat, 19 Dec 2026 23:00:00 +0000
-- URL：https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/
-
-### 8. How AI solved a 200-year-old art mystery in less than 30 minutes
-- 摘要：OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.
-- 信源：Engadget（二级）
-- 日期：Sat, 19 Dec 2026 22:30:00 +0000
-- URL：https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/
-
-### 9. What's the difference between a power strip and a surge protector?
-- 摘要：Both power strips and surge protectors let you plug more things into an outlet, but only one protects from surges - no prizes for guessing which one i
-- 信源：Engadget（二级）
-- 日期：Sat, 19 Dec 2026 22:00:00 +0000
-- URL：https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences/
-
-### 10. Everything on your PS5 you can (and can't) store on a USB external drive
-- 摘要：Games are bigger than ever, which means extra space for your PS5 is almost an inevitability. There&#39;s a limitation as to what you can play external
-- 信源：Engadget（二级）
-- 日期：Sat, 19 Dec 2026 21:30:00 +0000
-- URL：https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive/
-
-### 11. 4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button
-- 摘要：Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app.
-- 信源：Engadget（二级）
-- 日期：Sat, 19 Dec 2026 21:00:00 +0000
-- URL：https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/
-
-### 12. You can mass-delete all of your iCloud emails in only a few clicks
-- 摘要：A cluttered inbox can eat into your iCloud storage fast. Here&#39;s how the Mail app on your iPhone or iPad can help you clean house in a few taps.
-- 信源：Engadget（二级）
-- 日期：Sat, 19 Dec 2026 20:30:00 +0000
-- URL：https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/
-
-### 13. You can measure your yard with Google Maps - here's how
-- 摘要：If you need to get an idea of the dimensions of a plot of land, Google Maps and Google Earth can get you reasonable estimates.
-- 信源：Engadget（二级）
-- 日期：Sat, 19 Dec 2026 20:00:00 +0000
-- URL：https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps/
-
-### 14. What to do if your MacBook cursor keeps moving on its own
-- 摘要：A cursor moving on its own can be creepy. Thankfully, it&#39;s probably not a ghost taking over your MacBook. Here are some places and settings to che
-- 信源：Engadget（二级）
-- 日期：Sat, 19 Dec 2026 19:45:00 +0000
-- URL：https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own/
-
-### 15. You can build a working 3D printer almost entirely from Lego bricks
-- 摘要：University student Adam Turaj built a working 3D printer for under $200, using just $30 of Lego bricks for the frame. See how to build your own.
-- 信源：Engadget（二级）
-- 日期：Sat, 19 Dec 2026 19:30:00 +0000
-- URL：https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/
-
-
-## 民生与社会（20条）
-
-### 1. Briefings against King over Lords plan must stop, says No 10
-- 摘要：The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
-- 信源：BBC（二级）
-- 日期：Sat, 19 Dec 2026 23:21:26 GMT
-- URL：https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss
-
-### 2. Police officers injured as Israel anti-government protests turn violent
-- 摘要：Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
-- 信源：BBC（二级）
-- 日期：Sun, 20 Dec 2026 00:05:23 GMT
-- URL：https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss
-
-### 3. First Lady Melania Trump calls Republican's Epstein allegations 'lies'
-- 摘要：Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing in
-- 信源：BBC（二级）
-- 日期：Sat, 19 Dec 2026 20:38:17 GMT
-- URL：https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss
-
-### 4. Strictly Come Dancing crowns its latest winner
-- 摘要：The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
-- 信源：BBC（二级）
-- 日期：Sat, 19 Dec 2026 21:49:01 GMT
-- URL：https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss
-
-### 5. Romania accuses Russia of attacking three cargo ships in Nato country's waters
-- 摘要：Concern has been growing across Europe over Russian moves against countries backing Ukraine.
-- 信源：BBC（二级）
-- 日期：Sat, 19 Dec 2026 17:22:40 GMT
-- URL：https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss
-
-### 6. King's Christmas message to come from Highgrove for first time
-- 摘要：The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
-- 信源：BBC（二级）
-- 日期：Sat, 19 Dec 2026 22:02:29 GMT
-- URL：https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss
-
-### 7. Glasgow carnival ride accident 'was like watching a car crash'
-- 摘要：Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.
-- 信源：BBC（二级）
-- 日期：Sat, 19 Dec 2026 17:16:57 GMT
-- URL：https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss
-
-### 8. Discovering birdsong's secret language during my painful year
-- 摘要：BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.
-- 信源：BBC（二级）
-- 日期：Sun, 20 Dec 2026 00:17:49 GMT
-- URL：https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss
-
-### 9. Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'
-- 摘要：The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
-- 信源：BBC（二级）
-- 日期：Sun, 20 Dec 2026 00:51:47 GMT
-- URL：https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss
-
-### 10. His stunning exam results sparked suspicions of AI cheating - then he was found dead
-- 摘要：Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.
-- 信源：BBC（二级）
-- 日期：Sat, 19 Dec 2026 23:05:29 GMT
-- URL：https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss
-
-### 11. I asked an AI bot to make my phone calls. Here's what happened
-- 摘要：AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
-- 信源：BBC（二级）
-- 日期：Sun, 20 Dec 2026 00:40:33 GMT
-- URL：https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss
-
-### 12. This family share a home with young offenders - and say it's tougher than regular prison
-- 摘要：Can some young men be stopped from reoffending if they experience family life rather than prison life?
-- 信源：BBC（二级）
-- 日期：Sun, 20 Dec 2026 00:49:44 GMT
-- URL：https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss
-
-### 13. Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
-- 摘要：The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
-- 信源：BBC（二级）
-- 日期：Sat, 19 Dec 2026 10:21:20 GMT
-- URL：https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss
-
-### 14. The Papers: 'Labour's civil war over King' and 'The greatest gift of all'
-- 摘要：Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.
-- 信源：BBC（二级）
-- 日期：Sun, 20 Dec 2026 03:11:07 GMT
-- URL：https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&at_campaign=rss
-
-### 15. Jack Lowden would have made a tremendous Bond, says Slow Horses author
-- 摘要：Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.
-- 信源：BBC（二级）
-- 日期：Sun, 20 Dec 2026 01:06:55 GMT
-- URL：https://www.bbc.co.uk/news/articles/c623j3r4g120o?at_medium=RSS&at_campaign=rss
-
-
-## 政策与监管（20条）
-
-### 1. 'Tis the Season for IEEPA Tariff Refunds - Reason Magazine
-- 摘要：'Tis the Season for IEEPA Tariff Refunds&nbsp;&nbsp;Reason Magazine
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 19:51:34 GMT
-- URL：https://news.google.com/rss/articles/CBMigwFBVV95cUxOT3prZUt1REhJNk1XdW1WMFlHQzFaRnEyNUVhQy1UVFpKRWlQdkl4ZEcwRnBnWTRFbHRwcnZsTHFBeS1IVktpSGdjUHV1b05JWWdZZklDUU5XQmthdWI1LXFSb1ZwWHF5bUl0SzQ3UjYxOU5pTWY1X0M5ODNzSjBvbVRnSQ?oc=5
-
-### 2. We’re Finally Seeing a Desire for National AI Regulation - WSJ
-- 摘要：We’re Finally Seeing a Desire for National AI Regulation&nbsp;&nbsp;WSJ
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 15:00:00 GMT
-- URL：https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5
-
-### 3. Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears - Bloomberg.com
-- 摘要：Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears&nbsp;&nbsp;Bloomberg.com
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 17:00:14 GMT
-- URL：https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5
-
-### 4. US agrees to extend Trump tariff refunds for smaller importers - Reuters
-- 摘要：US agrees to extend Trump tariff refunds for smaller importers&nbsp;&nbsp;Reuters
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 23:15:03 GMT
-- URL：https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5
-
-### 5. 'Excessive regulation is deepening' the housing crisis, builders say, pegging the cost at $131,734 - Fortune
-- 摘要：'Excessive regulation is deepening' the housing crisis, builders say, pegging the cost at $131,734&nbsp;&nbsp;Fortune
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 12:59:00 GMT
-- URL：https://news.google.com/rss/articles/CBMigAFBVV95cUxQaTBzMG1IYnNjbnd6YzE0OWRwRDhfdXBIY1dhVnNjUTd3NmdDck5nbzI0U2R0YnhReE1iU05QSHJ4WmxPWUlmaHQzOGx5UVlBZVVUcHBsZEFvbEcxSk1PQWpSaEs0bTFQOExmR3Buamc1OEJTUTF2ZHVock9uQVI3Wg?oc=5
-
-### 6. The US mid-term election and Trump's "excess capacity" tariff scam - Peterson Institute for International Economics
-- 摘要：The US mid-term election and Trump's "excess capacity" tariff scam&nbsp;&nbsp;Peterson Institute for International Economics
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 14:00:00 GMT
-- URL：https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5
-
-### 7. SEC Rescinds Regulation NMS Rules 611 and 610(e) - Markets Media
-- 摘要：SEC Rescinds Regulation NMS Rules 611 and 610(e)&nbsp;&nbsp;Markets Media
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 14:01:46 GMT
-- URL：https://news.google.com/rss/articles/CBMiggFBVV95cUxOaXJsNmVWcm9hMWNUUTNRX3g1VGx5eUR4ZlljdTBtczkyUDFnZWtQVUxLT2djLTh0U3FoaUVMM3Z1LUdBOXJRREM0Nl9jRE11Q0J3WmNpZWgzLVRJdk1teTdRcjNCNlJnOVZsSmtHdFZYUmVqNnY0TUlMbklwOFZMUi1R?oc=5
-
-### 8. Trump administration pays out milestone $100 billion in tariff refunds - ABC News - Breaking News, Latest News and Videos
-- 摘要：Trump administration pays out milestone $100 billion in tariff refunds&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 01:18:23 GMT
-- URL：https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5
-
-### 9. Tariff Fight Threatens Auto Supply Chains - Briefs Finance
-- 摘要：Tariff Fight Threatens Auto Supply Chains&nbsp;&nbsp;Briefs Finance
-- 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 00:09:00 GMT
-- URL：https://news.google.com/rss/articles/CBMikgFBVV95cUxQS3pQME8yVWRTVnZvMmNjV3hLdmdNMG44UXNqNGl6VlMzSkNzeXBlcmQzakhnNUtJNGgxVldKVWxmUU1ReW9ZUWpDN3lKdDNzWmNiTjhZNjRDUmNMLWI1R2YxbHZKUXV5ZW1ST2N6bUg1aldHZ0ZvRC1kbkFYZ2loMUZLYk91RVlkVEpMS3FlSGs5Zw?oc=5
-
-### 10. New Developments in Tariff Litigation - Sandler, Travis & Rosenberg, P.A.
-- 摘要：New Developments in Tariff Litigation&nbsp;&nbsp;Sandler, Travis & Rosenberg, P.A.
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 19:56:48 GMT
-- URL：https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3JWUEFMV0Q1Q09VOWJDUldzX0twa0FkVk9KVVlibjQtRHhyWHhYQlliTjBvUXBxUDByS3pwRW9MQno3QkVEWDNjLTRjZW5wTFVUNDk0T2JGSHMxdndWRmQzQVg5OVFNV19BNkZuWTYzVVpEaTduTXJzYVRRSUY2ZUs0RUUxNTNKZjA4bllKUGdvY215dGRzRFE2MFNTVUQ0M1RNSXNFcVdNb0lhSUE?oc=5
-
-### 11. Rethinking Device Regulation for the AI Era: Key Takeaways from the FDA–MDIC Regulatory Science Public Meeting - Food and Drug Law Institute (FDLI)
-- 摘要：Rethinking Device Regulation for the AI Era: Key Takeaways from the FDA–MDIC Regulatory Science Public Meeting&nbsp;&nbsp;Food and Drug Law Institute 
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 20:17:16 GMT
-- URL：https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTEYyN2pMdkRaVVpqVlVqZklRdDVjT19RM1NMaERLLXdyeHRvTC1NNjRsVXcyTmlzQ3VlcnNLdktjSThDLUxLeFpRbXkxVERvSXBRREhuRENoVl9EMjlkR2RWS05vb0lmSU1JTVQyT2sxc0JlbWN4akVHeE1keGxoV3lsNHVqR3oyTVVfNzFFcTk3Z2EzVEhxdlo3Um94MUtkcHkzaFo5cTdYeEdBYTdGY0F0QjQwalhtTURaMU5vQmZPREZBTlA2UUZGOU42S2h3S3hRcUtB?oc=5
-
-### 12. Mariners lose in regulation at home for first time this season - The Portland Press Herald
-- 摘要：Mariners lose in regulation at home for first time this season&nbsp;&nbsp;The Portland Press Herald
-- 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 01:55:54 GMT
-- URL：https://news.google.com/rss/articles/CBMipAFBVV95cUxObnBNNDZHcGhwUXQzSXhNUjRPclVhZHpPWGUtbEduU05JZklKUTVhWjVJcXBIQnRKeEZRVFpLalZ5MDZYcTNfMEFCY1V1d1pUckdrRXJkUXJvN193VjBuSkpBdzl0R2hlR1lrN0lUWjlobmtLMWpsaVk2V2hrX2p5a1plMU1QY0dDTTA0LVRiczNyLW9VS0hqLWd4V1h3X1diUnE1Sw?oc=5
-
-### 13. Richard Posner and His Influence on "Antitrust Law" - ProMarket
-- 摘要：Richard Posner and His Influence on "Antitrust Law"&nbsp;&nbsp;ProMarket
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 11:00:00 GMT
-- URL：https://news.google.com/rss/articles/CBMijwFBVV95cUxQNjZqeklJclhtLTBFY3E0NDNXVXFCZ1g3YmlUaDgtNndmRllJQ2RocFFURTljNzFnN3NlbllKMC1EZmhjVHo0YVJITlNuNWFfOEZTbnRfZ2hlemtuZzdJMWh1YUJkY1BEMzNwWlR2SnVjSktTWm1BXzNnUU5hQ09lSVh0NXpEYlFWLU1pNXFVWQ?oc=5
-
-### 14. Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum - Kyiv Post
-- 摘要：Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum&nbsp;&nbsp;Kyiv Post
-- 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 12:51:58 GMT
-- URL：https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc1ZfNGZ4NmVOSDVObDdXeXJUTHJXTkFrRjB1RnBOR1pJamQ0SjhMNzdWN25ENEVJeWZ5WDZvWnc2ZzN4Ul9vZXYyVQ?oc=5
-
-### 15. NAHB, Coalition Urge Administration to Delay Jan. 1 Tariff Hikes - National Association of Home Builders | NAHB
-- 摘要：NAHB, Coalition Urge Administration to Delay Jan. 1 Tariff Hikes&nbsp;&nbsp;National Association of Home Builders | NAHB
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 22:00:06 GMT
-- URL：https://news.google.com/rss/articles/CBMiWkFVX3lxTE50QTNLTUJwWVUwWnc0MHhKTlphRjFYd3RTQzVQTm9kZTZFSTVwUUxyUV9jSm5nQWNhYnNjTkJlNXpRM01TbmlCcU9KUXpQWWVCakVCcWIxQjA0QQ?oc=5
-
-
-## 信源采集日志
-
-| # | 信源 | 级别 | 方向 | fetch方式 | 抓取条目 | 采集时间 |
-|---|------|------|------|----------|----------|----------|
-| 1 | TechCrunch | 二级 | 科技与AI | RSS自动 | 20条 | 2026-12-20 12:10 |
-| 2 | WIRED | 二级 | 科技与AI | RSS自动 | 20条 | 2026-12-20 12:10 |
-| 3 | CNBC | 二级 | 金融市场 | RSS自动 | 20条 | 2026-12-20 12:10 |
-| 4 | Google News | 二级 | 中国出海 | RSS自动 | 20条 | 2026-12-20 12:10 |
-| 5 | Google News | 二级 | 地缘政治 | RSS自动 | 20条 | 2026-12-20 12:10 |
-| 6 | Engadget | 二级 | 消费与数码 | RSS自动 | 20条 | 2026-12-20 12:10 |
-| 7 | BBC | 二级 | 民生与社会 | RSS自动 | 20条 | 2026-12-20 12:10 |
-| 8 | Google News | 二级 | 政策与监管 | RSS自动 | 20条 | 2026-12-20 12:10 |
-
----
-
-# 信源缓存（云端自动采集 · 2026-12-21 00:52）
-
-> 采集方式：GitHub Actions云端自动执行（电脑无需开机）
-> 采集时段：evening
-> 有效期：7天
-> 总条目：140条
-
-
-## 科技与AI（20条）
-
-### 1. Sonos’ original Ace headphones are a great buy at $120 off
-- 摘要：The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature i
-- 信源：The Verge（二级）
-- 日期：2026-12-20T09:00:00-05:00
-- URL：https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale
-
-### 2. The US is supercharging car dependency
-- 摘要：This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew
-- 信源：The Verge（二级）
-- 日期：2026-12-20T08:00:00-05:00
-- URL：https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit
-
-### 3. OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
-- 摘要：OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematici
-- 信源：The Verge（二级）
-- 日期：2026-12-20T06:59:15-05:00
-- URL：https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
-
-### 4. These are our favorite on-sale gifts you can still grab ahead of Christmas
-- 摘要：With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fort
-- 信源：The Verge（二级）
-- 日期：2026-12-19T13:00:00-05:00
-- URL：https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026
-
-### 5. The Verge’s 2026 holiday gift guide for kids
-- 摘要：Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many a
-- 信源：The Verge（二级）
-- 日期：2026-12-19T10:00:00-05:00
-- URL：https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026
-
-### 6. The year AI got better, and the backlash got worse
-- 摘要：Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And
-- 信源：The Verge（二级）
-- 日期：2026-12-19T10:00:00-05:00
-- URL：https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
-
-### 7. Of course AI can’t make GTA VI
-- 摘要：The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which ha
-- 信源：The Verge（二级）
-- 日期：2026-12-19T09:00:00-05:00
-- URL：https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
-
-### 8. It sure looks like LG tried to cheat on TV benchmarks earlier this year
-- 摘要：A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, H
-- 信源：The Verge（二级）
-- 日期：2026-12-19T09:00:00-05:00
-- URL：https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
-
-### 9. Our favorite Installer things of 2026
-- 摘要：Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also
-- 信源：The Verge（二级）
-- 日期：2026-12-19T08:00:00-05:00
-- URL：https://www.theverge.com/tech/1059462/best-things-installer-2026
-
-### 10. Linux app support fixes one of the Googlebooks’ biggest problems
-- 摘要：Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks e
-- 信源：The Verge（二级）
-- 日期：2026-12-18T18:47:42-05:00
-- URL：https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
-
-### 11. The Download: Changing Hollywood’s longevity narrative
-- 摘要：This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. 
-- 信源：MIT Tech Review（二级）
-- 日期：Fri, 18 Dec 2026 13:10:00 +0000
-- URL：https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/
-
-### 12. Why people aren’t always on board with longevity research
-- 摘要：Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a wa
-- 信源：MIT Tech Review（二级）
-- 日期：Fri, 18 Dec 2026 10:00:00 +0000
-- URL：https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/
-
-### 13. The shocking methane math of the data center boom
-- 摘要：In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emiss
-- 信源：MIT Tech Review（二级）
-- 日期：Fri, 18 Dec 2026 10:00:00 +0000
-- URL：https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/
-
-### 14. Longevity seekers are usually the bad guys. One couple wants to flip the script.
-- 摘要：Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality 
-- 信源：MIT Tech Review（二级）
-- 日期：Thu, 17 Dec 2026 18:30:17 +0000
-- URL：https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/
-
-### 15. The Download: AI’s year in 10 charts and China’s grip on rare earths
-- 摘要：This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. 
-- 信源：MIT Tech Review（二级）
-- 日期：Thu, 17 Dec 2026 13:10:00 +0000
-- URL：https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/
-
-
-## 金融市场（20条）
-
-### 1. Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet
-- 摘要：After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?
-- 信源：CNBC（二级）
-- 日期：Fri, 18 Dec 2026 21:26:06 GMT
-- URL：https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html
-
-### 2. Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says
+### 7. Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says
 - 摘要：The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.
 - 信源：CNBC（二级）
 - 日期：Sun, 20 Dec 2026 13:26:34 GMT
 - URL：https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html
 
-### 3. Running shoes are booming. Wall Street isn't sold
-- 摘要：Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.
-- 信源：CNBC（二级）
-- 日期：Sun, 20 Dec 2026 13:00:01 GMT
-- URL：https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html
-
-### 4. Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027
-- 摘要：Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.
-- 信源：CNBC（二级）
-- 日期：Sun, 20 Dec 2026 12:45:45 GMT
-- URL：https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html
-
-### 5. New Berkshire buys push its Delta stake above 10%
-- 摘要：Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter
-- 信源：CNBC（二级）
-- 日期：Sun, 20 Dec 2026 12:30:21 GMT
-- URL：https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html
-
-### 6. Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table
+### 8. Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table
 - 摘要：Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others
 - 信源：CNBC（二级）
 - 日期：Sat, 19 Dec 2026 14:30:01 GMT
 - URL：https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html
 
-### 7. Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it
-- 摘要：Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest ra
-- 信源：CNBC（二级）
-- 日期：Sun, 20 Dec 2026 14:30:01 GMT
-- URL：https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html
-
-### 8. Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds
+### 9. Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds
 - 摘要：A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.
 - 信源：CNBC（二级）
 - 日期：Sat, 19 Dec 2026 13:00:01 GMT
 - URL：https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html
 
-### 9. How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI
+### 10. Ignore death crosses and other nonsense — signs of market resilience are everywhere
+- 摘要：There are meaningless technical indicators, and there are meaningful ones.
+- 信源：CNBC（二级）
+- 日期：Sun, 20 Dec 2026 23:45:53 GMT
+- URL：https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html
+
+### 11. Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027
+- 摘要：Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.
+- 信源：CNBC（二级）
+- 日期：Sun, 20 Dec 2026 12:45:45 GMT
+- URL：https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html
+
+### 12. How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI
 - 摘要：Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platfor
 - 信源：CNBC（二级）
 - 日期：Sat, 19 Dec 2026 14:59:19 GMT
 - URL：https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html
 
-### 10. Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say
-- 摘要：As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human intera
+### 13. New Berkshire buys push its Delta stake above 10%
+- 摘要：Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter
+- 信源：CNBC（二级）
+- 日期：Sun, 20 Dec 2026 12:30:21 GMT
+- URL：https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html
+
+### 14. Running shoes are booming. Wall Street isn't sold
+- 摘要：Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.
 - 信源：CNBC（二级）
 - 日期：Sun, 20 Dec 2026 13:00:01 GMT
-- URL：https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html
+- URL：https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html
 
-### 11. 'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus
-- 摘要：Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the
+### 15. Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it
+- 摘要：Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest ra
 - 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 12:00:01 GMT
-- URL：https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html
-
-### 12. Airlines bet on the rich like never before to fuel profits for years to come
-- 摘要：Airlines including United and Delta say premium travel is the key to steady profits in the future.
-- 信源：CNBC（二级）
-- 日期：Sun, 20 Dec 2026 13:08:38 GMT
-- URL：https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html
-
-### 13. Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert
-- 摘要：Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.
-- 信源：CNBC（二级）
-- 日期：Sun, 20 Dec 2026 14:00:01 GMT
-- URL：https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html
-
-### 14. From market rout to rally: How we navigated Wall Street's wild week in stocks
-- 摘要：Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.
-- 信源：CNBC（二级）
-- 日期：Sat, 19 Dec 2026 18:19:58 GMT
-- URL：https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html
-
-### 15. Jim Cramer’s guide to investing: two lessons every investor should learn
-- 摘要：CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.
-- 信源：CNBC（二级）
-- 日期：Fri, 18 Dec 2026 23:14:06 GMT
-- URL：https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html
+- 日期：Sun, 20 Dec 2026 14:30:01 GMT
+- URL：https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html
 
 
 ## 中国出海（20条）
 
-### 1. How China Obtained Export-Controlled AI Chips—and How to Stop It - Council on Foreign Relations
-- 摘要：How China Obtained Export-Controlled AI Chips—and How to Stop It&nbsp;&nbsp;Council on Foreign Relations
+### 1. After Bali, how can China's flying cars take off overseas? - China Daily Global Edition
+- 摘要：After Bali, how can China's flying cars take off overseas?&nbsp;&nbsp;China Daily Global Edition
 - 信源：Google News（二级）
-- 日期：Thu, 17 Dec 2026 22:58:06 GMT
-- URL：https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGl1X1dybFVOSTBQQ21SY0NQbXp3MjhYY0JVcmpuRTlQUkkyY2doQ2FuOUdMOXA5elNrelNGOURNYnNGQVhjbmY0VTBBNl9ERV9VZE01SGtaeTNQcTlUWngyVDZrZnp2LWxNajhmek8tV0FsQkkxMFRjNFg4VTc1b1JhcEwyNjA2emdGeHU2bkZiWllobnJtMDhaVGRPcHJka01zWVNzX3ZoM0Y4RGhZa2p2Nkx1Zm8?oc=5
+- 日期：Mon, 21 Dec 2026 01:08:09 GMT
+- URL：https://news.google.com/rss/articles/CBMiggFBVV95cUxPMlBzN1JSRHAwcXlFMUpiLUlsUDJlTGdEMGxOTTE4bjM4RThQUTZ4VnN0VU1ienV6RERQalpUS0J3c29Lck1xMUlfRU9MVWhHemZtY0hZb3dERFlOTU51cFFWQnJDSDB3QVJuTkszUFhHNk9OajFyeEhhc3lLOWtTd2hB?oc=5
 
-### 2. China Enterprise Globalization Weekly: Tencent Cloud Partners with 4 Middle East Firms, Demeng Robotics Bags Hundreds of Millions Yuan Strategic Financing - 36Kr
-- 摘要：China Enterprise Globalization Weekly: Tencent Cloud Partners with 4 Middle East Firms, Demeng Robotics Bags Hundreds of Millions Yuan Strategic Finan
+### 2. Tighter Technology Controls Could Help Korean Startups Move Faster in China - KoreaTechDesk
+- 摘要：Tighter Technology Controls Could Help Korean Startups Move Faster in China&nbsp;&nbsp;KoreaTechDesk
 - 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 02:21:46 GMT
-- URL：https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDODFoVE1Nb1k4Q3NVSUxHZm9zVmZVVk9HZEpsU1Q0bDRBdUp1MFRkRnFVSXJReHlGX25aQVhnTnpHczFrZFdPTzEtRWZWT2ZENGFv?oc=5
+- 日期：Sun, 20 Dec 2026 21:00:00 GMT
+- URL：https://news.google.com/rss/articles/CBMifkFVX3lxTFBBWUFEVFF3NTM4aE94aHFfVFYxWVZEeTloUG13RmNJUFY0QkRSWlF5MEc1RzhwSEVFaFNYalEteC1YQk42cHIxYmpRY0hwR09pMU50aHZBMWlZNlVuemdUOFlGQVZuODVfUndRZ2xrOURab2tMTk1PTjV3dzJxQQ?oc=5
 
-### 3. Catching a glimpse of the future: China tech tours draw foreign tourists - People's Daily Online
-- 摘要：Catching a glimpse of the future: China tech tours draw foreign tourists&nbsp;&nbsp;People's Daily Online
-- 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 03:19:00 GMT
-- URL：https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pNENKZ2FvcGQ4eHFGcXo5OFNsZ09zMHl5X0VoeEZWemYteHU0LWNZTEVSYTRlRGJfSFZvQVpvUnQyc3JYN1JSTEd3UFJhS2tOUm4tOFNzRHZDSEhkdXdYWUw4YWg?oc=5
-
-### 4. Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters
-- 摘要：Behind China's renewed push to turn geopolitical turmoil into yuan gains&nbsp;&nbsp;Reuters
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 03:39:35 GMT
-- URL：https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5
-
-### 5. China’s Rising Fashion Stars: From Domestic Champions to Global Challengers - McKinsey & Company
-- 摘要：China’s Rising Fashion Stars: From Domestic Champions to Global Challengers&nbsp;&nbsp;McKinsey & Company
-- 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 00:00:00 GMT
-- URL：https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEotb0JQSndLY21VOUQtTVpoeW05Y28tbkpDMzNxck5kT3hyQUVXQXFwZVc2ZnhDLVMyX1ZYeXl5X212Tk82ZURQMDBSWmVVWVRWb0hLem5VQkRBb2E1dXYwRUFDdUVldG9wMnN0M1YyT1dQc01tc3V1NHVQeW1pUVdHTHBXaWJqQ0xmUWdhZVNJVFdhUnpidzNMb1huTjNEX1FLTVhmSWZDbm1FdWJudXVXTmM2a25pNGpaWGdadGlWMVUyMHc?oc=5
-
-### 6. Exclusive | Beijing seeking exclusions from EU rules targeting foreign subsidies: source - South China Morning Post
+### 3. Exclusive | Beijing seeking exclusions from EU rules targeting foreign subsidies: source - South China Morning Post
 - 摘要：Exclusive | Beijing seeking exclusions from EU rules targeting foreign subsidies: source&nbsp;&nbsp;South China Morning Post
 - 信源：Google News（二级）
 - 日期：Fri, 18 Dec 2026 10:00:15 GMT
 - URL：https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdlFCa1djb1BQeDktZWdiTzBoR1dXRGxFRmU2U0ZIMm9ONkZsU012UkUzRG5QMnU0cXBTNkgxLXBrRWNuazg1R2dHa0x1N2sxZzY5TmZnMkM2bmFmTE5QdnRVQkt5aVlOd1hBX1JqakFTTlJ2Um1WQzdUaVlxVGh6MXNCLXhha1NhSkhZeWx0R21WdmUxNFY3akJYWjhFYVBaN2dBMy1aVWwyYi10XzYtN2pxYVZOdE5XTUpGS2VDVEdDUDBpQ3FoVVhhWTFZTmtZM09BRE1ybk_SAdgBQVVfeXFMUGpFZWtrMGNVYXBtNXRMa1M1VkVkWGRaSnlEWm5SeVAwV2h6SmpCeEd6UnkyTVFnRGI2amFiR0VhNTRwTGdZQWtMbmRjcXF0bDNhX3Rma3hiMzFCTEhaRFU2WFpyR1lPWkl5cWRob2VOMUtBT2ZHclpVeFRjSnl5ZlhjaXl4M0RFNHBRZHQtc3c2MGx3QllaSHprNmV3Q0VVQzdiT3g1a2pUQWE2WkNONkFMTXhiYmpiLS1MZDZLY24zeURiTlNYaFVMTVhjRkpwNHNaXzVEZzhZ?oc=5
 
-### 7. Nvidia 7%, Apple 15%: US Firms' China Dilemma Explained - shattered.io
+### 4. Nvidia 7%, Apple 15%: US Firms' China Dilemma Explained - shattered.io
 - 摘要：Nvidia 7%, Apple 15%: US Firms' China Dilemma Explained&nbsp;&nbsp;shattered.io
 - 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 09:59:00 GMT
+- 日期：Fri, 18 Dec 2026 15:30:47 GMT
 - URL：https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnFxUHRuQXBWOUZGWFE1cVBxUEVScXVtSUZkTXExVlBJNF9qcF9hUExMYkNIc2FLWXloVS1scFIzMF8tY3BWRzJOeV9QdXRNQXB0TFJ4NlpHNjhWNHRBSXJzRi1Pb21fTW1Eb0hrSllMZ1JZN2U3b013MTVhVnAxcEM4QzI0REVnQlpQVm40X2pSdw?oc=5
 
-### 8. World's largest FTP further fueling China's opening-up drive - Global Times
+### 5. China Overseas Land & Investment Limited Stock | Price | Dividend | News (884705, HK0688002218) - extraETF
+- 摘要：China Overseas Land & Investment Limited Stock | Price | Dividend | News (884705, HK0688002218)&nbsp;&nbsp;extraETF
+- 信源：Google News（二级）
+- 日期：Fri, 18 Dec 2026 16:45:23 GMT
+- URL：https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtZTFzWFhJaEoxb3BMUjNYWm9xeVU4TVJFeTJJdWNWS0h0UnB6a1RkLS1IQVZJZGJseC0xUmZDRnVkdGxEYWN4R3BjcFdrdmVKTGlzVWhGVUpPcTh3VHk4?oc=5
+
+### 6. World's largest FTP further fueling China's opening-up drive - Global Times
 - 摘要：World's largest FTP further fueling China's opening-up drive&nbsp;&nbsp;Global Times
 - 信源：Google News（二级）
 - 日期：Sat, 19 Dec 2026 00:55:00 GMT
 - URL：https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ITXYtNGQ5RUx6UGdFTWJEaVY5M3pQY1NqVzl2bkh3Rlc5VUIyNzJuM19CME12cy1pQzVWYTlVeDM3bkowaklJT1RsR0Q2Wk5uVjR1YUdWY2tEcGhDblk1UGRR?oc=5
 
-### 9. New Zeekr 009 Grand Launches in China, Poised to Spark Another Wave of Premium Offers from Overseas Buyers - Business Insider
+### 7. China Enterprise Globalization Weekly: Tencent Cloud Partners with 4 Middle East Firms, Demeng Robotics Bags Hundreds of Millions Yuan Strategic Financing - 36Kr
+- 摘要：China Enterprise Globalization Weekly: Tencent Cloud Partners with 4 Middle East Firms, Demeng Robotics Bags Hundreds of Millions Yuan Strategic Finan
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 02:21:46 GMT
+- URL：https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDODFoVE1Nb1k4Q3NVSUxHZm9zVmZVVk9HZEpsU1Q0bDRBdUp1MFRkRnFVSXJReHlGX25aQVhnTnpHczFrZFdPTzEtRWZWT2ZENGFv?oc=5
+
+### 8. New Zeekr 009 Grand Launches in China, Poised to Spark Another Wave of Premium Offers from Overseas Buyers - Business Insider
 - 摘要：New Zeekr 009 Grand Launches in China, Poised to Spark Another Wave of Premium Offers from Overseas Buyers&nbsp;&nbsp;Business Insider
 - 信源：Google News（二级）
 - 日期：Fri, 18 Dec 2026 09:18:00 GMT
 - URL：https://news.google.com/rss/articles/CBMikwJBVV95cUxNNDVyLVFRRENkSmVjTEJpVDR2N2dzTUlwMjc4SjdXRlZTZ0M4SGpJVWtSVUhZOFhDLVhQbVVxZmxNNVVrY0lJQ2NfczRmc3h6MmFoOVlnbHBxcncxR3J2VTVVeDJFT0REdGNOQW5CLXE3bmZxcXNqZDNmcUNIbEhIT2FDYk5HUzdkZ0toVGswLTRYbGtsUUJ2RGtuSFFwTzhmWXZQdWczajkzV3o4ZUMzM3dwSXZ5MzVKdTRiWlJjVERpRVRkcU5WZzBrWmpUS1h3S2tQZnZjNWlnNTI3UlRGcWFtdkdZNzg1M3pONjVsUDlHYWhzMWNZaGZJV3pFaVBRS0x5aV9TdndwcW80OUQxRmxLWQ?oc=5
+
+### 9. Catching a glimpse of the future: China tech tours draw foreign tourists - People's Daily Online
+- 摘要：Catching a glimpse of the future: China tech tours draw foreign tourists&nbsp;&nbsp;People's Daily Online
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 03:19:00 GMT
+- URL：https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pNENKZ2FvcGQ4eHFGcXo5OFNsZ09zMHl5X0VoeEZWemYteHU0LWNZTEVSYTRlRGJfSFZvQVpvUnQyc3JYN1JSTEd3UFJhS2tOUm4tOFNzRHZDSEhkdXdYWUw4YWg?oc=5
 
 ### 10. China’s Sanya CBD: An Open Practice Beyond Sunshine and Beaches - The Detroit News
 - 摘要：China’s Sanya CBD: An Open Practice Beyond Sunshine and Beaches&nbsp;&nbsp;The Detroit News
@@ -928,11 +254,11 @@
 - 日期：Fri, 18 Dec 2026 14:42:06 GMT
 - URL：https://news.google.com/rss/articles/CBMiuAFBVV95cUxORTlySU1aMUxob0hvYTZHS3h6a2VUSmJYb3NTUW5VZFQ4MU94VXBKU3FDUWw1QUp5RlJzekxhWnIwWkhfaHE1SVVlVUt4UnI0YjktTGFpTnFWMDhlVFdXWnBfRWcxbFBaQU05QklwZnNodFpHZXVSZGJGcWZqZ3dtV242RER3cFBFd1hqMTJ2RG5SZ3IzXzZ2bEt6Zlh4aTYzWlJsX1hVaVpGQUJ2MFU0YUxxb3YxbkhK?oc=5
 
-### 11. Partnerships, certifications advance power gear exports - China Daily
-- 摘要：Partnerships, certifications advance power gear exports&nbsp;&nbsp;China Daily
+### 11. Setting Up in Hainan After Customs Closure: What Foreign Companies Should Check - The European Business Review
+- 摘要：Setting Up in Hainan After Customs Closure: What Foreign Companies Should Check&nbsp;&nbsp;The European Business Review
 - 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 00:53:24 GMT
-- URL：https://news.google.com/rss/articles/CBMifkFVX3lxTE01OFl0cGwtZWQtZm9rN3MtdkZlSVozbVdKbDVzS3phR3JjMzBvWVdOaFVQWkIxeXhpQ1hDV0lXM24xcXNGWDFQS3B0THIxUnY4YzNmSWN0cnAzMmN2YlRTZ0dmVzJGZW5iUWlJX25QRlFjeFFvRFBGZDREN3dMUQ?oc=5
+- 日期：Sun, 20 Dec 2026 18:26:27 GMT
+- URL：https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ0YtUkdJM1NoVEdudHBwNnBUbXBnMzRQS05odzJqOWxjdHV2VkZTUmM4R1RsRVFVczljNDBhRlJnd2tjbnFTS1BDTDlJSi1uUHgyZElla21OQVFDaFlDOXVGUl82bEhKR3BZUzA5LVBPc092ZXk2U2tsZGoxOThyaXl0QUc3ckhNLXh5enRRUW81c1JuQ1VqNW04RlpLVENyMDlrNDB6X3BKNFpKNUh3SnNQSjJKNVQ4YUE?oc=5
 
 ### 12. Making China easier to explore and experience - chinadailyhk
 - 摘要：Making China easier to explore and experience&nbsp;&nbsp;chinadailyhk
@@ -940,406 +266,406 @@
 - 日期：Sat, 19 Dec 2026 03:55:42 GMT
 - URL：https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xU3lJbnZMbUd3WUwwbFpFUVdWdm8yQ1dXUkw0ZnhqME9tRWRnbEctd1hVNlVrSzBOMUVDVlhEZWg1Y0FOZ1dELUxzM0M5V1I1ZVZYNC1ocVI?oc=5
 
-### 13. Chang Jae-hoon to Personally Oversee China Business... Hyundai Motor Group Overhauls Trade and Labor Affairs Organizations - 파이낸셜뉴스
-- 摘要：Chang Jae-hoon to Personally Oversee China Business... Hyundai Motor Group Overhauls Trade and Labor Affairs Organizations&nbsp;&nbsp;파이낸셜뉴스
+### 13. China A-share Evening Filings Roundup: Cambridge Technology Revises Optical Chip Acquisition Terms; Haoyue Care to Buy Indonesian Assets for CNY 83 Million - BigGo Finance
+- 摘要：China A-share Evening Filings Roundup: Cambridge Technology Revises Optical Chip Acquisition Terms; Haoyue Care to Buy Indonesian Assets for CNY 83 Mi
 - 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 10:06:47 GMT
-- URL：https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1c2RSeWNwNEtYanVZME82ME5BaFRNSF9ST2V2VWVtN0ZXX3hGVU41YnlzSHdjeUQ3OWtXUVZaVFotaHJRZGtWRE80dEZodFp3RUhrU3VrWUk?oc=5
+- 日期：Sun, 20 Dec 2026 11:35:00 GMT
+- URL：https://news.google.com/rss/articles/CBMidkFVX3lxTE1LaURSMWJjUGllR19OX3BWazlUejRNaC1TeXJQbUEzYkxEdWpUbEplNnl4cEdxMVBFNm5IYnNxbVRfZ3R1Tm1zanhpQUFVUjlBb2s1a3d6QmxnNTduSE5INkFGY0k5WGtKcU1SLVJ6bnFfOFN0akE?oc=5
 
-### 14. Chinese AI Firms Seek Nvidia Capacity Abroad [2026] - shattered.io
-- 摘要：Chinese AI Firms Seek Nvidia Capacity Abroad [2026]&nbsp;&nbsp;shattered.io
+### 14. China’s Electric Car Exports Doubled as Overseas Sales Lagged - CEOWORLD magazine
+- 摘要：China’s Electric Car Exports Doubled as Overseas Sales Lagged&nbsp;&nbsp;CEOWORLD magazine
 - 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 12:18:36 GMT
-- URL：https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3Nlc3F5ZFI4Zm52MVhJX3V4MVFIVHZNcWdZVTZ5ck9rODNxWVdJd3RRUHBqOFNRd1I0TkNpWDg1VE1FcDBPWDZJVHJSclUwc1RwVVo3dnB2YnJ2dzNtZEdLb1NueGhUM3R5bTBXaUJ5U3lzUWk3UHRVNFYwV0Vwb0JiVXNQd0wzMS04SDN5Z3Z2Z3ZQNnFfdmE3RWdQS28?oc=5
+- 日期：Sun, 20 Dec 2026 08:51:09 GMT
+- URL：https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjR0MnhPb1lXSXFJaEZ4dnhjRnRGZ29UeVE3czJ0YTNhQk1Sb3RjZElDdVNZTmkyWXRucF9Db011ZElQUVpzZGoxY0lCdFhnZXMtbjV0VzhNXzhoSGh2X2ZsRlhZS0JvbENELXdFQi1zRFlLQm5udV8xemV2WmpFbVNqbEdnNktuWE1HODdNSEpzR1R0TXNsQg?oc=5
 
-### 15. Chinese electric trucks gain global traction as tech innovation, supply chain edge fuel overseas expansion - Global Times
-- 摘要：Chinese electric trucks gain global traction as tech innovation, supply chain edge fuel overseas expansion&nbsp;&nbsp;Global Times
+### 15. Local operations essential in overseas strategy - China Daily
+- 摘要：Local operations essential in overseas strategy&nbsp;&nbsp;China Daily
 - 信源：Google News（二级）
-- 日期：Fri, 18 Dec 2026 14:17:00 GMT
-- URL：https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qanZ0Z0dVNjljQ0hqLVFLb3pSem9NdUVSN0NlV3pBa082TFVIS19kYVNyWURqZ2RBeThYUXRUTVhkV1hLODM5MW1aVnNKZEFEV1VPSDJrcEVRWm05akdKYXN3?oc=5
+- 日期：Mon, 21 Dec 2026 01:50:53 GMT
+- URL：https://news.google.com/rss/articles/CBMifkFVX3lxTFBGeGdlNzFmd3g1YnR4ajcyczAwM0ZSSWZDMGZ6X0dGQTQ0dDItdUlScGMzcVJJR3A3RHNhVVQ4U002c05BZGFLOGwtZEE5S3I5NzZveEhidXY0d3JIUnliRWhJTjNTSUloYlZCWmlXYXl6ZFJGYmlUWlhuam1idw?oc=5
 
 
 ## 地缘政治（20条）
 
-### 1. Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies
-- 摘要：Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 16:17:54 +0000
-- URL：https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss
+### 1. Peacekeeping Withdrawals in Africa: Geopolitics and Domestic Dynamics - GIGA Hamburg
+- 摘要：Peacekeeping Withdrawals in Africa: Geopolitics and Domestic Dynamics&nbsp;&nbsp;GIGA Hamburg
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 22:06:48 GMT
+- URL：https://news.google.com/rss/articles/CBMivAFBVV95cUxPVnU5UTRQNWdCT3F1cTZoS2tzMkY0SU1PUnZ3eTNSemxaQXVqWm5Hd0ZsQnR5TjNDaVNfXzVLVk5Vc1dJZ09CUVFTaUZ2NXRSUTVUUWRxRTBnWENrbWV4SzVlOE94WFVQaG9DQldsQUFrMzBuazRQdkY3eEp1QlJBaE1fY3JsUFR1QUxCRnhUc2tqazN2cFFlbHFndjFoSTFfNVN6c1dFSjFmS3UtYnBPdjZYb1F3UlpOU0RsUA?oc=5
 
-### 2. Fourth baby dies from severe cold in Gaza
-- 摘要：NGOs warn that Israel&#039;s obstruction of humanitarian aid into Gaza is putting children and families at risk.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 16:02:09 +0000
-- URL：https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss
+### 2. Kazakhstani Officials on G20 Summit & Eurasian Geopolitics - C-SPAN
+- 摘要：Kazakhstani Officials on G20 Summit & Eurasian Geopolitics&nbsp;&nbsp;C-SPAN
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 14:15:00 GMT
+- URL：https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTRDYWdzMWRsNzQwcjUxY2RwckNYeDlnTXprRVlDdloyUVRYZUZuaGtzSVI5UWtfOHY5ZkJmTnhYUXBicG5oMExXSEtfNnNrMlVIVXZqNUUwMXA0WTIyZWVDeXNHX0l4VF93bkQyNXRTMThaMVdSUV9fWXFsc1BGd1Z3QXdHcGpPQ19UcUZxdWY1YldUUzk1aU5YZnpuenluYzEyWjlCU0tpMXBTS0dXTE94bw?oc=5
 
-### 3. Hidden In Plain Sight | True Crime Reports
-- 摘要：A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 15:58:26 +0000
-- URL：https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss
+### 3. About the Collection | The changing geopolitics of global energy - Nature
+- 摘要：About the Collection | The changing geopolitics of global energy&nbsp;&nbsp;Nature
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 17:07:55 GMT
+- URL：https://news.google.com/rss/articles/CBMidEFVX3lxTE5UZFJNbHZmNnJ4UU9uWmZJOGFKbTFtU0pZY3kzWFQzWEZwSlUzSGFqRGsxbllSSWhSNkRIOXk2TUV4QVpXLUJmU0dvNnZJSWJDMVFjVmozU0Riem1kMVpHS1FfZFJwckU3SDhoRm9KTzQ0UUZK?oc=5
 
-### 4. Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals
-- 摘要：Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 15:57:23 +0000
-- URL：https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss
+### 4. When Architecture Meets Geopolitics: Rome Explores a World Divided by Borders - EU Today
+- 摘要：When Architecture Meets Geopolitics: Rome Explores a World Divided by Borders&nbsp;&nbsp;EU Today
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 18:31:16 GMT
+- URL：https://news.google.com/rss/articles/CBMieEFVX3lxTFBNSW8tWHAtVE5ySm43cmI1WEhfQTNoT0dEN2VvN0VrRkFmR0ZrYkpMQmFEZV9lNFg5V1ZhbHJZaV9fc05MWTlycmJzWWgzVmNKOHhXajBqb1I3aVlDbHRGMmpVeUYtb1lsZEtGamY2MjJsN3B4RHZrag?oc=5
 
-### 5. What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more
-- 摘要：US and South Korea face heightened tensions over trade deficits and military cost disagreements.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 15:55:49 +0000
-- URL：https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss
+### 5. Arctic Geopolitics, US Strategy and Transatlantic Cooperation: A Conversation with Heather Conley, Senior Fellow at the American Enterprise Institute and Former Deputy Secretary of State - American Enterprise Institute - AEI
+- 摘要：Arctic Geopolitics, US Strategy and Transatlantic Cooperation: A Conversation with Heather Conley, Senior Fellow at the American Enterprise Institute 
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 06:34:57 GMT
+- URL：https://news.google.com/rss/articles/CBMiuwJBVV95cUxQblBHcURCMGs5WjJMc296cW1YLXRPTnA3TGFVVlZjbWhJMko5VUJqY0xqTG00WGJieHFiT0c0LUJjbmhHTEZybGlCYy1JcGFfVzNtdUdxQmZWS2czTVg5V2ZvV1BNMUQyZ0FXdWs2SFoxSUpwOFZzUDY1VmpzbDdwOE12TXZ0YVJ6eTE4YW1tcHF0MWVUMHpydi02RXczN1Z4RlNGRU11cFJiNW85ZXJRaXF3WFcyY29JUEp2TnY3N0ROOTdaZWZmVjJuS3JPdlFOVFhPeXYxbjF1c1QwbWUxTGVzcUNoeEZxY0NMWmp2ZzZzMzVSRDNTYnlLd2NVUkg1OWpUMk1UOEtub1RFeW16UW9LbGJfV0JlYnJHZ21waTV3akZnd0pQbDM5YUV6a0FuV0dqcXRxSmNmLTQ?oc=5
 
-### 6. US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination
-- 摘要：In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 15:40:39 +0000
-- URL：https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss
+### 6. What will this trade war cost Canadians? - Forex Factory
+- 摘要：What will this trade war cost Canadians?&nbsp;&nbsp;Forex Factory
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 14:03:06 GMT
+- URL：https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUy0tTGIwWDFoY0s5RnU0cDVvbXY0eGJHUVRhN0gxMHNzNFF4bU9kSUdIUU5zRUNRX1pYVU1VNDBsR3dQY0NwTlFTZERvSjdTOTd2bFc1bmZtMm9FekRveWkzN1hXZGRlRFRzclVCWGRvWV9WNURtZ2hpXzVnamlXZV9UTHFsYllC0gGOAUFVX3lxTE05ZVBZazVZQ1hoZTZUNDl4dnpqeU9DYXZsTGotUy1uOGd0VHhPc001aW9DLWRBVEl2ck9jd3dQSHhSVzBxek9xenZod3lJb2lzZVFXU1FqWnhpNUswLUFOazdtRVBpOUhZSlc3Uk5xaXJXMGs3NnVPMWlFOHBSTEI5N2FORTRsN2R4dTlXSHc?oc=5
 
-### 7. England beat South Africa by 218 runs in first Test to take 1-0 series lead
-- 摘要：Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 15:38:12 +0000
-- URL：https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss
+### 7. AHI in Athens Presents Panel on Energy and Geopolitics in East Med - The National Herald
+- 摘要：AHI in Athens Presents Panel on Energy and Geopolitics in East Med&nbsp;&nbsp;The National Herald
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 09:45:23 GMT
+- URL：https://news.google.com/rss/articles/CBMipgFBVV95cUxObmZ0U2lGN2NvZE9Wa091amo0SkRidG1iNkNPWmEwUno3Qkx6S0xYeDgxQzJCVXRTM0FxdE1xZHlSRFhMOGF0ZFJteFgzUVhLT1BqbktLeV9DZm1ONjQ1bC1wQ1JZNHNHOUhwS29OcXQ0Ylo5QVEzLTVmOG9LZUE0dFhrZXRGUVlFRWo3VHZnOGZWTlJDWDBocnFKTkwtUUJPVlJTSEpR?oc=5
 
-### 8. Cuba warns against US invasion: Will Trump topple its communist government?
-- 摘要：Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 15:29:28 +0000
-- URL：https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss
+### 8. US-China Auto Trade War: How Washington's Chinese Car Ban Could Reshape Global Markets - Modern Diplomacy
+- 摘要：US-China Auto Trade War: How Washington's Chinese Car Ban Could Reshape Global Markets&nbsp;&nbsp;Modern Diplomacy
+- 信源：Google News（二级）
+- 日期：Sat, 19 Dec 2026 23:00:39 GMT
+- URL：https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTVcyMTMyQUpBYWlOVm9TNmFHQTlTUUMxQ3d5cFBsN1JXLUR2NFdjTWdqendoUFBjSERlRVJGWG1xSjRKVHFpZE5DVkFvRnBmYjNwcE1Na1NrSG5ZQUdyd29oZDVLWFc4X2FOU2pLdTJVTGgzNzJmOHdzUkY0LXFSOWNQRHNCZURzR2pxN0I1a3JKSzM2OVAwMXhlTWcya2R5ME1JQVg0UldCU0xnOEpGN3JwdUNMTS1OVWs3Z2xwZmU?oc=5
 
-### 9. Trump’s Iran dilemma: Is ‘no war, no peace’ working?
-- 摘要：Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be &#039;politically costly&#039; at home.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 15:16:10 +0000
-- URL：https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss
+### 9. Geopolitics fuels global commodity shocks - Arab News
+- 摘要：Geopolitics fuels global commodity shocks&nbsp;&nbsp;Arab News
+- 信源：Google News（二级）
+- 日期：Sat, 19 Dec 2026 17:56:14 GMT
+- URL：https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2JBbU9wb3lCOU1uNWx3by1UamNMZlFtZXVNOG1QdEdTTk5KWXZhc1E1cTItV2o4VFhxZzJ1eE1XMEFwdmZFRnZNREZGYUZqUlZiNkNlTmVpUzZObkl3YXFjQU1VNFU4U3ZQZUJ6dHhIMGR0M3IzWDZhZjFLR3hPcl9PNDJMX2JMQVE?oc=5
 
-### 10. Rohingya ‘held for ransom’ on uninhabited Thai island
-- 摘要：Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 15:03:17 +0000
-- URL：https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss
+### 10. Canada auto plant the 'front line' in Trump's trade war - AFP.com
+- 摘要：Canada auto plant the 'front line' in Trump's trade war&nbsp;&nbsp;AFP.com
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 06:01:42 GMT
+- URL：https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JNWhnb2Y4aTZjbU1EODNXaEZfdXY1NG8zdS1qNlhtbDFnaldVNVBFSVBWTF9HTVctUWJRZndqUmtsQURRNUgtSG5XVQ?oc=5
 
-### 11. Explosion near Tehran kills two in suspected assassination
-- 摘要：Iran&#039;s judiciary orders an inquiry into the blast that killed &#039;senior expert&#039; and his driver.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 14:58:40 +0000
-- URL：https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss
+### 11. 12 quotes that defined the world in 2026 - Deseret News
+- 摘要：12 quotes that defined the world in 2026&nbsp;&nbsp;Deseret News
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 07:01:00 GMT
+- URL：https://news.google.com/rss/articles/CBMiigFBVV95cUxONGV4V1h6V3o4WDBwSXZkS0h5S0EzUWNQUlNiRXZlUV9wdEFIQjVyQzMzY01Vc3ZZZFdibFJVRDJDa2ZzblpjQ0dLYXg3ZUxlTG5rVk5UcGhXRG9xUlFETDUwRXRDU0Q1WnBkNHJPMmhmWndCblNGczhxN00za1dnNEstNFluRVkyeGc?oc=5
 
-### 12. Nine Months of Lies
-- 摘要：Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 14:51:39 +0000
-- URL：https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss
+### 12. How to Win a Trade War: A friendly guide to an unfriendly world - Interest.co.nz
+- 摘要：How to Win a Trade War: A friendly guide to an unfriendly world&nbsp;&nbsp;Interest.co.nz
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 20:00:00 GMT
+- URL：https://news.google.com/rss/articles/CBMixAFBVV95cUxQUW9OcE5WSXBlOG5NWjFlMExnZnhZZS0xeWNsQV9QM3hZRDRRclRQZ1RmYlNWdHItR3BYSmlLNUVTMmluNTNCVGxuY0g0LU5ZRkl3QUtLOGE0RVJubXBqUm5sZGZ6X2tNU01PTFdiSkc5TkVuTmRoNk1FWWVtdjg3QzF1NVpwN2M2YVNaeHVFRjNReGx0VGMwYjA3eEdJYWo5Tnl2SDdBLWxsdDBTNnM1RlVFQXdXa3VwUE5Ucnk5aGUwSF8w?oc=5
 
-### 13. Fire kills furniture factory workers in India
-- 摘要：Fire kills furniture factory workers in India
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 14:04:24 +0000
-- URL：https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss
+### 13. Beyond Counting Poles: Towards a New Theory of Geopolitics - Countercurrents
+- 摘要：Beyond Counting Poles: Towards a New Theory of Geopolitics&nbsp;&nbsp;Countercurrents
+- 信源：Google News（二级）
+- 日期：Sat, 19 Dec 2026 09:10:06 GMT
+- URL：https://news.google.com/rss/articles/CBMimgFBVV95cUxQTTJjUGZMZXdCQ3dZeXZpVVZERmVoQ3JRemRlLXNpQUJ0NmhVdWhlWlB4OG1wWm4xZVlYUEhoMnBrQURlbkpUR2g3TmZYOEdDSUJhVWRjYVY5SXprX0J4ZURzdm1PSWt3Z1pVN0F6dndzbEN0ZVFwNFgzbEpBYXdrWGR6WE5QaFVaaHRWeFZLalh3N21Cc1JXVDNR?oc=5
 
-### 14. US border security chief vows to ramp up ICE arrests next year
-- 摘要：US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 13:35:36 +0000
-- URL：https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss
+### 14. How AI, memory and geopolitics affect GPU prices - virus.hr
+- 摘要：How AI, memory and geopolitics affect GPU prices&nbsp;&nbsp;virus.hr
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 09:00:00 GMT
+- URL：https://news.google.com/rss/articles/CBMikAFBVV95cUxPeEp5cmZWZHEwZHZNdTFVc2dhMDJXRWJGMU5YbHN1QkxsSzNLQnZPeS1YQlMtdHd1Tm85d29EQlRFbGEtTVA1aERQQVREUTB6Tzc5elFLamx2RG1SQjRjbUJ6SEJQSjh4UkI1dlpxSmZTQWZNeGdHUEs4eGtpeW4wc09sUVdiV1FGOUlJVm1vSUU?oc=5
 
-### 15. Arsenal vs Manchester United LIVE: Premier League
-- 摘要：Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.
-- 信源：Al Jazeera（二级）
-- 日期：Sun, 20 Dec 2026 13:24:25 +0000
-- URL：https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss
+### 15. G20 family photos: How geopolitics reshaped the leaders' line-up - Firstpost
+- 摘要：G20 family photos: How geopolitics reshaped the leaders' line-up&nbsp;&nbsp;Firstpost
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 10:39:34 GMT
+- URL：https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGhheXFVMDdER3Btby1SNk5JZG9oTW5GRGE5bTFSSERZMWttM3E0eTNPTldEWkl1WWoySWJPVDNYRjlOaHdUaUlEbC03dDAwd0VuaDZCX1JkN192eWd1bHpReG5RblVhWXV0aWVJWFRiR0RkbEwtclJZRmFTd0d5T1E4RUpqbnZNQlBTX2JLRXppT1Bla3A5LWg1cS1iZzdoZ3hvWFhMdWMyQ0NB0gGyAUFVX3lxTE94YXlpNzVxMGlSTFBrUFhVM2MyVzNzODVWbWhPZ1NwUnVjR09RWkd1RjVWS1hTUkpGWVpDcjNBSlJxaldodlR2a1VJMEpFS2NTcEtDRWdDRUpLV2lveEh0ZVptbXlpendmVzY2SFdua3pfQ3BILXhKU1owV3dXLVR0VXJKNEJLRndoNjk1bUVqbkdGWmFGdEUtaWhzX19CZkNpZUtlMEFFRGswTU14VW5wSnc?oc=5
 
 
 ## 消费与数码（20条）
 
-### 1. Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 20, #2010
-- 摘要：Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2010  on Sunday, Dec. 20, then the answer, plus yesterday’s word.
-- 信源：CNET（二级）
-- 日期：2026-12-19T22:00:00Z
-- URL：https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-20-puzzle-2010/
+### 1. 5 important Microsoft 365 security settings you should set up
+- 摘要：Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.
+- 信源：Engadget（二级）
+- 日期：Mon, 21 Dec 2026 01:30:00 +0000
+- URL：https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/
 
-### 2. Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 20, #1022
-- 摘要：Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1022 on Sunday, Dec. 20.
-- 信源：CNET（二级）
-- 日期：2026-12-19T22:00:00Z
-- URL：https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-20-puzzle-1022/
+### 2. This website sells Apple products you can't buy from Apple itself
+- 摘要：AppleUnsold resells the stands, chargers and displays you&#39;ve probably seen at an Apple Store.
+- 信源：Engadget（二级）
+- 日期：Mon, 21 Dec 2026 01:00:00 +0000
+- URL：https://www.engadget.com/2345214/apple-unsold-products/
 
-### 3. Today’s NYT Connections Hints and Answers for Sunday, Dec. 20, #1288
-- 摘要：Need a Connections hint today? Get a hint for each color group in NYT Connections  #1,288 on Sunday, Dec. 20, then all four answers.
-- 信源：CNET（二级）
-- 日期：2026-12-19T22:00:00Z
-- URL：https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-20-puzzle-1288/
+### 3. How you can give your old Apple Watch a new purpose around your home
+- 摘要：Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.
+- 信源：Engadget（二级）
+- 日期：Mon, 21 Dec 2026 00:30:00 +0000
+- URL：https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/
 
-### 4. The Commodore Callback 8020 Lets Me Use a Flip Phone Without Giving Up Much
-- 摘要：While this flip phone can run nearly any Android app, the nostalgic T9 keyboard actually helped me use this phone less.
-- 信源：CNET（二级）
-- 日期：2026-12-19T13:00:00Z
-- URL：https://www.cnet.com/tech/mobile/commodore-callback-8020-hands-on/
+### 4. 8 popular '90s gadgets you can still experience today
+- 摘要：There&#39;s a lot of nostalgia for &#39;90s tech, but it&#39;s not just sentimentality - it can offer a break and some much-needed simplicity.
+- 信源：Engadget（二级）
+- 日期：Mon, 21 Dec 2026 00:15:00 +0000
+- URL：https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/
 
-### 5. Getting Someone GTA 6 on PS5 for Christmas? Make Sure They Do This 1 Fix First
-- 摘要：GTA 6 is pushing PS5 consoles to the limit, and a little console prep could save a gamer’s Christmas morning.
-- 信源：CNET（二级）
-- 日期：2026-12-19T13:00:00Z
-- URL：https://www.cnet.com/tech/gaming/gta-6-ps5-essential-fix-before-playing/
+### 5. How to back up your Android phone files to a USB flash drive
+- 摘要：Here's where to find your photos, videos and downloads.
+- 信源：Engadget（二级）
+- 日期：Mon, 21 Dec 2026 00:00:00 +0000
+- URL：https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/
 
-### 6. Apple’s iPhone Is Photography King, and Not Just Because of Its Cameras
-- 摘要：Commentary: Android has a lot of work cut out for it to seize the crown from Apple.
-- 信源：CNET（二级）
-- 日期：2026-12-19T13:00:00Z
-- URL：https://www.cnet.com/tech/apples-iphone-is-photography-king-for-more-reasons-than-its-cameras/
+### 6. Which automakers are planning to use CarPlay Ultra?
+- 摘要：Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car&#39;s infotainment touchscreen and its instrument cluster
+- 信源：Engadget（二级）
+- 日期：Sun, 20 Dec 2026 23:30:00 +0000
+- URL：https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/
 
-### 7. Microsoft Solitaire Now Costs $20 a Year. Everyone Hates It
-- 摘要：Despite adding no new features, Microsoft has doubled the price of its ad-free subscription to Solitaire for Windows users.
-- 信源：CNET（二级）
-- 日期：2026-12-17T00:31:15Z
-- URL：https://www.cnet.com/tech/gaming/microsoft-windows-solitaire-subscription-price-increase/
+### 7. Why Windows updates take so long (and how to make the next one faster)
+- 摘要：Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.
+- 信源：Engadget（二级）
+- 日期：Sun, 20 Dec 2026 23:00:00 +0000
+- URL：https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/
 
-### 8. First iOS 27.4 Beta Introduces New Ways to Search in Safari and More
-- 摘要：The first beta is light on features, but it reportedly includes code hinting at more to come.
-- 信源：CNET（二级）
-- 日期：2026-12-17T21:21:10Z
-- URL：https://www.cnet.com/tech/services-and-software/ios-27-4-features/
+### 8. Tesla's Cybertruck is winding down in production but gearing up in the used market
+- 摘要：The controversial Tesla Cybertruck&#39;s days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.
+- 信源：Engadget（二级）
+- 日期：Sun, 20 Dec 2026 22:30:00 +0000
+- URL：https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/
 
-### 9. Today’s NYT Strands Hints, Spangram and Answers for Saturday, Dec. 19, #1021
-- 摘要：Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1021 on Saturday, Dec. 19.
-- 信源：CNET（二级）
-- 日期：2026-12-18T22:00:00Z
-- URL：https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-19-puzzle-1021/
+### 9. Why iOS is hiding an invisible watermark in your AI-edited photos
+- 摘要：Apple&#39;s AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here&#39;s what it means and how you can find it
+- 信源：Engadget（二级）
+- 日期：Sun, 20 Dec 2026 22:00:00 +0000
+- URL：https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/
 
-### 10. Today’s NYT Wordle Hints, Answer and Help for Saturday, Dec. 19, #2009
-- 摘要：Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2,009  on Saturday, Dec. 19, then the answer, plus yesterday’s word.
-- 信源：CNET（二级）
-- 日期：2026-12-18T22:00:00Z
-- URL：https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-19-puzzle-2009/
+### 10. 5 Apple CarPlay workarounds to try when your iPhone loses service
+- 摘要：There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost
+- 信源：Engadget（二级）
+- 日期：Sun, 20 Dec 2026 21:00:00 +0000
+- URL：https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/
 
-### 11. Today’s NYT Connections Hints and Answers for Saturday, Dec. 19, #1287
-- 摘要：Need a Connections hint today? Get a hint for each color group in NYT Connections  #1,287 on Saturday, Dec. 19, then all four answers.
-- 信源：CNET（二级）
-- 日期：2026-12-18T22:00:00Z
-- URL：https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-19-puzzle-1287/
+### 11. Apple's iOS won't autocorrect certain words and phrases for you — here's why
+- 摘要：A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here&#39;s what we know about it so far.
+- 信源：Engadget（二级）
+- 日期：Sun, 20 Dec 2026 20:30:00 +0000
+- URL：https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/
 
-### 12. iFixit Tears Down OLED iPad Mini, Bumps Up Repairability Score Slightly
-- 摘要：Improvements include better adhesive and a “little screw marathon” with nothing but a Phillips head.
-- 信源：CNET（二级）
-- 日期：2026-12-19T00:36:42Z
-- URL：https://www.cnet.com/tech/computing/ipad-mini-oled-ifixit-teardown/
+### 12. 5 signs you need to replace your home security camera
+- 摘要：Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it&#39;s time to upgrade your system.
+- 信源：Engadget（二级）
+- 日期：Sun, 20 Dec 2026 20:00:00 +0000
+- URL：https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/
 
-### 13. OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week
-- 摘要：The big AI brands are pulling out all the stops before the end of the year.
-- 信源：CNET（二级）
-- 日期：2026-12-18T22:13:58Z
-- URL：https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/
+### 13. 5 underrated Xbox Series X features you'll want to use
+- 摘要：The ability to play GTA6 may be your Xbox Series X&#39;s most important feature, but Microsoft&#39;s console has a few smaller tricks up its sleeve.
+- 信源：Engadget（二级）
+- 日期：Sun, 20 Dec 2026 19:45:00 +0000
+- URL：https://www.engadget.com/2345346/underrated-xbox-series-x-features/
 
-### 14. Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 19, #817
-- 摘要：Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #817 on Saturday, Dec. 19, then all four answ
-- 信源：CNET（二级）
-- 日期：2026-12-18T21:59:19Z
-- URL：https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-19-puzzle-817/
+### 14. 3 cool AI features you can try on your Apple Watch
+- 摘要：Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.
+- 信源：Engadget（二级）
+- 日期：Sun, 20 Dec 2026 19:30:00 +0000
+- URL：https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/
 
-### 15. Google Now Limits Your Search Results to 3 Pages Unless You Sign In
-- 摘要：When you get to page 4, you have to “verify you’re a human.”
-- 信源：CNET（二级）
-- 日期：2026-12-17T20:26:34Z
-- URL：https://www.cnet.com/tech/services-and-software/google-search-restricted-login/
+### 15. Before you replace your Wi-Fi router, do this first
+- 摘要：Don&#39;t replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow spe
+- 信源：Engadget（二级）
+- 日期：Sun, 20 Dec 2026 19:15:00 +0000
+- URL：https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/
 
 
 ## 民生与社会（20条）
 
-### 1. Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants
-- 摘要：The Indigenous minority has condemned researchers for publishing traditional knowledge without consentAn academic paper that drew international headli
-- 信源：Guardian（二级）
-- 日期：Sun, 20 Dec 2026 06:00:59 GMT
-- URL：https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research
+### 1. Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+- 摘要：Services across the bridge have been suspended as officials inspect the structure for damage.
+- 信源：BBC（二级）
+- 日期：Sun, 20 Dec 2026 22:19:15 GMT
+- URL：https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss
 
-### 2. Equatorial Guinea could send man deported by US back to Eritrea, UN warns
-- 摘要：Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removalAn Eritrean man who sought safety in the Unit
-- 信源：Guardian（二级）
-- 日期：Fri, 18 Dec 2026 20:06:26 GMT
-- URL：https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation
+### 2. UK warns Saudi Arabia that diplomats must obey law after report two fled country
+- 摘要：The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+- 信源：BBC（二级）
+- 日期：Sun, 20 Dec 2026 21:06:14 GMT
+- URL：https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss
 
-### 3. Egypt to train new police force in Gaza after deal with Trump’s Board of Peace
-- 摘要：The new civilian police force is a step towards security arrangements to replace Hamas rule in the territoryDonald Trump’s Board of Peace and a US-bac
-- 信源：Guardian（二级）
-- 日期：Thu, 17 Dec 2026 21:58:47 GMT
-- URL：https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump
+### 3. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+- 摘要：The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+- 信源：BBC（二级）
+- 日期：Mon, 21 Dec 2026 03:20:39 GMT
+- URL：https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss
 
-### 4. Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws
-- 摘要：Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential
-- 信源：Guardian（二级）
-- 日期：Thu, 17 Dec 2026 09:45:09 GMT
-- URL：https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws
+### 4. William drags Christmas tree as family laugh in festive photos
+- 摘要：The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
+- 信源：BBC（二级）
+- 日期：Sun, 20 Dec 2026 13:33:23 GMT
+- URL：https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss
 
-### 5. UK diplomats call for release of UN report on UAE’s role in Sudan civil war
-- 摘要：Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargoThe UK mission at the United Nations in New Yo
-- 信源：Guardian（二级）
-- 日期：Wed, 16 Dec 2026 16:31:39 GMT
-- URL：https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war
+### 5. Drug-carrying drones leave India's Punjab gripped by fear and addiction
+- 摘要：As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.
+- 信源：BBC（二级）
+- 日期：Mon, 21 Dec 2026 00:12:22 GMT
+- URL：https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss
 
-### 6. How did a doctor banned from practicing medicine in Canada get licensed in Florida?
-- 摘要：And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer?Viliam “William” Makis lost his medical license in Canad
-- 信源：Guardian（二级）
-- 日期：Sun, 20 Dec 2026 14:09:17 GMT
-- URL：https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida
+### 6. Watch: Tomasz Schafernaker presents his last forecast for BBC
+- 摘要：Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British b
+- 信源：BBC（二级）
+- 日期：Sun, 20 Dec 2026 23:52:22 GMT
+- URL：https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss
 
-### 7. At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño
-- 摘要：Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communitiesRescuers are searching for
-- 信源：Guardian（二级）
-- 日期：Sat, 19 Dec 2026 18:33:08 GMT
-- URL：https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino
+### 7. Snow is on the way - but will it last until Christmas?
+- 摘要：Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself
+- 信源：BBC（二级）
+- 日期：Sun, 20 Dec 2026 13:34:53 GMT
+- URL：https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss
 
-### 8. Rio beaches’ zero-tolerance operation ’targeting Black and poor people’
-- 摘要：Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movementThe grainy footage shows a young white Bra
-- 信源：Guardian（二级）
-- 日期：Sat, 19 Dec 2026 11:00:36 GMT
-- URL：https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people
+### 8. Briefings against King over Lords plan must stop, says No 10
+- 摘要：The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
+- 信源：BBC（二级）
+- 日期：Sun, 20 Dec 2026 19:08:49 GMT
+- URL：https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss
 
-### 9. Landslide kills 21 in Peru as El Niño causes havoc in Latin America
-- 摘要：Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru whi
-- 信源：Guardian（二级）
-- 日期：Sat, 19 Dec 2026 06:49:56 GMT
-- URL：https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america
+### 9. Man Utd bottom of the table at Christmas - what does history tell us?
+- 摘要：Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
+- 信源：BBC（二级）
+- 日期：Sun, 20 Dec 2026 18:53:52 GMT
+- URL：https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss
 
-### 10. Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84
-- 摘要：Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year careerGeneviève Bujold, the Québécois ac
-- 信源：Guardian（二级）
-- 日期：Fri, 18 Dec 2026 20:48:02 GMT
-- URL：https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead
+### 10. 'Get yourself up here!': Vance calls out heckler after being booed during speech
+- 摘要：The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.
+- 信源：BBC（二级）
+- 日期：Sun, 20 Dec 2026 15:29:13 GMT
+- URL：https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss
 
-### 11. Trump tells South Korean president US troops will be pulled unless trade deficit reduced
-- 摘要：In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’Donald 
-- 信源：Guardian（二级）
-- 日期：Sat, 19 Dec 2026 01:17:07 GMT
-- URL：https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
+### 11. Safety warning issued two years before Glasgow carnival ride accident
+- 摘要：A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.
+- 信源：BBC（二级）
+- 日期：Sun, 20 Dec 2026 15:38:02 GMT
+- URL：https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss
 
-### 12. First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment
-- 摘要：Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leaderEarly sc
-- 信源：Guardian（二级）
-- 日期：Fri, 18 Dec 2026 19:13:43 GMT
-- URL：https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment
+### 12. 'Dunesday' helps smash US box office record with $465m weekend
+- 摘要：Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's p
+- 信源：BBC（二级）
+- 日期：Sun, 20 Dec 2026 20:05:13 GMT
+- URL：https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss
 
-### 13. Guardian publishes US government records on RFK Jr’s trip to Samoa
-- 摘要：Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiryRFK Jr said a tragedy in Samoa creat
-- 信源：Guardian（二级）
-- 日期：Fri, 18 Dec 2026 17:58:54 GMT
-- URL：https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip
+### 13. How much damage can a Christmas break actually do to your diet and fitness?
+- 摘要：Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
+- 信源：BBC（二级）
+- 日期：Mon, 21 Dec 2026 00:36:12 GMT
+- URL：https://www.bbc.co.uk/news/articles/cr1ew4y994ylo?at_medium=RSS&at_campaign=rss
 
-### 14. Record rainfall in Florida and snowfall in China after earthquake cause chaos
-- 摘要：Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced peopleA big storm system swept across the easte
-- 信源：Guardian（二级）
-- 日期：Fri, 18 Dec 2026 11:17:06 GMT
-- URL：https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake
+### 14. The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'
+- 摘要：Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.
+- 信源：BBC（二级）
+- 日期：Mon, 21 Dec 2026 04:01:59 GMT
+- URL：https://www.bbc.co.uk/news/articles/c699904zmj8vo?at_medium=RSS&at_campaign=rss
 
-### 15. RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it
-- 摘要：Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story 
-- 信源：Guardian（二级）
-- 日期：Fri, 18 Dec 2026 11:00:06 GMT
-- URL：https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles
+### 15. Stanford student charged with rape is back in class - many on campus want to know why
+- 摘要：It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.
+- 信源：BBC（二级）
+- 日期：Mon, 21 Dec 2026 02:48:47 GMT
+- URL：https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss
 
 
 ## 政策与监管（20条）
 
-### 1. Trump administration pays out milestone $100 billion in tariff refunds - ABC News - Breaking News, Latest News and Videos
-- 摘要：Trump administration pays out milestone $100 billion in tariff refunds&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos
+### 1. When a tariff is not a tariff: How refund expectations muted the 2025 US tariff shock - CEPR
+- 摘要：When a tariff is not a tariff: How refund expectations muted the 2025 US tariff shock&nbsp;&nbsp;CEPR
 - 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 09:17:40 GMT
-- URL：https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5
+- 日期：Mon, 21 Dec 2026 00:33:46 GMT
+- URL：https://news.google.com/rss/articles/CBMipwFBVV95cUxOUW1JdWcyNkVidHFrUy1NQjdQazd5dlpmUUJEazJVaWhzcUdhSzhNd25Na1EzZU4wVkxOdkhRODd5WW0wNERHbi1icE9OdkJ0d3l5WTluOEpHUV9iLWh4MWdEVTBDaHR2dWlORHVJMzJUdkhxd2puTU9iSVBXdGJreEV4R2pxVjVIY29Xc2dnXzVuTWxjMVZIT0pHcVhFMl93bHdzSGF1MA?oc=5
 
-### 2. E-bike accidents are up. Officials want regulation and education - CT Mirror
-- 摘要：E-bike accidents are up. Officials want regulation and education&nbsp;&nbsp;CT Mirror
+### 2. Interim Measures Boost in Brazilian Antitrust (2022–2025) and Comparative Perspectives From Worldwide Jurisdictions - PYMNTS.com
+- 摘要：Interim Measures Boost in Brazilian Antitrust (2022–2025) and Comparative Perspectives From Worldwide Jurisdictions&nbsp;&nbsp;PYMNTS.com
 - 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 10:00:00 GMT
-- URL：https://news.google.com/rss/articles/CBMinAFBVV95cUxPWXJaN3BIOGFZR3lpZ01kQlhpc3dhZWFGSDVsSlh2NkNUR05adjNrZkJOTU9RNG1XbnBVVzBER1JOaGxub204anltQVNWQmdyM2daUXktVU43RDVRZU1LZVJMSGY1VFhoMUlxQUVLMFA2WkZXcUlRZUNXYkFfSHBmbTZob3VCeVhOb2FlbGljLUREeVdTSTZOY2VCVmE?oc=5
+- 日期：Mon, 21 Dec 2026 03:35:15 GMT
+- URL：https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLWluZV9QR3VoSGhCdXBBRVloZ2RxQmVMcWp5UG9VTjBIc0xvLW9xUS1PN3lteTNhdHZLOUJSRkJNd1ZEalJSd3o5Q0kzY0tMRmE4SFEtN0Jkbk1KcmVBNC1RdG9TbmtMWXRwanp3SGNyN1dUWXpHd2FlSmxCSUxzZWgxOHhEenROSXpPWXVGNzBxZU43UDVCMEV4dm5tNnIyYWc4V0dYZzlCQXJDNjh2UzV6bWRQZ2w2NzdoalFjOV90aEE1VkdTc3E5a05XRWFvdmtqSmNvTk1IcV82cXh5QQ?oc=5
 
-### 3. TARIFF-PROOFING THE SUPPLY CHAIN | Los Angeles Times - newspaper - Magzter
-- 摘要：TARIFF-PROOFING THE SUPPLY CHAIN | Los Angeles Times - newspaper&nbsp;&nbsp;Magzter
+### 3. Judge rules that Sony doesn’t owe customers tariff refunds, siding with PlayStation - Game File | Stephen Totilo
+- 摘要：Judge rules that Sony doesn’t owe customers tariff refunds, siding with PlayStation&nbsp;&nbsp;Game File | Stephen Totilo
 - 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 12:08:29 GMT
-- URL：https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWVHVUhxdWxWN1J4NGZnMFB5RUJBelpBeHhwV3ZCb0dFMnZpdTlNMlZVWE1VSktLb0VUeVc1RWhvcjI0NGRmVGtIMW1EQk9IcXo5cHRNUGtPNzhwekI3cnhBNjNLX2JRNjVDdEx4TTVtSWhYeEJtN3ZHRDlMa0pyUVVpREZtUDRoeDZIVThmb0lBQ3dCU0E?oc=5
+- 日期：Sun, 20 Dec 2026 22:54:28 GMT
+- URL：https://news.google.com/rss/articles/CBMie0FVX3lxTE56anFxRXdjMTlSc3BXMmdCeGdmVEFPTzBJMUExZnZwRVBSQ3FOZ3FISmpNVjIyYVExLWF1bWdFamJzejhUYXE2WlFRY1BWY3lHZjVVYUJ6Z2YtNks5cWVvRVhDeFZNNVQzVG9GT2hWeTAtT2dTYi1jbUFxWQ?oc=5
 
-### 4. Costco is slashing prices on these popular items thanks to a massive tariff windfall - New York Post
-- 摘要：Costco is slashing prices on these popular items thanks to a massive tariff windfall&nbsp;&nbsp;New York Post
+### 4. County farmers face rising costs, tariff disruptions but only 1% decline - 10News.com
+- 摘要：County farmers face rising costs, tariff disruptions but only 1% decline&nbsp;&nbsp;10News.com
 - 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 15:55:00 GMT
-- URL：https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDdJdlJjazNudUlXWmtJY2tkVVRpUTFKVk92anNMemVlOUpjQmdBd050YWdoNWszS1JTV2R2OUpiTmtxTWJhTmtqZEFWdWFycGlWazdWLU9vOXRueFZrZTRFR0hoWWVoNFhQNng5d1FrTC13d0g5SV9SeEd2NUN3VzRDYmI0Y2I3N3JqdEpmbXhyWkhjbWRMandOSmdXR1lrSmNBTGZJT3BoTy1WM3hn?oc=5
+- 日期：Mon, 21 Dec 2026 00:32:59 GMT
+- URL：https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEJLWGhKdUZmaTE4YWtSSWVOUzJKN0l0Y2l1X2FzWUJDbWZBc081dzZpc1E2R3BfV295S2dvM0tybUp0TmJLb0pxb3Njd1dkMTYtMUtvVEFXNHdOREdVT2x0Um9UTC1BeHdfLW52VFVJMUlGbFU3M3lfcGNudzRsTExwVGhsX3hETExQVDF1RVloUlFrM3BtaHdLTmRNTk1XZ1RHcC01MUdUOU01clE?oc=5
 
-### 5. This Week in Regulation for Broadcasters: December 11, 2026 to December 18, 2026 - Broadcast Law Blog
-- 摘要：This Week in Regulation for Broadcasters: December 11, 2026 to December 18, 2026&nbsp;&nbsp;Broadcast Law Blog
-- 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 09:31:06 GMT
-- URL：https://news.google.com/rss/articles/CBMixwFBVV95cUxOTS1OMkloa1dCNkpUbE1RYkxOUFN2WGJMMlVBXy0xRnVNLTVxTENjcTB4cFplWGlqZDVUWEZ0SFk1VkhrTFZxc3RKVHo1RkxlYWNuclVMTmRlWWdsYVVKRXdDd3RoYmJlcmF1TnB0S2stcjFMdDRCbW9VWkYwR3F1eXNFazJZaHMzUnJpWmJDWnhReEdrSUZ6MERJcWNla2l4bkhlUjhRYVlyeldQMXB4dVFoUUVQMGM1SEtSeVNZeTltVGpYa3BN?oc=5
-
-### 6. Tariff headache - Northwest Arkansas Democrat-Gazette
-- 摘要：Tariff headache&nbsp;&nbsp;Northwest Arkansas Democrat-Gazette
-- 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 07:49:00 GMT
-- URL：https://news.google.com/rss/articles/CBMia0FVX3lxTFA1alp1M1pIak1Qd1dfbDhKRVJQa3ItalBJS0FETkFCV0Y5RnBSN0lVa1NVdXUxdTVsRjNnZWFJOE15NEpuVmZSMXVvNUlNTmNtMWpYZ01fWTVfV1dIZFFIbUtlUlJIX19rcTlZ?oc=5
-
-### 7. US agrees to extend Trump tariff refunds for smaller importers - Reuters
+### 5. US agrees to extend Trump tariff refunds for smaller importers - Reuters
 - 摘要：US agrees to extend Trump tariff refunds for smaller importers&nbsp;&nbsp;Reuters
 - 信源：Google News（二级）
 - 日期：Fri, 18 Dec 2026 23:15:03 GMT
 - URL：https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5
 
-### 8. Why Horizon Air Keeps Taking Embraer E175s Despite Tariff Threats: Pilot Contracts Leave It No Other New Regional Jet - Simple Flying
-- 摘要：Why Horizon Air Keeps Taking Embraer E175s Despite Tariff Threats: Pilot Contracts Leave It No Other New Regional Jet&nbsp;&nbsp;Simple Flying
+### 6. Legal eagles forecast 5 ‘likely’ developments in healthcare AI regulation, legislation in 2027 - Health Exec
+- 摘要：Legal eagles forecast 5 ‘likely’ developments in healthcare AI regulation, legislation in 2027&nbsp;&nbsp;Health Exec
 - 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 16:00:17 GMT
-- URL：https://news.google.com/rss/articles/CBMixgFBVV95cUxOWVpJMGJtZ25BeXgxSWQwQzJRenh1ZlIwLUxPbkw4el9sd2VRd1djYVZERHFERmwwQngzTURhOUFobU1hc2d6SGhPa1BxQ3lxSjNQXzlqMnRkZXBoZFBZMk9ibWVaSVpOM2lOWVVmc1lYUjNMZXhkeTJJd2ItZlE5bEJ1WS1ITm95MVFZQW5EV3BmNm9iRld3aHM5cUpRVnE1TE1mUlhXbmpEcEo4S2RIcnQtaVZubkhsTi1GUGxPT29Sa2FYMmc?oc=5
+- 日期：Sun, 20 Dec 2026 23:07:04 GMT
+- URL：https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWJuN05GNVhCWjh4TmNPMWZaQnJqTnZseS14UlBTdFNyN1ktbU5hdDlUNGstU1lvSnlMdDVoRHlHYmludXhmUU1FRVBjVjc1cHkzd3RVaGp1YW1ScWs2SE50a1lMWmZoT1c5SmtnTUh3c1MtUmJsSm0yVURlQlY5c3Naa3JvS3J4ZzRGX3RaVFA0ZDJoWlRkaEViSXdaaW9hakxleHFUODY?oc=5
 
-### 9. 'Tis the Season for IEEPA Tariff Refunds - Reason Magazine
-- 摘要：'Tis the Season for IEEPA Tariff Refunds&nbsp;&nbsp;Reason Magazine
+### 7. NCAA Is One Signature Away From Antitrust Protection as Senate Sends College Sports Bill to Trump - Complex
+- 摘要：NCAA Is One Signature Away From Antitrust Protection as Senate Sends College Sports Bill to Trump&nbsp;&nbsp;Complex
 - 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 19:51:34 GMT
-- URL：https://news.google.com/rss/articles/CBMigwFBVV95cUxOT3prZUt1REhJNk1XdW1WMFlHQzFaRnEyNUVhQy1UVFpKRWlQdkl4ZEcwRnBnWTRFbHRwcnZsTHFBeS1IVktpSGdjUHV1b05JWWdZZklDUU5XQmthdWI1LXFSb1ZwWHF5bUl0SzQ3UjYxOU5pTWY1X0M5ODNzSjBvbVRnSQ?oc=5
+- 日期：Sun, 20 Dec 2026 22:29:51 GMT
+- URL：https://news.google.com/rss/articles/CBMimAFBVV95cUxNREV2YkhPVHExb0NaODlBSFZNY3hRdW9ZSWxrWTl4bEw2MnFGVUIxQjNfb3hxdFpOM05KSE5fMUxycXNXV2Z5ZzJyMXM1V3FSaXNKM1hDWlBpMkpoNzZwajRhNS0xcnBVQjk0bGJ3aHE5eUFWQnBoUG9IRHdQN1BLMjNHZy1Ja2VWa1dpUkNZQ1dOdExkTktEcQ?oc=5
 
-### 10. Be Aware of Fishing Regulation Changes for 2027 - KNEB-FM The Brand - Rural Radio Network
-- 摘要：Be Aware of Fishing Regulation Changes for 2027 - KNEB-FM The Brand&nbsp;&nbsp;Rural Radio Network
+### 8. Trump set to impose sweeping tariffs on 60 trade partners - ABC News - Breaking News, Latest News and Videos
+- 摘要：Trump set to impose sweeping tariffs on 60 trade partners&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos
 - 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 13:02:51 GMT
-- URL：https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2dOLWRnYkRHMzk5eGcxZHREOEhnRUpFT0ItRnlKMGw1WWJJcGZQYUkzb3BId1c0Q082eEk3dVg5SlBKNmpTMWg3SVlkR3dHZ2xWLWhOeF9Ubk11eHM1QmhGWXladzFpaGdpb0NmNkFuaWY2T3dpUmhXSElNRnZSMHVWOW1ibmJRNFlQTw?oc=5
+- 日期：Sun, 20 Dec 2026 10:09:36 GMT
+- URL：https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5
 
-### 11. The US mid-term election and Trump's "excess capacity" tariff scam - Peterson Institute for International Economics
+### 9. E-bike accidents are up. Officials want regulation and education - CT Mirror
+- 摘要：E-bike accidents are up. Officials want regulation and education&nbsp;&nbsp;CT Mirror
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 10:00:00 GMT
+- URL：https://news.google.com/rss/articles/CBMinAFBVV95cUxPWXJaN3BIOGFZR3lpZ01kQlhpc3dhZWFGSDVsSlh2NkNUR05adjNrZkJOTU9RNG1XbnBVVzBER1JOaGxub204anltQVNWQmdyM2daUXktVU43RDVRZU1LZVJMSGY1VFhoMUlxQUVLMFA2WkZXcUlRZUNXYkFfSHBmbTZob3VCeVhOb2FlbGljLUREeVdTSTZOY2VCVmE?oc=5
+
+### 10. This Week in Regulation for Broadcasters: December 11, 2026 to December 18, 2026 - Broadcast Law Blog
+- 摘要：This Week in Regulation for Broadcasters: December 11, 2026 to December 18, 2026&nbsp;&nbsp;Broadcast Law Blog
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 09:31:06 GMT
+- URL：https://news.google.com/rss/articles/CBMixwFBVV95cUxOTS1OMkloa1dCNkpUbE1RYkxOUFN2WGJMMlVBXy0xRnVNLTVxTENjcTB4cFplWGlqZDVUWEZ0SFk1VkhrTFZxc3RKVHo1RkxlYWNuclVMTmRlWWdsYVVKRXdDd3RoYmJlcmF1TnB0S2stcjFMdDRCbW9VWkYwR3F1eXNFazJZaHMzUnJpWmJDWnhReEdrSUZ6MERJcWNla2l4bkhlUjhRYVlyeldQMXB4dVFoUUVQMGM1SEtSeVNZeTltVGpYa3BN?oc=5
+
+### 11. TARIFF-PROOFING THE SUPPLY CHAIN | Los Angeles Times - newspaper - Magzter
+- 摘要：TARIFF-PROOFING THE SUPPLY CHAIN | Los Angeles Times - newspaper&nbsp;&nbsp;Magzter
+- 信源：Google News（二级）
+- 日期：Sun, 20 Dec 2026 12:08:29 GMT
+- URL：https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWVHVUhxdWxWN1J4NGZnMFB5RUJBelpBeHhwV3ZCb0dFMnZpdTlNMlZVWE1VSktLb0VUeVc1RWhvcjI0NGRmVGtIMW1EQk9IcXo5cHRNUGtPNzhwekI3cnhBNjNLX2JRNjVDdEx4TTVtSWhYeEJtN3ZHRDlMa0pyUVVpREZtUDRoeDZIVThmb0lBQ3dCU0E?oc=5
+
+### 12. The US mid-term election and Trump's "excess capacity" tariff scam - Peterson Institute for International Economics
 - 摘要：The US mid-term election and Trump's "excess capacity" tariff scam&nbsp;&nbsp;Peterson Institute for International Economics
 - 信源：Google News（二级）
 - 日期：Fri, 18 Dec 2026 14:00:00 GMT
 - URL：https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5
 
-### 12. Japan’s tariff-free steel quota for EU to rise nearly 12% - The Japan Times
-- 摘要：Japan’s tariff-free steel quota for EU to rise nearly 12%&nbsp;&nbsp;The Japan Times
+### 13. Cettire Confirms More Than A$3 Million Of IEEPA Tariff Refunds Received - TradingView
+- 摘要：Cettire Confirms More Than A$3 Million Of IEEPA Tariff Refunds Received&nbsp;&nbsp;TradingView
 - 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 03:41:00 GMT
-- URL：https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUlwYTdLOEEyTXkzbkFrWVQ3LXlIUmZzeHB2UUdRR3lwYWlGcm5oWkJfbmtBOHhzeV9MclVSWVVETGNyT2ZTY3pZVGNlS0tTRmt1bDRFRDE1c2Y2MWtzNnhoZjBYVGczdHpqc3FZX285Y3dEQWNYZzZFRHBDSVpnczRVcEVyVzBhbF9mMlQzYw?oc=5
+- 日期：Mon, 21 Dec 2026 01:11:00 GMT
+- URL：https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNC1GX0hFWXVlTUpLSHhrY2oxeVc2dGtnazdqN2todzR4VnEzWDFremd0M2kzMVVJR3djVmZqRnN1WFRMR2FYTTZqTThIUTRiN2VPYU82bTlWMVRRTU9LZy1mZ1VuYnZvVVBRaGpEcUEyNG81c2VTRTk2ZWZwWVdjNlBUaklTTnRoZ3dDV243Zk1aLXZMd1pkS25taERhejZqNUhYVWZiN3JqLWk2OFdudko1cjNSSUNLQlJxRDRhX1UzaVQ2Tk5YSTBEMEtBV2NSM2FBZS1SWm8?oc=5
 
-### 13. Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears - Bloomberg
-- 摘要：Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears&nbsp;&nbsp;Bloomberg
+### 14. Costco is slashing prices on these popular items thanks to a massive tariff windfall - New York Post
+- 摘要：Costco is slashing prices on these popular items thanks to a massive tariff windfall&nbsp;&nbsp;New York Post
 - 信源：Google News（二级）
-- 日期：Sat, 19 Dec 2026 17:00:14 GMT
-- URL：https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5
+- 日期：Sun, 20 Dec 2026 15:55:00 GMT
+- URL：https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDdJdlJjazNudUlXWmtJY2tkVVRpUTFKVk92anNMemVlOUpjQmdBd050YWdoNWszS1JTV2R2OUpiTmtxTWJhTmtqZEFWdWFycGlWazdWLU9vOXRueFZrZTRFR0hoWWVoNFhQNng5d1FrTC13d0g5SV9SeEd2NUN3VzRDYmI0Y2I3N3JqdEpmbXhyWkhjbWRMandOSmdXR1lrSmNBTGZJT3BoTy1WM3hn?oc=5
 
-### 14. Tariff Relief For India, Sensitive Sectors Protected: Mark Linscott, Ex-USTR - StratNews Global
-- 摘要：Tariff Relief For India, Sensitive Sectors Protected: Mark Linscott, Ex-USTR&nbsp;&nbsp;StratNews Global
+### 15. Japan App Store Regulation Report - App Developer Magazine
+- 摘要：Japan App Store Regulation Report&nbsp;&nbsp;App Developer Magazine
 - 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 15:44:25 GMT
-- URL：https://news.google.com/rss/articles/CBMitwFBVV95cUxPelRxZG5QdnAydUlCOHFJa3NUSXFHblpXV1Fac2R0MHdJdEpFR3NPV2JnT0FDbkVobnlVVTFfVGhjTVhnOHhPWDRPc3VPRFdNYk53QUxYSTlSMVBEanp5dDdHY2E3ZEZneHFMcTNDdkVBZWtYRElLc241VGpEMkViY09PWkJDWW10cXZGelhTNzc2eWZwMU9wWDhteF9Oa1dxcE1MRlhaTXdwZXdHakV0VDJTMXZLSHM?oc=5
-
-### 15. Video: Richmond's Derin Saran discusses his play at the end of regulation against William & Mary - Richmond Times-Dispatch
-- 摘要：Video: Richmond's Derin Saran discusses his play at the end of regulation against William & Mary&nbsp;&nbsp;Richmond Times-Dispatch
-- 信源：Google News（二级）
-- 日期：Sun, 20 Dec 2026 15:58:00 GMT
-- URL：https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmFuTWtnT05OWFd1cng0NzhxbzgyZTA1Z0lGN2hHY3ZnMlAxYXctS0NXZ1BEcHVqUFlOV3F4Y1FvdV9jRjg3Mmhvd3JCN2VLOXlNRi1nQ0xiaVJ3UE9Qdi1ZajZlTDFTRXlZNGhGSGxkUWotTGRBY2hUSEh4TFNpU0ttTFlIN3N0T3pMZzl1ZU9PX2QzNWVVV19MNVBYTEVvdlJyQzJ1WDA1WUlfV2E5MW1WWm5Tdw?oc=5
+- 日期：Sun, 20 Dec 2026 22:00:07 GMT
+- URL：https://news.google.com/rss/articles/CBMidkFVX3lxTE5RQ0tiNDEtUkpQOEg4XzRrX3JFUmdXZVNOYWFCRTBfRk55bGFRWjFrWWpUSi1DRlRKSGRhQmo1MWdPcHdtVnFQVWoxZi01ZC1rTUNRM2tWWmRaM0lfRGY5ckIzTlpYX25SQ250VDRfZ2RMbE5GNlE?oc=5
 
 
 ## 信源采集日志
 
 | # | 信源 | 级别 | 方向 | fetch方式 | 抓取条目 | 采集时间 |
 |---|------|------|------|----------|----------|----------|
-| 1 | The Verge | 二级 | 科技与AI | RSS自动 | 10条 | 2026-12-21 00:52 |
-| 2 | MIT Tech Review | 二级 | 科技与AI | RSS自动 | 10条 | 2026-12-21 00:52 |
-| 3 | CNBC | 二级 | 金融市场 | RSS自动 | 20条 | 2026-12-21 00:52 |
-| 4 | Google News | 二级 | 中国出海 | RSS自动 | 20条 | 2026-12-21 00:52 |
-| 5 | Al Jazeera | 二级 | 地缘政治 | RSS自动 | 20条 | 2026-12-21 00:52 |
-| 6 | CNET | 二级 | 消费与数码 | RSS自动 | 20条 | 2026-12-21 00:52 |
-| 7 | Guardian | 二级 | 民生与社会 | RSS自动 | 20条 | 2026-12-21 00:52 |
-| 8 | Google News | 二级 | 政策与监管 | RSS自动 | 20条 | 2026-12-21 00:52 |
+| 1 | TechCrunch | 二级 | 科技与AI | RSS自动 | 20条 | 2026-12-21 12:41 |
+| 2 | WIRED | 二级 | 科技与AI | RSS自动 | 20条 | 2026-12-21 12:41 |
+| 3 | CNBC | 二级 | 金融市场 | RSS自动 | 20条 | 2026-12-21 12:41 |
+| 4 | Google News | 二级 | 中国出海 | RSS自动 | 20条 | 2026-12-21 12:41 |
+| 5 | Google News | 二级 | 地缘政治 | RSS自动 | 20条 | 2026-12-21 12:41 |
+| 6 | Engadget | 二级 | 消费与数码 | RSS自动 | 20条 | 2026-12-21 12:41 |
+| 7 | BBC | 二级 | 民生与社会 | RSS自动 | 20条 | 2026-12-21 12:41 |
+| 8 | Google News | 二级 | 政策与监管 | RSS自动 | 20条 | 2026-12-21 12:41 |

@@ -669,3 +669,677 @@
 | 6 | Engadget | 二级 | 消费与数码 | RSS自动 | 20条 | 2026-12-31 13:34 |
 | 7 | BBC | 二级 | 民生与社会 | RSS自动 | 20条 | 2026-12-31 13:34 |
 | 8 | Google News | 二级 | 政策与监管 | RSS自动 | 20条 | 2026-12-31 13:34 |
+
+---
+
+# 信源缓存（云端自动采集 · 2027-01-01 03:32）
+
+> 采集方式：GitHub Actions云端自动执行（电脑无需开机）
+> 采集时段：evening
+> 有效期：7天
+> 总条目：140条
+
+
+## 科技与AI（20条）
+
+### 1. What made California storms bad enough to postpone the Rose Parade
+- 摘要：California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS
+- 信源：The Verge（二级）
+- 日期：2026-12-31T14:24:54-05:00
+- URL：https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year
+
+### 2. 2026: a year in art on The Verge
+- 摘要：2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-up
+- 信源：The Verge（二级）
+- 日期：2026-12-31T08:00:00-05:00
+- URL：https://www.theverge.com/tech/1063368/art-2026-best
+
+### 3. 2026’s biggest power play
+- 摘要：At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City
+- 信源：The Verge（二级）
+- 日期：2026-12-31T07:00:00-05:00
+- URL：https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+
+### 4. Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas
+- 摘要：At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's f
+- 信源：The Verge（二级）
+- 日期：2026-12-31T07:00:00-05:00
+- URL：https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas
+
+### 5. The EPA won’t pull the plug on its online archive just yet
+- 摘要：After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going
+- 信源：The Verge（二级）
+- 日期：2026-12-30T17:59:07-05:00
+- URL：https://www.theverge.com/policy/1063798/epa-web-archive-delay
+
+### 6. Trump signs ban on prediction market gambling involving war and death
+- 摘要：On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Tradin
+- 信源：The Verge（二级）
+- 日期：2026-12-30T13:25:25-05:00
+- URL：https://www.theverge.com/news/1063637/death-bets-prediction-market-law
+
+### 7. Snapchat will add a 90-minute time limit for teens as part of child safety settlement
+- 摘要：Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of
+- 信源：The Verge（二级）
+- 日期：2026-12-30T10:23:46-05:00
+- URL：https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
+
+### 8. Google’s Gemini AI code breach is being investigated by the FBI
+- 摘要：The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Cit
+- 信源：The Verge（二级）
+- 日期：2026-12-30T09:28:47-05:00
+- URL：https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+
+### 9. SwitchBot’s new AI Art Frame made me rethink color E Ink
+- 摘要：Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appe
+- 信源：The Verge（二级）
+- 日期：2026-12-30T09:00:00-05:00
+- URL：https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on
+
+### 10. Nvidia funded an explosion of AI companies — now it might leave them hanging
+- 摘要：Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. T
+- 信源：The Verge（二级）
+- 日期：2026-12-30T08:00:00-05:00
+- URL：https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
+
+### 11. How Copenhagen charts a path forward for clean shipping
+- 摘要：Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But internation
+- 信源：MIT Tech Review（二级）
+- 日期：Thu, 31 Dec 2026 10:00:00 +0000
+- URL：https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/
+
+### 12. Job titles of the future: Neural implant trainer
+- 摘要：One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech wa
+- 信源：MIT Tech Review（二级）
+- 日期：Wed, 30 Dec 2026 10:00:00 +0000
+- URL：https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/
+
+### 13. Here are the climate highs and lows of 2026
+- 摘要：Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of techno
+- 信源：MIT Tech Review（二级）
+- 日期：Wed, 30 Dec 2026 10:00:00 +0000
+- URL：https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/
+
+### 14. Roundtables: Unveiling the 10 Breakthrough Technologies of 2027
+- 摘要：Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greate
+- 信源：MIT Tech Review（二级）
+- 日期：Wed, 30 Dec 2026 10:00:00 +0000
+- URL：https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/
+
+### 15. How will we know when we’ve found life beyond Earth?
+- 摘要：MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming 
+- 信源：MIT Tech Review（二级）
+- 日期：Tue, 29 Dec 2026 10:00:00 +0000
+- URL：https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/
+
+
+## 金融市场（20条）
+
+### 1. China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says
+- 摘要：China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pen
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 17:03:21 GMT
+- URL：https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html
+
+### 2. Copper prices jump the most since July 2025 after Trump’s 15% tariff
+- 摘要：Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 19:21:31 GMT
+- URL：https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html
+
+### 3. Energy investing outlook for 2027: Four themes to watch
+- 摘要：Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median 
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 17:02:05 GMT
+- URL：https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html
+
+### 4. New Medicaid work requirements are about to go into effect. Many states are not ready
+- 摘要：New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at ris
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 16:20:58 GMT
+- URL：https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html
+
+### 5. Hassett says cyber risks have dropped even as NSA urges faster security upgrades
+- 摘要：Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 17:37:44 GMT
+- URL：https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html
+
+### 6. This tiny Asian country is set to be the first to fly tourists in air taxis
+- 摘要：Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.
+- 信源：CNBC（二级）
+- 日期：Wed, 30 Dec 2026 23:13:14 GMT
+- URL：https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html
+
+### 7. Your boss can put $5,400 toward your student loans in 2027. Here's what to know
+- 摘要：Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 15:23:57 GMT
+- URL：https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html
+
+### 8. 2027 housing market forecast: Mortgage rates, home prices and the AI wild card
+- 摘要：Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real e
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 18:06:35 GMT
+- URL：https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html
+
+### 9. Nike: Just buy it — for less, says Mike Khouw
+- 摘要：Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 13:28:05 GMT
+- URL：https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html
+
+### 10. Google says the Gemini hack was material. It hasn’t said why
+- 摘要：In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.
+- 信源：CNBC（二级）
+- 日期：Wed, 30 Dec 2026 18:24:15 GMT
+- URL：https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html
+
+### 11. Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs
+- 摘要：Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to t
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 06:00:01 GMT
+- URL：https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html
+
+### 12. Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show
+- 摘要：The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.
+- 信源：CNBC（二级）
+- 日期：Wed, 30 Dec 2026 19:43:41 GMT
+- URL：https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html
+
+### 13. Our top and bottom 3 stocks this year — and what the laggards need to get back on track
+- 摘要：Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 19:29:07 GMT
+- URL：https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html
+
+### 14. Restaurant bankruptcies hit record high in 2026
+- 摘要：Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.
+- 信源：CNBC（二级）
+- 日期：Wed, 30 Dec 2026 17:39:28 GMT
+- URL：https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html
+
+### 15. Bombshell court ruling takes down one of crypto’s hottest trades
+- 摘要：A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge pro
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 12:27:24 GMT
+- URL：https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html
+
+
+## 中国出海（20条）
+
+### 1. China Publishes Spy Rules Classing Foreign-Controlled Firms as Overseas Organizations - Tech Times
+- 摘要：China Publishes Spy Rules Classing Foreign-Controlled Firms as Overseas Organizations&nbsp;&nbsp;Tech Times
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 15:02:17 GMT
+- URL：https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdmNOWkJFUTJYTV9kcmNycGdwRGtHcG5NSGd0QkZuOVlqamp2Z3VseDNDVWc1QjdkektOREFIRWQ5amNza0VvZ0tmbzR1QUFLbUYtVEN6Nm1ZTWNPZW0zTGd0SVZIZm1UWk1nOFpFT0NJd1JvVzBMTElXVks1UXluLVF5aHc3NGV1dWpCby1lb3BrR0sta0J5RmtaNUdyTFByUWNONHFESmsybGdUS1BwVHJnZ1NNZnh2bnlGX0dqRlJ3U3NoRGt3MWEwdVlYZ1lWLVVj?oc=5
+
+### 2. Beyond Vehicle Exports: How Much Chinese Automotive Technology Is Flowing Overseas? - Gasgoo
+- 摘要：Beyond Vehicle Exports: How Much Chinese Automotive Technology Is Flowing Overseas?&nbsp;&nbsp;Gasgoo
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 13:30:03 GMT
+- URL：https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaERFZzYtNVhUbVJHMWR0OG9XRDR5RUFmMGRrZmhCUUFBbEJkTE53c1FkMTh0M2gyVnViSWdBVFVSSk9hV3lyYWVQdkNFZXktQkdHQUZQdFJ0TzlONGtJZW5VM3FROWxUeDJLWDg2aW9ENGdfcFNXbHFFVVFqTXhRM1ZXZ1VkUHBTcGhHUDE5LUthdlp1Tm1WYU13emViWWxZblY2UXhQNWJVRUJaZzZYSDV2R2hodGhDNXozRWcwOXFkSHMxc1BSSGRmemhGZVFORmx0Mm1iVTdNRlE?oc=5
+
+### 3. Foreign firms stay in China as Chinese companies expand overseas - CGTN
+- 摘要：Foreign firms stay in China as Chinese companies expand overseas&nbsp;&nbsp;CGTN
+- 信源：Google News（二级）
+- 日期：Tue, 29 Dec 2026 09:45:56 GMT
+- URL：https://news.google.com/rss/articles/CBMivgFBVV95cUxQYWRfTGtXU2xINGg4eC1pVUc0dEtQVUtyMjgyNzdfLVJ4dTBIY21IMUVEUVg4dWdfM3BsOTZwam5wZHZTZ2htQk9tVkFBcm52N05zYzdOUGFhTTUyYWQ5Z3piM3pHYnhnd3pDbEg5VlRCSUItd2pRWjdOZDFHajJBcHZpNU45OWFwME1pQ2tpbjBYVnVMX2RLMXk4QVZQd1V1T1BQMlFpUDZVYkE2eDFnQjFaaXpaREF3YUJHNEhR?oc=5
+
+### 4. Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show - Yahoo Finance
+- 摘要：Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show&nbsp;&nbsp;Yahoo Finance
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 02:19:00 GMT
+- URL：https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlcxbnpIcThuSmZjb0k2bXFWRE1XVndaZHAwbmpxbmJFUWVEY2s0OFlKcFphalAwcERUTWk2ZF82M1h6M2YyRWljYThEekhXVFJ3b21EQ2NGYXU2WlduX0xycVNLMnNrSHQxYUZVd3hfYkpUdTZYVVlDQUFnYVNnU1JFeW1IQVp6LWoxR0IwYm9WTkVqaG91ZFgwVklqQ3NQd1JvX1AtcUtTdw?oc=5
+
+### 5. Ford doubles down on China as Trump bans Chinese cars in US until 2042 - https://internationalfinance.com/
+- 摘要：Ford doubles down on China as Trump bans Chinese cars in US until 2042&nbsp;&nbsp;https://internationalfinance.com/
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 10:10:54 GMT
+- URL：https://news.google.com/rss/articles/CBMiswFBVV95cUxNMll3YnJvYmh6RVpuaS0tNEFEcW9UZlI5LWlWWXVRbWVkSEV1S280TXVtS1ZYUlI0TzFJS0FhWVpwcURTQTh1dktueEkzVEp2cWJ2RXp0WXBtR1dNWElaLUlFZHY1WHh2TDlPRDRTQnRhemM5TXJ3aGVXd1cycmRqVG1TSDREbS11dG40cHRpbUtQUEZ0d1VBS3pMcGp1TmZGY2hnbmdFbWdnak1vQ0tZNkM0SQ?oc=5
+
+### 6. Xi Jinping Extends New Year Greetings to Nation and Overseas Chinese - China Labour Bulletin
+- 摘要：Xi Jinping Extends New Year Greetings to Nation and Overseas Chinese&nbsp;&nbsp;China Labour Bulletin
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 09:47:01 GMT
+- URL：https://news.google.com/rss/articles/CBMimwFBVV95cUxPeFR0X3JUQi13UWloRHNPRnJtQ0IxYVZzOTRMbDlvZWlmX0pBd2VMSlhacjluTUZqNzhpLWg4V3FEU21iMzNlNW5ZaFR3RzhiWjlBOFA4TWJFUkZXdkotTUFsSTFzaTYwcVZjekJHeVNBV193Ty15b1ZDSTlLX3ItWXRUaHp4QzBIQnRHM1dVVVU0T0c4TlpEZFd6Zw?oc=5
+
+### 7. China’s Chipmakers Remain Dependent on Foreign Equipment as New US Export Curbs Threaten Semiconductor Industry - Tekedia
+- 摘要：China’s Chipmakers Remain Dependent on Foreign Equipment as New US Export Curbs Threaten Semiconductor Industry&nbsp;&nbsp;Tekedia
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 11:46:04 GMT
+- URL：https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTV9zRDlScTc2eFlUbk9IbHQ0eDFmVm5idjBYNGlleE9rcHhIR0ZyQUZic2tSb2NrS1BaSG5GM29VZlFjWXRtaUdDZVV6dmVFWV90VDRiRHJQYTJ5bTJsd1ZwYXhvYV82a0hhTUNZMmRudDJyek1hMXNQUFlMZzY3NENJVC1zWlhGdUJiVFlwQmZybEdVQjBxNVFoWlBqLXhKWTdJc3FubENKS1Z0Z2M3cmFpZVhTaGJHSU9ZWTZ4aFg5aFltdFppX1M3NEN3RXZr?oc=5
+
+### 8. XPeng Overseas Sales Top 100,000 in a Year for First Time, Up 122% - eletric-vehicles.com
+- 摘要：XPeng Overseas Sales Top 100,000 in a Year for First Time, Up 122%&nbsp;&nbsp;eletric-vehicles.com
+- 信源：Google News（二级）
+- 日期：Tue, 29 Dec 2026 14:19:43 GMT
+- URL：https://news.google.com/rss/articles/CBMioAFBVV95cUxNc09jNl9WdlozVThpWHB3aVV5MDVvTFh3ZWl2dGVENnd2elVRS2JMaW9QMUlLMGhJS3d5VHFibWVDX28zRFRzNXFCNEdLRVVhVGpYNGtaOWJnQTl2T3RnTGFFa1lGXzVQTmk4VDBqTUpMeFRIRkhyNXJ5eFQyODYwZFlyUDdjQ0FGV240T0lZTmhhZl9UeURUeElsaTAzVFpl?oc=5
+
+### 9. Longxin Drying Details Sample Requirements for Overseas Spray Drying Trials - Kitsap Sun
+- 摘要：Longxin Drying Details Sample Requirements for Overseas Spray Drying Trials&nbsp;&nbsp;Kitsap Sun
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 10:35:02 GMT
+- URL：https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUWVrbXM1LXZLQ2dEWGVXN1NMb09mNkN0TjFVMnlEQmF1SE8tekxHSk5pMUdaNllhWkZnRzA0RzJFQ1BrbFI4U3VKNVpHWE1FdHFQQy1XNGxpdlBCRW5jTlY3OWwwLTdSLUUtX1pKQVhhbkVSa2pKSzk0Z1paNndlUG5BTWhuNEFoZUxVRXFfVzViZDd0RnRzQVFnM3FoQzVuMWtlVTZhaGtUNDExS1Q3eDJYNWJIUG5LdDc0a0FaOE1FSlVTMWROTQ?oc=5
+
+### 10. Leapmotor tops 1 million deliveries in 2026, targets 1.4 million next year - China Daily
+- 摘要：Leapmotor tops 1 million deliveries in 2026, targets 1.4 million next year&nbsp;&nbsp;China Daily
+- 信源：Google News（二级）
+- 日期：Tue, 29 Dec 2026 02:54:04 GMT
+- URL：https://news.google.com/rss/articles/CBMifkFVX3lxTFAtRDZnZ09lRHVGU0VvaVQxdV9LZ1BvalMyMEN4WE9WVXlRMFRsQ2FWbEd5RXo2ZHY5a294NDVkcXRfSTNCSnloaU5ZaXpOUnlLeXhOdmE5UzFWZnBvUm5ybVNqSHpoZ0RnUENxQ1F0c1M0bWdjdDcwYTRxY2NyZw?oc=5
+
+### 11. Xpeng overseas annual sales reached 100,000 units for the first time - CarNewsChina.com
+- 摘要：Xpeng overseas annual sales reached 100,000 units for the first time&nbsp;&nbsp;CarNewsChina.com
+- 信源：Google News（二级）
+- 日期：Wed, 30 Dec 2026 14:51:00 GMT
+- URL：https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXhuTFNPSDB2c2JQNjFVMFNwUGxmakVrMjgxVDJCcGtRbFN0S3kzQlVxWnZLcU9sUDNFOEl0dWFIZFZsdWFjb3ZITERPZFVkRFd0QXZtMnBReW9aejVOeGNQdzVBTWRGUFdnOWdib1dLYWYwdHRObGdUVjNMaURGZzdPUlFxa3Brdml6OHo5akkzQTdfYUF5X0VJUWlCbVRreHpwcDcwWQ?oc=5
+
+### 12. China Overseas Property Holdings Agrees to Sell 60% Stake for Approximately CN¥9.5 Million on 29 December 2026 - The Globe and Mail
+- 摘要：China Overseas Property Holdings Agrees to Sell 60% Stake for Approximately CN¥9.5 Million on 29 December 2026&nbsp;&nbsp;The Globe and Mail
+- 信源：Google News（二级）
+- 日期：Tue, 29 Dec 2026 08:00:00 GMT
+- URL：https://news.google.com/rss/articles/CBMiowJBVV95cUxNQUJTM1MzajlVV1lQUzZ6NDhMSGRHb3dWOTFtV2ZqSzE1RmY0TTJ2bmt6MVJOa1dZTjE5Wmo3aVRaMnVMUUlmejNnck1NcUowOHFqMjZ5djlZZk5iSHotMWhEZFI2RmhmNDdHc25mVEx3UmRJU3hYWm1vTl91ajNCZWhEV0FXTHllcmFGb0hKUF92dDllNEJoVEx1OUl1MmVXaHJEYVI4SEsxODlBdk1idjN4cFFZV2JFTE1vbkU3UFBWSklBMTRCdVpGY29nUml4VjJWSzVtNTZUN0tLYXBhZ2xqNVlfdFBaV0Z5NldrSjY1UDF6NEV2TUdrODNsVzVPa1dBOUNiR1Nxa0tzbkpQb19MNjJsRzdESEs5cjBSNTIyeEU?oc=5
+
+### 13. Before a crisis strikes: China’s Africa security dilemma - ThinkChina
+- 摘要：Before a crisis strikes: China’s Africa security dilemma&nbsp;&nbsp;ThinkChina
+- 信源：Google News（二级）
+- 日期：Wed, 30 Dec 2026 02:15:39 GMT
+- URL：https://news.google.com/rss/articles/CBMihwFBVV95cUxQUTFIcV9QdmVPQmpoWnd3LWpIcGVFeHdpNDRFNi1hX0lfcDBQWlF5a1JDY1Z0OG1YUlBleXNSU3lsMW51eUUxczFseXlSemU1YU94bGtSNWNpMWUxbU9qc1dyd05nZ1lENDFJS1hmQ2hseUpSbk51VDliWklOcHl1WVhfWFdBc0k?oc=5
+
+### 14. CFO Salon: Chinese medtech going global - chinadailyhk
+- 摘要：CFO Salon: Chinese medtech going global&nbsp;&nbsp;chinadailyhk
+- 信源：Google News（二级）
+- 日期：Tue, 29 Dec 2026 07:45:33 GMT
+- URL：https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzc3ZhbnNzaTdLMEtwWERvb2Ewd29lV0tQRUozQzFEUkFuNjB3UVUwZ2FPNTgzZk4xM2ZHRzYtRHRGS1JVbm1nRDNDcms2UTZvYmtsWXFOOVA?oc=5
+
+### 15. Dixon-HKC electronic display JV scrapped as China dilly-dallies on approvals - electronics.economictimes.indiatimes.com
+- 摘要：Dixon-HKC electronic display JV scrapped as China dilly-dallies on approvals&nbsp;&nbsp;electronics.economictimes.indiatimes.com
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 03:18:45 GMT
+- URL：https://news.google.com/rss/articles/CBMi8gFBVV95cUxONG82cm8yMG5tVVNsaVRFbW92NTRIVW9ZSkhVSmk3SENhbGpsOVJtenNjRzBVS0hVMmdyU3FvR0ZyRmNMQjNjcld3alREZ3EySnhXdjMtLU9kaTd0Z3pBUDhWZ3lDczAwaEloZmpvbTV6V0czODllcmdhdmo0WjV3ZTdxTTZ2Y0NfU3BTbWYxYlRlcXlVb3U4aFFnMHlPdlVieF91STVkZThjQWk3MVJjX0d5aWpORDFUWm5WSGhpSmlEMENOaEVsRlFDZ3QtengyZ3JVd3lFWU02MHRaNU12UHl1LWtzSmlxZEFzRlI1N2pkUdIB9wFBVV95cUxONGdhMEJuZVB5elNEREpSblZIa01tSUhFLVFPVnNVYXJibjgyQnIwUWw0OXRCeHJoYi1BNndkSmx5aXM4X0kwQ0w2VnlDS0hSeENYSS1ISlQ1a2hTMFEtLVFHMGhPZHU5NkdDTG1LVlN3N01TZGZCd3Z0dlZidzBvbkhnVXNjMm1fM3lkNE1ZTjhON2J6YTd6aWhvM0dDTEg2NEpQTm4wbHM5VV9PeV9XMkpUeTJNa1N0VFZJUzBJcS0tX3VGTmVhR2lOYUE1cTd1S3hOSFcyWXNqeEF5MEQtcmx3UzhiSVV6VGtTck1kcmdPZE1KdVUw?oc=5
+
+
+## 地缘政治（20条）
+
+### 1. Could the war in Sudan spread beyond its borders?
+- 摘要：Tensions between Khartoum and Addis Ababa are surging.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 19:24:50 +0000
+- URL：https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss
+
+### 2. In rare move, Trump administration continues TPS legal status for Ukraine
+- 摘要：The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 19:18:22 +0000
+- URL：https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss
+
+### 3. FCC approves second US data centre project in space
+- 摘要：US regulator approves Starcloud&#039;s plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 19:05:20 +0000
+- URL：https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss
+
+### 4. Trump signs law targeting Chinese vehicle technology over US security fears
+- 摘要：The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 18:20:35 +0000
+- URL：https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss
+
+### 5. Cuba deploys military vehicle in Havana after US strike
+- 摘要：Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 18:16:35 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss
+
+### 6. Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace
+- 摘要：US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 18:13:52 +0000
+- URL：https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss
+
+### 7. World welcomes 2027 with fireworks, music and traditional ceremonies
+- 摘要：Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 18:01:29 +0000
+- URL：https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss
+
+### 8. 2026 in review: Wars, elections and the year’s biggest stories
+- 摘要：From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 17:06:28 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss
+
+### 9. What’s next for the global economy in 2027?
+- 摘要：A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 17:00:00 +0000
+- URL：https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss
+
+### 10. Ex-Panama president Martinelli sentenced to 10 years for money laundering
+- 摘要：Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 16:58:52 +0000
+- URL：https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss
+
+### 11. Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach
+- 摘要：Experts say critics of Nicaragua&#039;s repressive government have come under attack while seeking safety abroad.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 16:33:09 +0000
+- URL：https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss
+
+### 12. Al Jazeera staff honour colleague killed in Sudan drone strike
+- 摘要：Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 16:12:15 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss
+
+### 13. Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners
+- 摘要：Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 16:05:31 +0000
+- URL：https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss
+
+### 14. 700 prisoners freed in final Russia-Ukraine exchange of 2026
+- 摘要：Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 16:03:24 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss
+
+### 15. MSF France president calls Israel’s UNICEF board seat ‘unacceptable’
+- 摘要：Isabelle Defourny says the appointment contradicts the UN&#039;s mission, as Israel prepares to begin yearlong term.
+- 信源：Al Jazeera（二级）
+- 日期：Thu, 31 Dec 2026 15:49:08 +0000
+- URL：https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss
+
+
+## 消费与数码（20条）
+
+### 1. Apple Intelligence on iPhone Annoying You? How to Turn Off Features in iOS 27
+- 摘要：AI is getting woven throughout the iPhone’s system, but you can still disable some Apple Intelligence features.
+- 信源：CNET（二级）
+- 日期：2026-12-31T19:00:14Z
+- URL：https://www.cnet.com/tech/services-and-software/turn-off-apple-intelligence-siri-ai/
+
+### 2. ‘The Pitt,’ A24’s ‘Primetime’ and ‘The Lion Queen’ Are New on HBO Max This January
+- 摘要：Check out these titles, as well as a new docu-series hosted by Ronan Farrow, arriving this month.
+- 信源：CNET（二级）
+- 日期：2026-12-31T18:30:06Z
+- URL：https://www.cnet.com/tech/the-pitt-a24s-primetime-and-the-lion-queen-are-new-on-hbo-max-this-january/
+
+### 3. NSA Names Vulnerable Cryptographic Algorithms, Reiterates Urgent Advisory
+- 摘要：The agency says advances in quantum computing and AI greatly increase the risk of cyberattacks.
+- 信源：CNET（二级）
+- 日期：2026-12-31T16:59:39Z
+- URL：https://www.cnet.com/tech/services-and-software/nsa-names-vulnerable-cryptographic-algorithms-reiterates-urgent-advisory/
+
+### 4. Data Centers Are Still Getting Approved Despite Voters’ November Rebukes
+- 摘要：Most of the officials elected in November on a wave of data center backlash won’t take office until January.
+- 信源：CNET（二级）
+- 日期：2026-12-31T16:35:42Z
+- URL：https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/
+
+### 5. Bots Buying From Bots: A Glimpse Into the Next Internet, Where Agents Run the Show
+- 摘要：The future of machine-mediated commerce? A very boring internet.
+- 信源：CNET（二级）
+- 日期：2026-12-31T13:43:07Z
+- URL：https://www.cnet.com/tech/bots-buying-from-bots-next-internet-ai-agents/
+
+### 6. What Will AI Break in 2027?
+- 摘要：Expect more scams, hacks and outages.
+- 信源：CNET（二级）
+- 日期：2026-12-31T13:15:14Z
+- URL：https://www.cnet.com/tech/services-and-software/what-will-ai-break-in-2027/
+
+### 7. How to Clear Out Your iPhone Storage Without Deleting a Single Photo
+- 摘要：Before you delete photos or pay for more iCloud space, check what’s hiding in your iPhone’s System Data.
+- 信源：CNET（二级）
+- 日期：2026-12-31T11:00:14Z
+- URL：https://www.cnet.com/tech/services-and-software/adjust-these-settings-to-free-up-storage-space-on-iphone/
+
+### 8. Tesla Door Handle Investigation Expands to 3.7 Million US Vehicles
+- 摘要：NHTSA’s investigation of the Model Y’s doors now also covers the Model S, Model 3, Model X and Cybertruck.
+- 信源：CNET（二级）
+- 日期：2026-12-30T23:13:27Z
+- URL：https://www.cnet.com/home/electric-vehicles/tesla-door-handle-investigation-expands-to-3-7-million-us-vehicles/
+
+### 9. Today’s NYT Strands Hints, Spangram and Answers for Thursday, Dec. 31, #1033
+- 摘要：Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1033 on Thursday, Dec. 31.
+- 信源：CNET（二级）
+- 日期：2026-12-30T22:00:07Z
+- URL：https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-31-puzzle-1033/
+
+### 10. Today’s NYT Connections Hints and Answers for Thursday, Dec. 31, #1299
+- 摘要：Need a Connections hint today? Get a hint for each color group in NYT Connections #1299 on Thursday, Dec. 31, followed by all four answers.
+- 信源：CNET（二级）
+- 日期：2026-12-30T22:00:06Z
+- URL：https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-31-puzzle-1299/
+
+### 11. Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 31, #2021
+- 摘要：Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2021 on Thursday, Dec. 31, then the answer, plus yesterday’s word.
+- 信源：CNET（二级）
+- 日期：2026-12-30T22:00:06Z
+- URL：https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-31-puzzle-2021/
+
+### 12. Snapchat Agrees to Teen Protections in Potential $500M Settlement of Social Media Addiction Claims
+- 摘要：Dozens of states accused parent company Snap of making the app addictive and dangerous to teens.
+- 信源：CNET（二级）
+- 日期：2026-12-30T21:17:04Z
+- URL：https://www.cnet.com/news/social-media/snapchat-teen-protections-500m-settlement/
+
+### 13. Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?
+- 摘要：Disney unveiled AI partnerships and projects all year long, from robots to animatronics to simulated app experiences. But what’s coming next?
+- 信源：CNET（二级）
+- 日期：2026-12-30T13:30:08Z
+- URL：https://www.cnet.com/tech/disney-ai-robots-2026-what-next/
+
+### 14. Big Tech Got Roasted in 2026. These Were the 7 Most Brutal Takedowns
+- 摘要：From SNL to Lorde, these pop culture moments dealt with the dark realities of tech.
+- 信源：CNET（二级）
+- 日期：2026-12-30T13:30:08Z
+- URL：https://www.cnet.com/tech/services-and-software/best-anti-ai-pop-culture-2026/
+
+### 15. Don’t Bring Your Old Tech Into 2027. Here’s How to Recycle It
+- 摘要：Retailers such as Best Buy and Staples take most computers and printers at in-store drop-off sites.
+- 信源：CNET（二级）
+- 日期：2026-12-30T13:00:41Z
+- URL：https://www.cnet.com/tech/computing/the-right-way-to-get-rid-of-old-laptops-pcs-and-printers-and-its-free/
+
+
+## 民生与社会（20条）
+
+### 1. After 30 years, is the ANC’s domination of South African politics fading?
+- 摘要：Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent electionsAs the dust settled on November’s loc
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 06:00:44 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading
+
+### 2. Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order
+- 摘要：Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groupsTens of thousands of Arab nomads have fled Niger ahead of a 31 
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 05:00:42 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order
+
+### 3. ‘It never ended’: former imperial powers accused of perpetuating colonialism
+- 摘要：Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independ
+- 信源：Guardian（二级）
+- 日期：Mon, 28 Dec 2026 13:00:20 GMT
+- URL：https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism
+
+### 4. ‘Controlled chaos’: the South African spinners looking to take motorsport to new heights
+- 摘要：Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careene
+- 信源：Guardian（二级）
+- 日期：Mon, 28 Dec 2026 05:00:10 GMT
+- URL：https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport
+
+### 5. At least 21 die in Cameroon stadium crush before show by French rapper Tiakola
+- 摘要：Thousands tried to pass through small entrances at venue in YaoundéAt ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stad
+- 信源：Guardian（二级）
+- 日期：Sun, 27 Dec 2026 16:48:23 GMT
+- URL：https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon
+
+### 6. Cuba releases dissident arrested shortly after US attack on Havana base
+- 摘要：Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activistsAuthorities in Cuba have released a promine
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 18:24:38 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua
+
+### 7. Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican
+- 摘要：Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves offi
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 11:00:49 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump
+
+### 8. Cuban president vows never to surrender as US urges Americans to consider leaving island
+- 摘要：Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the USThe Castros who could be key to how Cuba crisis 
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 04:49:39 GMT
+- URL：https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike
+
+### 9. Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened
+- 摘要：This live blog is now closed. You can read our latest full report here:Cuban president vows never to surrenderThe Castros who could be key to how Cuba
+- 信源：Guardian（二级）
+- 日期：Wed, 30 Dec 2026 22:27:55 GMT
+- URL：https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates
+
+### 10. ‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out
+- 摘要：Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attackFull report: Cuban president vows
+- 信源：Guardian（二级）
+- 日期：Wed, 30 Dec 2026 19:58:33 GMT
+- URL：https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out
+
+### 11. China accused of crackdown on unofficial Christian groups in 2026
+- 摘要：Guardian review of data from church and rights groups reveals raids and arrests across the countryChina has been accused by rights organisations and c
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 14:18:30 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests
+
+### 12. Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show
+- 摘要：Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposit
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 13:05:51 GMT
+- URL：https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission
+
+### 13. Trump signs bill banning Chinese car sales in US until at least 2042
+- 摘要：Lawmakers and automotive firms had sounded ​alarm over national security and job concernsDonald Trump has banned the sale of Chinese cars in the US un
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 10:27:05 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill
+
+### 14. Chinese engines are powering new wave of Russian drones, experts say
+- 摘要：Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologiesA new generation of jet-powered drones wrea
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 05:00:43 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine
+
+### 15. Dune: Part Three gets China release despite row over Dalai Lama remarks
+- 摘要：Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée ChalametScreenings i
+- 信源：Guardian（二级）
+- 日期：Wed, 30 Dec 2026 05:40:44 GMT
+- URL：https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks
+
+
+## 政策与监管（20条）
+
+### 1. Copper prices surge as Trump puts 15% tariff on refined product - CNBC
+- 摘要：Copper prices surge as Trump puts 15% tariff on refined product&nbsp;&nbsp;CNBC
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 12:52:18 GMT
+- URL：https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5
+
+### 2. Trump hits refined copper imports with 15% tariff - Reuters
+- 摘要：Trump hits refined copper imports with 15% tariff&nbsp;&nbsp;Reuters
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 16:44:05 GMT
+- URL：https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5
+
+### 3. Copper Jumps After U.S. Imposes New Tariff - WSJ
+- 摘要：Copper Jumps After U.S. Imposes New Tariff&nbsp;&nbsp;WSJ
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 11:15:00 GMT
+- URL：https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5
+
+### 4. Copper prices jump after Trump tariff announcement - Axios
+- 摘要：Copper prices jump after Trump tariff announcement&nbsp;&nbsp;Axios
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 14:50:39 GMT
+- URL：https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qeTB0N1ByUVZ2eDdPZTE0MktRZkxCSU1kNVhaZ256UF8zQ0tMTTJhXzEwUDk1SV9KeWdYOG5uZ1FoNEVOb2E1ZlBHVEJCN2I0QjI0QUdWTEJfdTFta090a3daYWFNdw?oc=5
+
+### 5. Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech - ABC News - Breaking News, Latest News and Videos
+- 摘要：Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech&nbsp;&nbsp;ABC News - Breaking News, Latest News 
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 18:09:32 GMT
+- URL：https://news.google.com/rss/articles/CBMirAFBVV95cUxPVlUxTkNBRWpzc00tbDF6aGtXdkRlZ0dNODlIdXFBZHhmc2R1WElvMFhxc1RYUlV4WjVJYkd2bmZ0MnFjcFNFQ0E3SGlzS0FNdjViXzl3dWhKYlZHY3E0dUhsUXFiMzN5bURraHVZakdnS0JlXzlpbGpvR2p2WWg2UjloV3YxaDBzT0N4RDNBVzVRNy1lUDA2Zkl3bWgyQWhwTWdDc09iRTgwZ3l40gGyAUFVX3lxTE9PSXFRS3hhVGZoQVBrTmRfeEo0Tmx2WE5DTXR0QWtLNl9JWUFOZTFEU0JuY2NrZ016eHVORkNRZkdrSE1MTWR0ellzRHpoVWdvUzJNSUNxUXRRMUdUNkkwb2Fvb1hvSlAycS1mLWtnTUFQZVFZR2pSMG9Mcm5JaTEzYTlyNG90dEctSXJRcUlHa2hFcEd4S01CMGVjbEJsWjdubV9LLXB1OGpFVTd4MEtKSUE?oc=5
+
+### 6. Trump adds 15% tariff on refined copper - upi
+- 摘要：Trump adds 15% tariff on refined copper&nbsp;&nbsp;upi
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 16:49:59 GMT
+- URL：https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEktYzR2TXBBampZYUFJOW8zdGRQaEE2STZpOVFGUExGVVJwY0xMWHYxaXQzbzVjekZRQXhYNGlxUF9KQVYxLWxhTUFXa1lwN3NUN0o1dTZqTHZYZkljdVJqOXdIU0wxdFQyRUNwSnNvaDcyUkZhbHUzMS1HX0twQzA1ZmIxbkZPWVJCRWNYSmRYR3N1QVdPWDBn0gGfAUFVX3lxTE1nd2Ftbmp6VVJzWERvSUVxVEU4QVlzU1VudjZGRy1YNjNNMmpVMzBWeU9KbkdIZjBSbTBCMmZlYmFiTVR3Ui1FTmpiOWliSHk5ZGFTNG55SXJWWXBfZXBUUHZScERGZ2pjTV8yVkl1ZnEwazMxVTI4VkxaTlBKamJ6dTd0ZVZsRWJERGFpQm8yaTJDemExVEZCdy1QY2xkSQ?oc=5
+
+### 7. Trump Jolts Metal Markets With 15% Tariff on Refined Copper - Bloomberg.com
+- 摘要：Trump Jolts Metal Markets With 15% Tariff on Refined Copper&nbsp;&nbsp;Bloomberg.com
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 15:42:50 GMT
+- URL：https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5
+
+### 8. Trump imposes 15% tariff on refined copper, starting Jan. 1 - CBC
+- 摘要：Trump imposes 15% tariff on refined copper, starting Jan. 1&nbsp;&nbsp;CBC
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 18:05:37 GMT
+- URL：https://news.google.com/rss/articles/CBMic0FVX3lxTE9weHFlQnl2S25pc0RDVnBBUGdpZmpOOEdMMDNMRFV3bmV4R0I4d2Q4a1BsSEZwNDdPZEFYdnR2YVVFdFdYaF85MngzYWFSYUFMZHNXelg5TE56ODNaNVdGMTRCeEFmbVFtaENCZVc1MThISlk?oc=5
+
+### 9. Trump’s Tariff Flipped Copper’s Whole Year in One Night - Yahoo Finance
+- 摘要：Trump’s Tariff Flipped Copper’s Whole Year in One Night&nbsp;&nbsp;Yahoo Finance
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 12:37:28 GMT
+- URL：https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVlESm1TODV3dW1UU1dnZ2RCS3dFbDFoa1JSS2E3azFJNlEtQmJuM2IzUm1CQ0VRdVdGRGJyeGdpWDR1VkwxdGoyckZvSlFna184enJVSHZNRU9aSDNaYVBaNmtUTi1sbVd4cUNYSmVqcGFkYUdBeHB5TUhfWkU3WjBOaVNXSjNjZHZmRWpLTG9xZTFNUEs1dXBwUE1IeDRsM1k2VEhB?oc=5
+
+### 10. Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech - WTOP News
+- 摘要：Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech&nbsp;&nbsp;WTOP News
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 17:15:31 GMT
+- URL：https://news.google.com/rss/articles/CBMizgFBVV95cUxNYlMtZ0FQVzFZZzBVN0tzYjlSalpuTGRYX1QyRnAyd1gyQzhkSWZaSl9mZHlrSG5aS3dLUmt0Q1MwaXBQY1A2S2pKbFhkeXJMeTlnYjJLbWJsYnkwOFlvM0lwSTVFeVhING5TSFhlb095SnBfREdUYlZIV3BSWklVRmdkOWc1Z1dDRUx3NEU5bk5vUDJaZVF1ekcwN053R3dycV9xTi13cWNZcWNLZzYta1RWamJXUFZPY1hjQ0dJZUxQc09HUUVibS1yYXg4dw?oc=5
+
+### 11. US Sugar Consumers Worry About Higher Prices From Proposed Tariff Increase - GV Wire
+- 摘要：US Sugar Consumers Worry About Higher Prices From Proposed Tariff Increase&nbsp;&nbsp;GV Wire
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 18:37:41 GMT
+- URL：https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMm5rbVdzTm1CbjV6ZEdKaG9zblV5ek5fMF82VVROVldUbUhlU3FnWUNpUkM5dFoyLW9SUUFYcXNUS2k2TGpwU3dLMk93YXoyaXBHUjZ0TG56Qm41a0VHX3JIbTZYcWF2REVRYlUtdVg5dmdMa2hkZXpqOHltMFdVX1cwdm4tc2dYQThXTWVDaDFjVXg1UVUwSkQyaEFQaTZkbXFydzlBOW8?oc=5
+
+### 12. 2027 collectibles industry predictions: Record sales, regulation, AI influence and more - The Athletic - The New York Times
+- 摘要：2027 collectibles industry predictions: Record sales, regulation, AI influence and more - The Athletic&nbsp;&nbsp;The New York Times
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 13:12:45 GMT
+- URL：https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXgyVmtCMExjcFpua3pQZG5teTNwajl1NE5xY3hHSnZKY0UwcXpmZ3FkenI2RG9adWhGb3VpNXo0Sm1FQTlyY0trMm9UTkdvZV9mSjQwdnpWenpoQzVrQm8yVFl6S3ZNd3FWUnVNY3VwOElkSkJ1ZllzZDVneFE0TGdPMWVWYXpQcnhPaWwyNWRIZS1hMGJvSWV2bjRIRWJRV2tPSUlKQ2tjRWNJa1p4S0pn?oc=5
+
+### 13. Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech - Norwalk Hour
+- 摘要：Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech&nbsp;&nbsp;Norwalk Hour
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 17:26:43 GMT
+- URL：https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNUVicnlpVi0yVE15TF96UFZyZDl2S0ZwSVBpQXJIMFY3SHE4bzdjQTB2SmJqMDZUQnkwck1jblp6TVlybzROdm13VExyLVIxSGtSMW1USkk2djZCZVZyTVJZY2V0QklfUzZSSmhyZ3gzbGpja1NENzBnZVBoNEhMQ0l1WTJXMGw1ZWpwNDkxeU5SYUxDUkFoOWxpczFXZmQzMGlJOUVrYXg?oc=5
+
+### 14. Canada faces looming Trump tariff deadline - Financial Times
+- 摘要：Canada faces looming Trump tariff deadline&nbsp;&nbsp;Financial Times
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 18:05:18 GMT
+- URL：https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5
+
+### 15. Copper Futures, Mining Stocks Surge On New Trump Tariff - Investor's Business Daily
+- 摘要：Copper Futures, Mining Stocks Surge On New Trump Tariff&nbsp;&nbsp;Investor's Business Daily
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 14:17:00 GMT
+- URL：https://news.google.com/rss/articles/CBMimgFBVV95cUxPOE9wRnVjakZvNGJuRkZ6aHJUQ1JwTDg5X0VkcThwSUg1QVljMTRuYWhtS1prQUJReUlQcUNPMkw2cFJkeXlkellUdkdKT2l5OEZ5X0hpR0RQQVF5dUFJR0FDd1RMY0xpMkZtc2lYZGxBRGhZRXpDSktHUU1mRll4a0FtMFlOUE1vTHlvbmlYSkd5X1VsRDBkbEx3?oc=5
+
+
+## 信源采集日志
+
+| # | 信源 | 级别 | 方向 | fetch方式 | 抓取条目 | 采集时间 |
+|---|------|------|------|----------|----------|----------|
+| 1 | The Verge | 二级 | 科技与AI | RSS自动 | 10条 | 2027-01-01 03:32 |
+| 2 | MIT Tech Review | 二级 | 科技与AI | RSS自动 | 10条 | 2027-01-01 03:32 |
+| 3 | CNBC | 二级 | 金融市场 | RSS自动 | 20条 | 2027-01-01 03:32 |
+| 4 | Google News | 二级 | 中国出海 | RSS自动 | 20条 | 2027-01-01 03:32 |
+| 5 | Al Jazeera | 二级 | 地缘政治 | RSS自动 | 20条 | 2027-01-01 03:32 |
+| 6 | CNET | 二级 | 消费与数码 | RSS自动 | 20条 | 2027-01-01 03:32 |
+| 7 | Guardian | 二级 | 民生与社会 | RSS自动 | 20条 | 2027-01-01 03:32 |
+| 8 | Google News | 二级 | 政策与监管 | RSS自动 | 20条 | 2027-01-01 03:32 |

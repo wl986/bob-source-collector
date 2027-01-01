@@ -669,3 +669,646 @@
 | 6 | Engadget | 二级 | 消费与数码 | RSS自动 | 20条 | 2027-01-01 13:54 |
 | 7 | BBC | 二级 | 民生与社会 | RSS自动 | 20条 | 2027-01-01 13:54 |
 | 8 | Google News | 二级 | 政策与监管 | RSS自动 | 20条 | 2027-01-01 13:54 |
+
+---
+
+# 信源缓存（云端自动采集 · 2027-01-02 03:28）
+
+> 采集方式：GitHub Actions云端自动执行（电脑无需开机）
+> 采集时段：evening
+> 有效期：7天
+> 总条目：130条
+
+
+## 科技与AI（10条）
+
+### 1. Google raises Pixel 11 prices by up to $350
+- 摘要：Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Lif
+- 信源：The Verge（二级）
+- 日期：2027-01-01T13:03:32-05:00
+- URL：https://www.theverge.com/tech/1063999/google-pixel-11-price-hike
+
+### 2. Anthropic says it ‘unintentionally’ sent chat and location data to a third party
+- 摘要：Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two ye
+- 信源：The Verge（二级）
+- 日期：2027-01-01T11:56:47-05:00
+- URL：https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+
+### 3. Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain
+- 摘要：The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, sever
+- 信源：The Verge（二级）
+- 日期：2027-01-01T09:00:00-05:00
+- URL：https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein
+
+### 4. Meet the new tech laws of 2027
+- 摘要：As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, und
+- 信源：The Verge（二级）
+- 日期：2027-01-01T08:00:00-05:00
+- URL：https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
+
+### 5. What to expect at CES 2027
+- 摘要：The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best p
+- 信源：The Verge（二级）
+- 日期：2027-01-01T08:00:00-05:00
+- URL：https://www.theverge.com/tech/1063871/ces-2027-what-to-expect
+
+### 6. What made California storms bad enough to postpone the Rose Parade
+- 摘要：California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS
+- 信源：The Verge（二级）
+- 日期：2026-12-31T14:24:54-05:00
+- URL：https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year
+
+### 7. 2026: a year in art on The Verge
+- 摘要：2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-up
+- 信源：The Verge（二级）
+- 日期：2026-12-31T08:00:00-05:00
+- URL：https://www.theverge.com/tech/1063368/art-2026-best
+
+### 8. 2026’s biggest power play
+- 摘要：At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City
+- 信源：The Verge（二级）
+- 日期：2026-12-31T07:00:00-05:00
+- URL：https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+
+### 9. Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas
+- 摘要：At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's f
+- 信源：The Verge（二级）
+- 日期：2026-12-31T07:00:00-05:00
+- URL：https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas
+
+### 10. The EPA won’t pull the plug on its online archive just yet
+- 摘要：After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going
+- 信源：The Verge（二级）
+- 日期：2026-12-30T17:59:07-05:00
+- URL：https://www.theverge.com/policy/1063798/epa-web-archive-delay
+
+
+## 金融市场（20条）
+
+### 1. OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1
+- 摘要：The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirement
+- 信源：CNBC（二级）
+- 日期：Fri, 01 Jan 2027 17:22:10 GMT
+- URL：https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html
+
+### 2. Trump hikes Canada auto tariffs to 35%
+- 摘要：The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 23:22:08 GMT
+- URL：https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
+
+### 3. The strongest El Niño in decades is set to push up shipping and food prices in 2027
+- 摘要：The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes
+- 信源：CNBC（二级）
+- 日期：Fri, 01 Jan 2027 05:01:01 GMT
+- URL：https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html
+
+### 4. Will the Iran war end in 2027? Why experts see a prolonged standoff
+- 摘要：A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027
+- 信源：CNBC（二级）
+- 日期：Fri, 01 Jan 2027 08:05:30 GMT
+- URL：https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html
+
+### 5. China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says
+- 摘要：China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pen
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 17:03:21 GMT
+- URL：https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html
+
+### 6. Energy investing outlook for 2027: Four themes to watch
+- 摘要：Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median 
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 17:02:05 GMT
+- URL：https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html
+
+### 7. Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs
+- 摘要：Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to t
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 06:00:01 GMT
+- URL：https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html
+
+### 8. China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
+- 摘要：Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian inde
+- 信源：CNBC（二级）
+- 日期：Wed, 30 Dec 2026 04:51:27 GMT
+- URL：https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html
+
+### 9. Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says
+- 摘要：The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 17:45:33 GMT
+- URL：https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html
+
+### 10. Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes
+- 摘要：Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 20:07:56 GMT
+- URL：https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html
+
+### 11. This tiny Asian country is set to be the first to fly tourists in air taxis
+- 摘要：Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.
+- 信源：CNBC（二级）
+- 日期：Wed, 30 Dec 2026 23:13:14 GMT
+- URL：https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html
+
+### 12. Your boss can put $5,400 toward your student loans in 2027. Here's what to know
+- 摘要：Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 15:23:57 GMT
+- URL：https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html
+
+### 13. Copper prices jump the most since July 2025 after Trump’s 15% tariff
+- 摘要：Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 19:21:31 GMT
+- URL：https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html
+
+### 14. New Medicaid work requirements are about to go into effect. Many states are not ready
+- 摘要：New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at ris
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 16:20:58 GMT
+- URL：https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html
+
+### 15. Our top and bottom 3 stocks this year — and what the laggards need to get back on track
+- 摘要：Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.
+- 信源：CNBC（二级）
+- 日期：Thu, 31 Dec 2026 19:29:07 GMT
+- URL：https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html
+
+
+## 中国出海（20条）
+
+### 1. Great Wall sells 1,311,397 vehicles in 2026 as overseas sales surge - GlobalChinaEV
+- 摘要：Great Wall sells 1,311,397 vehicles in 2026 as overseas sales surge&nbsp;&nbsp;GlobalChinaEV
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 15:41:18 GMT
+- URL：https://news.google.com/rss/articles/CBMiogFBVV95cUxQclFJZXhhRkZtSFpmTkc1clIxeDk2YkVaSDRhemNsUU5SLVVTVmtMa2xPSEVuWnN3aEE0dG5FQVJOS2ZVR2FUMm5rR1F0OGlKcFp0Si1fUTdwcGI0OENQVklselNiX2ZvbUtqcmctc0R1RUlEdFg1RzF6OC1EMmlDLVlTSlBMRHhGdUNRVnpqVUZCMGszQ3BWY0NlTjVzTlg4c0E?oc=5
+
+### 2. BYD Overseas Sales Surge to More Than 1.8 Million for First Time - Bloomberg
+- 摘要：BYD Overseas Sales Surge to More Than 1.8 Million for First Time&nbsp;&nbsp;Bloomberg
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 10:05:40 GMT
+- URL：https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmtyeU01RlVhbENrVlJfc3lBVTB0Uk5LNVpaajZxRVBNWlR0ZzhORzZLX1QtZ1AwZUI4MEVNTE44aTFnakhFU3FYeWtIRUFib1ViRHVCczB2UGlFUW10WWlhZkFXaF8tZTV2SDBzSTVzdWQxbTVXdjFiZFFDUndibzlRSjNQSFNwbG9IZG5sbWsydUM3eXhkU18tUDhpMTNGWW5IY3lqNHpRT1NwckxGeGtvQnAydw?oc=5
+
+### 3. China Publishes Spy Rules Classing Foreign-Controlled Firms as Overseas Organizations - Tech Times
+- 摘要：China Publishes Spy Rules Classing Foreign-Controlled Firms as Overseas Organizations&nbsp;&nbsp;Tech Times
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 15:02:17 GMT
+- URL：https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdmNOWkJFUTJYTV9kcmNycGdwRGtHcG5NSGd0QkZuOVlqamp2Z3VseDNDVWc1QjdkektOREFIRWQ5amNza0VvZ0tmbzR1QUFLbUYtVEN6Nm1ZTWNPZW0zTGd0SVZIZm1UWk1nOFpFT0NJd1JvVzBMTElXVks1UXluLVF5aHc3NGV1dWpCby1lb3BrR0sta0J5RmtaNUdyTFByUWNONHFESmsybGdUS1BwVHJnZ1NNZnh2bnlGX0dqRlJ3U3NoRGt3MWEwdVlYZ1lWLVVj?oc=5
+
+### 4. China Made Microdramas Popular. Now It Wants to Rein Them In - Time Magazine
+- 摘要：China Made Microdramas Popular. Now It Wants to Rein Them In&nbsp;&nbsp;Time Magazine
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 07:00:00 GMT
+- URL：https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEJYTUc0ZGJoSURfbVdVeFVlZlJHYUhCN2NybU50cWpGdDg1S1Y5S1JJaWJobm5menp3NkRUZnpqSUVTQlpOeGtUTlVpeG1UUjF4VnRGYXJjZUF2Uk1GSHNuaUtqWkNRMmJMdHpPZEtSOFRocXJfa3JNNkVLOGNtZEJ0dHJzVElGTVE?oc=5
+
+### 5. JunHe - Cross-Border Commercial Law - yespress.io
+- 摘要：JunHe - Cross-Border Commercial Law&nbsp;&nbsp;yespress.io
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 12:52:39 GMT
+- URL：https://news.google.com/rss/articles/CBMiPkFVX3lxTFBtc2J6ZG1XVG5XdFl0bDdkaDZTc3FpdDdqWFNFVzNZYVBjN3p5VTF2WWdtQXFGTk1rVGdNTTVn?oc=5
+
+### 6. Beyond Vehicle Exports: How Much Chinese Automotive Technology Is Flowing Overseas? - Gasgoo
+- 摘要：Beyond Vehicle Exports: How Much Chinese Automotive Technology Is Flowing Overseas?&nbsp;&nbsp;Gasgoo
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 13:30:03 GMT
+- URL：https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaERFZzYtNVhUbVJHMWR0OG9XRDR5RUFmMGRrZmhCUUFBbEJkTE53c1FkMTh0M2gyVnViSWdBVFVSSk9hV3lyYWVQdkNFZXktQkdHQUZQdFJ0TzlONGtJZW5VM3FROWxUeDJLWDg2aW9ENGdfcFNXbHFFVVFqTXhRM1ZXZ1VkUHBTcGhHUDE5LUthdlp1Tm1WYU13emViWWxZblY2UXhQNWJVRUJaZzZYSDV2R2hodGhDNXozRWcwOXFkSHMxc1BSSGRmemhGZVFORmx0Mm1iVTdNRlE?oc=5
+
+### 7. Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show - Yahoo Finance
+- 摘要：Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show&nbsp;&nbsp;Yahoo Finance
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 02:19:00 GMT
+- URL：https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlcxbnpIcThuSmZjb0k2bXFWRE1XVndaZHAwbmpxbmJFUWVEY2s0OFlKcFphalAwcERUTWk2ZF82M1h6M2YyRWljYThEekhXVFJ3b21EQ2NGYXU2WlduX0xycVNLMnNrSHQxYUZVd3hfYkpUdTZYVVlDQUFnYVNnU1JFeW1IQVp6LWoxR0IwYm9WTkVqaG91ZFgwVklqQ3NQd1JvX1AtcUtTdw?oc=5
+
+### 8. Hardware engine drives export growth - China Daily
+- 摘要：Hardware engine drives export growth&nbsp;&nbsp;China Daily
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 23:27:49 GMT
+- URL：https://news.google.com/rss/articles/CBMifkFVX3lxTE5ra2s4ekdnUkZ4RTdsa0tNTVJEaWRRS3I5eVBMbFNUZ1prWk5LblpDaHM3SUkybGh4YWpRX29ic3NCQ01kckFkUmtkcndlNG1QMUtldFdWTlR0UTFlX1owdGwxTmdHeDIyRDhQbWtUZ0JVdzJyNVRyQklZYjctZw?oc=5
+
+### 9. The 2026 Forbes China Visionary Horizon Summit and the 2026 Forbes China Go-International 30&30 Series Selection Awards Ceremony Conclude Successfully in Shenzhen - Porterville Recorder
+- 摘要：The 2026 Forbes China Visionary Horizon Summit and the 2026 Forbes China Go-International 30&30 Series Selection Awards Ceremony Conclude Successfully
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 04:35:02 GMT
+- URL：https://news.google.com/rss/articles/CBMirAJBVV95cUxQR3JRa29ZMVMtdHRqVWdlakxGMEpfUWRHUlg1NUVyY0pteldzcGx4ZUhKZnp4am5lR2pnYU13X0RZUmdvVklGN05TM0V0bW9JNkFMUTU0Xy1HR24zWFhTWmJiU01DSFZoYTA4NzhRODN6V0pzaU5XUjN6d3pYb2o5M2JHaXhVai1iTmNVMVpUR29hZC1pRmpuVjhYV245UUNoREtJWVBGNFBva2pBSUFPNWRvVnhNNVhNalY0eGRiTnVqRWlJeTZPZTRyMG5PNmMwQ04zbHk1Um42dDNabl9NMG5JLXczT1NUSC1jUDJFUGFDT2Fid21oWWFtR2N0SjFMcVJLUVlUVnBWR3BlSkpRM0dSLW9xNlk0NXBKUjdQZzdrYTFfLVNObnhMSjg?oc=5
+
+### 10. XPeng Misses 2026 Sales Goal by 95,000 Cars as China Deliveries Fall | EV - eletric-vehicles.com
+- 摘要：XPeng Misses 2026 Sales Goal by 95,000 Cars as China Deliveries Fall | EV&nbsp;&nbsp;eletric-vehicles.com
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 01:58:18 GMT
+- URL：https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU0N6U0xPRmFyT05KcUs2OG56NU9GOV91THV6aU56Y2ZjUTcxUG1wNlRTUk5xc1dNOURjYXlZUzRHZEdvU0pPbVZxMTRCODRyWmdUSGc4OGlxWlE4dDByTEIwZm83TUVQc21jZ2dDQmVLeHdmR3hzeENRTmU0aGEyY21KVkdKVXhpZzF6RE9Xcy04QnVSanIwYjFzMWNYWXhXaTY3SEZPcVgxQQ?oc=5
+
+### 11. Ford doubles down on China as Trump bans Chinese cars in US until 2042 - https://internationalfinance.com/
+- 摘要：Ford doubles down on China as Trump bans Chinese cars in US until 2042&nbsp;&nbsp;https://internationalfinance.com/
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 10:10:54 GMT
+- URL：https://news.google.com/rss/articles/CBMiswFBVV95cUxNMll3YnJvYmh6RVpuaS0tNEFEcW9UZlI5LWlWWXVRbWVkSEV1S280TXVtS1ZYUlI0TzFJS0FhWVpwcURTQTh1dktueEkzVEp2cWJ2RXp0WXBtR1dNWElaLUlFZHY1WHh2TDlPRDRTQnRhemM5TXJ3aGVXd1cycmRqVG1TSDREbS11dG40cHRpbUtQUEZ0d1VBS3pMcGp1TmZGY2hnbmdFbWdnak1vQ0tZNkM0SQ?oc=5
+
+### 12. China's BYD relies on foreign markets to notch 6th straight year of growth - Nikkei Asia
+- 摘要：China's BYD relies on foreign markets to notch 6th straight year of growth&nbsp;&nbsp;Nikkei Asia
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 16:50:00 GMT
+- URL：https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX29DN0RGd0kybnVkc3l0cGpST19kWW5KSjgwUVBKTzlxVE82U2VrUlVJMThqWThyRUpfNDFvOUg2ZzZLZm44Y0p1ZWN0YVRYZmp0MkRSa1gwWml4Ti1fRTJONlBaVmlhSmgyMFlOREp1d18zaGRvQnAxaEdDMHpfdmVtOWU1VXlXdC0yT1duSW4zNDRIV2kzV2x3SUhKcW9aanctNVJHVE8tcUM2Y0RTRW5oQWdzck5CU1RXalJ4TkowUTA3MExWOTJ2TFRFNVpBY21r?oc=5
+
+### 13. BYD’s global sales rose just 0.07% last year, slowest growth in six years - 联合早报
+- 摘要：BYD’s global sales rose just 0.07% last year, slowest growth in six years&nbsp;&nbsp;联合早报
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 13:15:59 GMT
+- URL：https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX09nMnd6eXhtZlVRVkVaQjBuWTFlbU1qSlNURXhnazBXRVdPbFNUODQ3SnhPay1sdFB6OUlrajlEOTkzT2lERXFjamZpT1prbXFneGRDU1J6TUQwVzBXaWQ2cGNfdmJMbGFGNzRMTEstSHpVZ19NU2VLeHFCd3VFSWo0cDVucWtfYVc4Qjk5SHYxV0JTYTg1bVVnM09PT3BBZ2UtSWE3QnZxaE0?oc=5
+
+### 14. Bosch XC China President Internal Letter: 2027 China Auto Industry Growth Pressure & Overseas Expansion as Key Opportunity - 36Kr
+- 摘要：Bosch XC China President Internal Letter: 2027 China Auto Industry Growth Pressure & Overseas Expansion as Key Opportunity&nbsp;&nbsp;36Kr
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 16:21:32 GMT
+- URL：https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtbGxVRE83aWJoVU5aZ21yYjI0U05iMXEyUjVlcElBZldkS2F4TjV5MWVLX3RvMlIzdElrM1FyTjJFUUlVOGFBaUY5cjd1YXFtQUVz?oc=5
+
+### 15. Longxin Drying Details Sample Requirements for Overseas Spray Drying Trials - The Courier-Journal
+- 摘要：Longxin Drying Details Sample Requirements for Overseas Spray Drying Trials&nbsp;&nbsp;The Courier-Journal
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 10:42:03 GMT
+- URL：https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbzdaaXQ3M1ozNUJrNFdaZlN6NUY0bDFoNHRuaHJkM0JaM2tXQTdRN245QXo0WTM1X2luN2pHVGcwTExJM2dJeW1iNk1rcC1oWDUzbXpoSGE5SzZrQUY0QUYwODRtMXYtRUVya3o2NFRzblU3SGRZSzZNUmhpVmp4UDBGQ2kzSC1WQTRLZHhXYXctUDdOWGt0MDBQRDE2VDlqa1FDaE9Gd3d3NmNTMklMZFdIT1Z5ZG5pRGJuTzREZ2ZHZlBRX192QUZ1YVlHVHNG?oc=5
+
+
+## 地缘政治（20条）
+
+### 1. Jerusalem Daily: Israeli army vehicle tries to run over journalists
+- 摘要：Jerusalem Daily: Israeli army vehicle tries to run over journalists
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 19:23:44 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss
+
+### 2. Venezuelan opposition leader Machado calls for protests demanding elections
+- 摘要：Maria Corina Machado is seeking to pressure the country&#039;s interim government to commit to a presidential vote.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 19:15:02 +0000
+- URL：https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss
+
+### 3. What might happen if the global cost of living crisis continues?
+- 摘要：Governments grapple with domestic impact of international crises.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 18:37:02 +0000
+- URL：https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss
+
+### 4. Government accuses Houthis of shelling mosque in Yemen’s Taiz
+- 摘要：Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 18:19:04 +0000
+- URL：https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss
+
+### 5. Cuba relying on China to develop drones, US intel assessment claims
+- 摘要：The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 17:42:13 +0000
+- URL：https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss
+
+### 6. Rescues continue as 72 die in two avalanches in Indian-administered Kashmir
+- 摘要：Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 17:33:51 +0000
+- URL：https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss
+
+### 7. New Year floods and landslides hit Indonesia
+- 摘要：Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 17:11:11 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss
+
+### 8. Two Palestinian children injured during Israeli settler attack in West Bank
+- 摘要：Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 17:06:40 +0000
+- URL：https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss
+
+### 9. Israeli tanks advance in southern Syria on first day of 2027
+- 摘要：Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 16:47:45 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss
+
+### 10. Chinese astronauts ring in 2027 from orbit
+- 摘要：China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 16:30:47 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss
+
+### 11. Franklin expedition wreck dives paused: What it means for the mystery
+- 摘要：Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 16:00:13 +0000
+- URL：https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss
+
+### 12. Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics
+- 摘要：Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 15:48:31 +0000
+- URL：https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss
+
+### 13. Kashmiri man mourns 28 family members killed in avalanche
+- 摘要：At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 15:42:13 +0000
+- URL：https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss
+
+### 14. Cuba’s Castro makes first address since US attack
+- 摘要：Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba&#039;s political sphere.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 15:30:23 +0000
+- URL：https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss
+
+### 15. Tens of thousands rally in Istanbul in support of Palestine
+- 摘要：Fourth New Year&#039;s Day rally in Turkiye calls for end to Israel&#039;s genocidal war in Gaza.
+- 信源：Al Jazeera（二级）
+- 日期：Fri, 01 Jan 2027 15:14:24 +0000
+- URL：https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss
+
+
+## 消费与数码（20条）
+
+### 1. This Countertop Appliance Is the Cleanest, Fastest Way to Make Bacon (It’s Not the Microwave)
+- 摘要：I made bacon three ways to find the fastest, easiest way to get crispy strips on the table.
+- 信源：CNET（二级）
+- 日期：2027-01-01T12:08:03Z
+- URL：https://www.cnet.com/home/kitchen-and-household/the-fastest-cleanest-way-to-make-bacon/
+
+### 2. Today’s NYT Connections Hints and Answers for Friday, Jan. 1, #1300
+- 摘要：Need a Connections hint today? Get a hint for each color group in NYT Connections #1300 on Friday, Jan. 1, then all four answers.
+- 信源：CNET（二级）
+- 日期：2026-12-31T22:00:13Z
+- URL：https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-1-puzzle-1300/
+
+### 3. Today’s NYT Strands Hints, Spangram and Answers for Friday, Jan. 1, #1034
+- 摘要：Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1034 on Friday, Jan. 1.
+- 信源：CNET（二级）
+- 日期：2026-12-31T22:00:12Z
+- URL：https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-1-puzzle-1034/
+
+### 4. Today’s NYT Wordle Hints, Answer and Help for Friday, Jan. 1, #2022
+- 摘要：Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2022 on Friday, Jan. 1, then the answer, plus yesterday’s word.
+- 信源：CNET（二级）
+- 日期：2026-12-31T22:00:12Z
+- URL：https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-1-puzzle-2022/
+
+### 5. Data Centers Are Still Getting Approved Despite Voters’ November Rebukes
+- 摘要：Most of the officials elected in November on a wave of data center backlash won’t take office until January.
+- 信源：CNET（二级）
+- 日期：2026-12-31T21:13:39Z
+- URL：https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/
+
+### 6. Apple Intelligence on iPhone Annoying You? How to Turn Off Features in iOS 27
+- 摘要：AI is getting woven throughout the iPhone’s system, but you can still disable some Apple Intelligence features.
+- 信源：CNET（二级）
+- 日期：2026-12-31T19:00:14Z
+- URL：https://www.cnet.com/tech/services-and-software/turn-off-apple-intelligence-siri-ai/
+
+### 7. ‘The Pitt,’ A24’s ‘Primetime’ and ‘The Lion Queen’ Are New on HBO Max This January
+- 摘要：Check out these titles, as well as a new docu-series hosted by Ronan Farrow, arriving this month.
+- 信源：CNET（二级）
+- 日期：2026-12-31T18:30:06Z
+- URL：https://www.cnet.com/tech/the-pitt-a24s-primetime-and-the-lion-queen-are-new-on-hbo-max-this-january/
+
+### 8. NSA Names Vulnerable Cryptographic Algorithms, Reiterates Urgent Advisory
+- 摘要：The agency says advances in quantum computing and AI greatly increase the risk of cyberattacks.
+- 信源：CNET（二级）
+- 日期：2026-12-31T16:59:39Z
+- URL：https://www.cnet.com/tech/services-and-software/nsa-names-vulnerable-cryptographic-algorithms-reiterates-urgent-advisory/
+
+### 9. Bots Buying From Bots: A Glimpse Into the Next Internet, Where Agents Run the Show
+- 摘要：The future of machine-mediated commerce? A very boring internet.
+- 信源：CNET（二级）
+- 日期：2026-12-31T13:43:07Z
+- URL：https://www.cnet.com/tech/bots-buying-from-bots-next-internet-ai-agents/
+
+### 10. What Will AI Break in 2027?
+- 摘要：Expect more scams, hacks and outages.
+- 信源：CNET（二级）
+- 日期：2026-12-31T13:15:14Z
+- URL：https://www.cnet.com/tech/services-and-software/what-will-ai-break-in-2027/
+
+### 11. How to Clear Out Your iPhone Storage Without Deleting a Single Photo
+- 摘要：Before you delete photos or pay for more iCloud space, check what’s hiding in your iPhone’s System Data.
+- 信源：CNET（二级）
+- 日期：2026-12-31T11:00:14Z
+- URL：https://www.cnet.com/tech/services-and-software/adjust-these-settings-to-free-up-storage-space-on-iphone/
+
+### 12. Tesla Door Handle Investigation Expands to 3.7 Million US Vehicles
+- 摘要：NHTSA’s investigation of the Model Y’s doors now also covers the Model S, Model 3, Model X and Cybertruck.
+- 信源：CNET（二级）
+- 日期：2026-12-30T23:13:27Z
+- URL：https://www.cnet.com/home/electric-vehicles/tesla-door-handle-investigation-expands-to-3-7-million-us-vehicles/
+
+### 13. Today’s NYT Strands Hints, Spangram and Answers for Thursday, Dec. 31, #1033
+- 摘要：Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1033 on Thursday, Dec. 31.
+- 信源：CNET（二级）
+- 日期：2026-12-30T22:00:07Z
+- URL：https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-31-puzzle-1033/
+
+### 14. Today’s NYT Connections Hints and Answers for Thursday, Dec. 31, #1299
+- 摘要：Need a Connections hint today? Get a hint for each color group in NYT Connections #1299 on Thursday, Dec. 31, followed by all four answers.
+- 信源：CNET（二级）
+- 日期：2026-12-30T22:00:06Z
+- URL：https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-31-puzzle-1299/
+
+### 15. Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 31, #2021
+- 摘要：Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2021 on Thursday, Dec. 31, then the answer, plus yesterday’s word.
+- 信源：CNET（二级）
+- 日期：2026-12-30T22:00:06Z
+- URL：https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-31-puzzle-2021/
+
+
+## 民生与社会（20条）
+
+### 1. DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups
+- 摘要：Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of EbolaThe Democratic Republic of the Congo gov
+- 信源：Guardian（二级）
+- 日期：Fri, 01 Jan 2027 15:49:49 GMT
+- URL：https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups
+
+### 2. After 30 years, is the ANC’s domination of South African politics fading?
+- 摘要：Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent electionsAs the dust settled on November’s loc
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 06:00:44 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading
+
+### 3. Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order
+- 摘要：Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groupsTens of thousands of Arab nomads have fled Niger ahead of a 31 
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 05:00:42 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order
+
+### 4. ‘It never ended’: former imperial powers accused of perpetuating colonialism
+- 摘要：Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independ
+- 信源：Guardian（二级）
+- 日期：Mon, 28 Dec 2026 13:00:20 GMT
+- URL：https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism
+
+### 5. ‘Controlled chaos’: the South African spinners looking to take motorsport to new heights
+- 摘要：Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careene
+- 信源：Guardian（二级）
+- 日期：Mon, 28 Dec 2026 05:00:10 GMT
+- URL：https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport
+
+### 6. London offers ‘message of togetherness’ as world welcomes in new year
+- 摘要：Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David AttenboroughLondon’s annual new year firew
+- 信源：Guardian（二级）
+- 日期：Fri, 01 Jan 2027 14:59:01 GMT
+- URL：https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks
+
+### 7. Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’
+- 摘要：Former president gives first message since US strikes, as Donald Trump predicts Castros will leave islandRaúl Castro has expressed confidence that Cub
+- 信源：Guardian（二级）
+- 日期：Fri, 01 Jan 2027 13:24:26 GMT
+- URL：https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles
+
+### 8. Trump seeks use of 1950s anti-communist law to target supporters of Cuban government
+- 摘要：Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’Donald Trump has directed his 
+- 信源：Guardian（二级）
+- 日期：Fri, 01 Jan 2027 01:02:27 GMT
+- URL：https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law
+
+### 9. Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war
+- 摘要：Move falls short of the president’s previous threat to double tariffs on Canadian auto imports⁠Donald Trump has raised tariffs on Canadian passenger v
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 23:20:27 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts
+
+### 10. Trump says US working to get stranded Americans out of Cuba
+- 摘要：Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safetyDonald Trump has said his administrat
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 20:27:00 GMT
+- URL：https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded
+
+### 11. China accused of crackdown on unofficial Christian groups in 2026
+- 摘要：Guardian review of data from church and rights groups reveals raids and arrests across the countryChina has been accused by rights organisations and c
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 14:18:30 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests
+
+### 12. Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show
+- 摘要：Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposit
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 13:05:51 GMT
+- URL：https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission
+
+### 13. Trump signs bill banning Chinese car sales in US until at least 2042
+- 摘要：Lawmakers and automotive firms had sounded ​alarm over national security and job concernsDonald Trump has banned the sale of Chinese cars in the US un
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 10:27:05 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill
+
+### 14. Chinese engines are powering new wave of Russian drones, experts say
+- 摘要：Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologiesA new generation of jet-powered drones wrea
+- 信源：Guardian（二级）
+- 日期：Thu, 31 Dec 2026 05:00:43 GMT
+- URL：https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine
+
+### 15. Global temperatures rise again as record-breaking El Niño wreaks havoc
+- 摘要：Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above p
+- 信源：Guardian（二级）
+- 日期：Wed, 30 Dec 2026 19:50:05 GMT
+- URL：https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific
+
+
+## 政策与监管（20条）
+
+### 1. US raises tariff on Canadian autos, intensifying trade war - Reuters
+- 摘要：US raises tariff on Canadian autos, intensifying trade war&nbsp;&nbsp;Reuters
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 10:10:54 GMT
+- URL：https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5
+
+### 2. Where the tariff refund billions are going - Axios
+- 摘要：Where the tariff refund billions are going&nbsp;&nbsp;Axios
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 12:53:19 GMT
+- URL：https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQzdPVTl4NC1NOElVN1JQUEM0UWZOajdvelRaN3FNWHluMENTWFY3WnhyckQ4bXE5WktRNS1nbDluQ1dpM0JCV1RSQVBfQ0VBN3ZublNsbGVDZElWcXNvVl9ySHNadzhET1FwN2l1NGw?oc=5
+
+### 3. Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - AP News
+- 摘要：Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move&nbsp;&nbsp;AP News
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 12:18:00 GMT
+- URL：https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5
+
+### 4. Trump announces 15 percent tariff on copper imports to US - Al Jazeera
+- 摘要：Trump announces 15 percent tariff on copper imports to US&nbsp;&nbsp;Al Jazeera
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 01:52:54 GMT
+- URL：https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVRyN2RaMUJWdzFrMEgxTGU5UHZSLTVFV29fNU1vZGRjTUVCUVFNeHZFc2FaTV9FRnFSTFZDcFhxQzJDNTNXYURUNFVDdllQeEV2LUdVTllzYW1PYUhQcVQyN2xyd3B1VnlPbVJSWlhQbm4yQ1pWYlRGYkNRZVdIUHNlOXk0VDBJV1FDOXpGT1JRTkc2X0RNekxobW8tRzNRWXfSAacBQVVfeXFMUEt4UUVaNldXMlJHalN2elRyR29ERkRvM3NaMTNSWEhGVnVkdjdmRVBMRVdkMDNhVVdBZjRTWFdLcXB6bnlTc2I4ckdNVmYyb3R3U0NNUGpuTld1bXAxdlJmZkpKcjBMMWNNd0R4ZFlGUl9EbWFRSXFhZ0t1cmhrWk5UdTd6RmZLVG1XcGYwWS1kVmRkWWdlWWpoTmpONVF2NEZvRkRCT0k?oc=5
+
+### 5. Trump to slap 35% tariff on Canadian cars and auto parts - NBC News
+- 摘要：Trump to slap 35% tariff on Canadian cars and auto parts&nbsp;&nbsp;NBC News
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 21:48:00 GMT
+- URL：https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5
+
+### 6. 2027 could see tariff rates rise to pre-Supreme Court levels — unless Democrats intervene first - Yahoo Finance
+- 摘要：2027 could see tariff rates rise to pre-Supreme Court levels — unless Democrats intervene first&nbsp;&nbsp;Yahoo Finance
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 15:52:15 GMT
+- URL：https://news.google.com/rss/articles/CBMi5gFBVV95cUxORXpfT3VmZTkzOGhtUXZaeW9CNGVNSUQ0WmgwV1dEYmhweko2TEJWR3pSREpNVW9jLVlUR3RvdmIzOVN3dVlQTkotWnNYX3NGV0FycFBIUzh2MWxIVG9QZzhQaTVXYkFDaDNnemhDcEswbTB0R3N0MUh1RktSd2xuczROYWotRTFGSTVNSFhqelpEdXl4YlVvR1B4dFNGQzMtakZubHRyTjlPX0NNWE9UZ1pPR0NsRXlTMnh6WUR5c2xOYkg3RVFYcnlQTi1rSnp6SHBDU2M5Q0paWEJNZnlyekZUb3J4UQ?oc=5
+
+### 7. New 35 Percent Canada Tariff Could Hit US-Built Cars, Too - Autoweek
+- 摘要：New 35 Percent Canada Tariff Could Hit US-Built Cars, Too&nbsp;&nbsp;Autoweek
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 18:36:00 GMT
+- URL：https://news.google.com/rss/articles/CBMikwFBVV95cUxOaExGamdSdGNfMmlCaEhOeGxSTTg5akNNalVvN3R1V3JZczNTUVhYZEZpM3RvWDlIV2hHamNoUm5CMHFaYU10N05MeUM4SW94aFJaR2JhTnlBOGNqMjZXREUyX1hvU1RBOFl3dFJIeVRtYUlCZGRtWU5JRFlOXy00Um1Od3RTSWlUb1hkbVlXTEhVLTA?oc=5
+
+### 8. Trump’s Accounts Bought Freeport 4 Times Before the Copper Tariff - 24/7 Wall St.
+- 摘要：Trump’s Accounts Bought Freeport 4 Times Before the Copper Tariff&nbsp;&nbsp;24/7 Wall St.
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 13:52:00 GMT
+- URL：https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTdXaVFuN1NmZ212YzdCU0NzQ09DcDQ5dlZFUnA0WTlnZWxSUTFRUElYcjFWUWIyVTgwRzlvY3NFTXFUMnF5YmR3M3dMTWY2VzlBSUdDejNfRW5CU0tjNVY5RW90VzQxM1J0MDc2Y2VXQTNfNnVPX043Wk0zc2hBQTV3UlpUbjVaaDVLaVE3VGJ5eEYwUVEyMk1VYVpPVXhpLUJ4dlF2ejRFdWVh?oc=5
+
+### 9. Trump raises tariff on Canadian autos - Taipei Times
+- 摘要：Trump raises tariff on Canadian autos&nbsp;&nbsp;Taipei Times
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 16:00:00 GMT
+- URL：https://news.google.com/rss/articles/CBMidkFVX3lxTFBCN09MUUdERE43VWlaQnVlMDlhU240SzN2NjJkaHpwYUF2T0hMSVZ6YnV3LWQyX0ZuLVJsbi01OE1hSlVkVW9rYnZub1d5dktGSmQ3RzJIMjBLTlZaOElPUWducl9qSWljQ2ZMakdKUXRCeDhVR2c?oc=5
+
+### 10. Gov. DeWine signs sweeping data center regulation bill into law - WLWT
+- 摘要：Gov. DeWine signs sweeping data center regulation bill into law&nbsp;&nbsp;WLWT
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 17:32:07 GMT
+- URL：https://news.google.com/rss/articles/CBMiogFBVV95cUxNTGtvX3NyQkdCRjBZUXBoVWVmVDJ3LXYzWHo1ZGhsNzdMZzlwaGIzT3ZSRzdMSXVINEN0Qm9URTBzbkVsY0dwRnJLRExjbVBsVkFvRjBrZEFRMlZTYVlLQ2pPY29aZm9CV3NqS1o3M0p5cVZkUURLa0ljX3JSUXJ4aUpfZ1BVdmFmZEdoNkNlU2xuZzhEQTBzU3BzOTVIY25CMXc?oc=5
+
+### 11. 'Wrong direction': Industry, Democrats slam Trump Canada tariff hike - Detroit Free Press
+- 摘要：'Wrong direction': Industry, Democrats slam Trump Canada tariff hike&nbsp;&nbsp;Detroit Free Press
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 02:12:00 GMT
+- URL：https://news.google.com/rss/articles/CBMixAFBVV95cUxPV2lRVVBQbHlVSVdPa3p1VGI3T0tDeUs1V1A5UmZJVWhaWU1qck5rQnlkQnh6S2lxUUdqSTUtS0d2ZFN2NG5mTnJTbGI5WjZNak5Cc21jTzA3YTdFUUdsVGhMZU4tX25MNEJSR3lieHIxT091cFI0VnR1dThBSm0wSXAtblpORWZpdUFRNGRNb3hPUldwdVFiRGx6eVlvakFlUjRpSTVsM1Z0ZTlUcGlVY0VPRm45Tmt0Ni1FaUYzWDZ0YmJG?oc=5
+
+### 12. Sugar tariff could hike costs by 33% - Investor Junkie
+- 摘要：Sugar tariff could hike costs by 33%&nbsp;&nbsp;Investor Junkie
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 18:02:52 GMT
+- URL：https://news.google.com/rss/articles/CBMiggFBVV95cUxNekFkWkZ1TkNYU0k4cEp2VmxaVzc3NDhMM3d5aTZDR3VsTlZLMHNkenVLYzBpV29qWlpWOWw0SzJNLXdHbUVNYUdrby1qWF9nTTNxOXJHQ0szVWNLZ3RHMkJRaGhLLUxqMUkxYVlCcmVfWjU5ekVDcm8ya3lWVFpVbDBB?oc=5
+
+### 13. Copper Jumps After U.S. Imposes New Tariff - WSJ
+- 摘要：Copper Jumps After U.S. Imposes New Tariff&nbsp;&nbsp;WSJ
+- 信源：Google News（二级）
+- 日期：Thu, 31 Dec 2026 20:02:00 GMT
+- URL：https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5
+
+### 14. Eleventh Circuit Review—Reviewed: NLRB, USCIS, IRS - Yale Journal on Regulation
+- 摘要：Eleventh Circuit Review—Reviewed: NLRB, USCIS, IRS&nbsp;&nbsp;Yale Journal on Regulation
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 14:12:19 GMT
+- URL：https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2M3MDg1aDdQeWpNSUs3dE1LR1B1MjVmd05tcFlGYUxiVlNzajhWS2RLcG9aWDFCMndhYUs1R0syRzR4OGZodTFKdEdJeFpTU3I2MGEtel8tLTJjcGowZG95WHI3dndRdkM0RUlHT0NnUnBoQTdIcjBsRWNHN3E1M213?oc=5
+
+### 15. Trump Plans 35% Tariff on Canadian Vehicles and Parts - Bloomberg
+- 摘要：Trump Plans 35% Tariff on Canadian Vehicles and Parts&nbsp;&nbsp;Bloomberg
+- 信源：Google News（二级）
+- 日期：Fri, 01 Jan 2027 02:36:00 GMT
+- URL：https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHF6Z1F3Q2ZhUk1NMHZHa2NPLWZ6RjRSSVdEd3FESmFHZlZOQlg0bTBiTThiYkZ0NTNhOXBROTM4V3ZKc3JhUDFIcnJMVGlZa3p0U0VudjBjWWhUdkxvWXVLLUtXQndRSDlnWjNXWDUyQk9IY0NmaFZmV2dJWGdoOVNPZnJaV2dsRlYwNTB4clc1cGtKbUwwY2dzTnZwcmo3M3FFTVR3?oc=5
+
+
+## 信源采集日志
+
+| # | 信源 | 级别 | 方向 | fetch方式 | 抓取条目 | 采集时间 |
+|---|------|------|------|----------|----------|----------|
+| 1 | The Verge | 二级 | 科技与AI | RSS自动 | 10条 | 2027-01-02 03:28 |
+| 2 | CNBC | 二级 | 金融市场 | RSS自动 | 20条 | 2027-01-02 03:28 |
+| 3 | Google News | 二级 | 中国出海 | RSS自动 | 20条 | 2027-01-02 03:28 |
+| 4 | Al Jazeera | 二级 | 地缘政治 | RSS自动 | 20条 | 2027-01-02 03:28 |
+| 5 | CNET | 二级 | 消费与数码 | RSS自动 | 20条 | 2027-01-02 03:28 |
+| 6 | Guardian | 二级 | 民生与社会 | RSS自动 | 20条 | 2027-01-02 03:28 |
+| 7 | Google News | 二级 | 政策与监管 | RSS自动 | 20条 | 2027-01-02 03:28 |
